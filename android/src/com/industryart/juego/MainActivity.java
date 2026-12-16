@@ -65,7 +65,12 @@ public class MainActivity extends Activity {
     s.setDomStorageEnabled(true);
     s.setDatabaseEnabled(true);
     s.setAllowFileAccess(false);
+    s.setAllowFileAccessFromFileURLs(false);
+    s.setAllowUniversalAccessFromFileURLs(false);
     s.setAllowContentAccess(true);
+    s.setGeolocationEnabled(false);
+    s.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
+    WebView.setWebContentsDebuggingEnabled(false);
     s.setMediaPlaybackRequiresUserGesture(false);
     s.setTextZoom(100);
     web.addJavascriptInterface(this, "AndroidBridge");
@@ -164,6 +169,8 @@ public class MainActivity extends Activity {
       if (HOST.equals(u.getHost())) return false;
       String e = u.getScheme();
       if ("data".equals(e) || "blob".equals(e) || "about".equals(e)) return false;
+      // Solo se abren afuera los enlaces web que el jugador toca; nunca otros esquemas
+      if (!q.hasGesture() || !("https".equals(e) || "mailto".equals(e))) return true;
       try {
         a.startActivity(new Intent(Intent.ACTION_VIEW, u));
       } catch (ActivityNotFoundException x) {
@@ -175,7 +182,13 @@ public class MainActivity extends Activity {
     @Override
     public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest q) {
       Uri u = q.getUrl();
-      if (!HOST.equals(u.getHost())) return null;
+      String e = u.getScheme();
+      // El juego no se conecta a nada: cualquier pedido a otro sitio se corta aquí
+      if (!HOST.equals(u.getHost())) {
+        if ("http".equals(e) || "https".equals(e) || "ws".equals(e) || "wss".equals(e))
+          return new WebResourceResponse("text/plain", "utf-8", 403, "Forbidden", null, null);
+        return null;
+      }
       String p = u.getPath();
       if (p == null || p.equals("/")) p = "/index.html";
       try {

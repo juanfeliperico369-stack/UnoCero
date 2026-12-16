@@ -23,6 +23,14 @@ code = "\n".join(out)
 head = re.sub(r"/\* =====[^*]*\*/\n?", "", head)
 s = head + code + tail
 os.makedirs(os.path.join(R, "dist"), exist_ok=True)
-open(os.path.join(R, "dist/INDUSTRY_ART.html"), "w", encoding="utf-8").write(s)
+# Edición: ED=estudio arma la segunda edición (misma partida y mismo juego, otra firma y la oficina como pantalla principal)
+ed = os.environ.get("ED", "")
+salida = os.environ.get("OUT", "dist/INDUSTRY_ART.html")
+if ed:
+    s = s.replace('<script id="juego">', '<script id="juego">\nwindow.IA_ED = "%s";' % ed, 1)
+open(os.path.join(R, salida), "w", encoding="utf-8").write(s)
+if ed:
+    print("ok", len(s))
+    sys.exit(0)
 open(os.path.join(R, "dist/.code.js"), "w", encoding="utf-8").write(code[len('<script id="juego">'):])
 print("ok", len(s))

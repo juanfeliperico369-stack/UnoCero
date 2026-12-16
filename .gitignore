@@ -2,3 +2,14 @@ dist/.code.js
 node_modules/
 *.jks
 *.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.keystore.*
+.env
+.env.*
+*secret*
+*contrasena*
+*password*
+dist/.code.js

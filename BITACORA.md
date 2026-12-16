@@ -6,18 +6,27 @@ Creado por OneZero · Infinite Tree.
 - `dist/INDUSTRY_ART.html`: el juego completo, funciona sin conexión.
 - `dist/INDUSTRY_ART_1.0.aab`: el paquete para subir a Google Play.
 - `dist/INDUSTRY_ART_1.0.apk`: la misma app, para instalar y probar directamente en el teléfono.
+- `dist/INDUSTRY_ART_Estudio.html`, `dist/INDUSTRY_ART_Estudio_1.0.apk` y `dist/INDUSTRY_ART_Estudio_1.0.aab`: la **Edición Estudio**.
+  - Es el mismo juego y lee las mismas partidas exportadas, pero abre en la oficina en píxeles a pantalla completa.
+  - Es otra app (`com.industryart.estudio`) con otra firma, así que puede convivir con la principal en el mismo teléfono.
 
-La app Android es propia (carpeta `android/`): una pantalla con el juego, sin anuncios, sin compras, sin servicios de terceros y con un solo permiso (Internet, que el WebView necesita aunque el juego no se conecta a nada). Pesa 2,3 MB. Reemplaza al envoltorio de la app 1.0, que traía el SDK de anuncios de Google configurado con el identificador **de prueba** de AdMob, el permiso de identificador publicitario y la biblioteca de compras. Eso contradecía la política de privacidad y podía causar un rechazo en Google Play.
+La app Android es propia (carpeta `android/`): una pantalla con el juego, sin anuncios, sin compras, sin servicios de terceros y con un solo permiso (Internet, que el WebView necesita aunque el juego no se conecta a nada: la app corta cualquier pedido a otro sitio). Pesa 2,3 MB. Reemplaza al envoltorio de la app 1.0, que traía el SDK de anuncios de Google configurado con el identificador **de prueba** de AdMob, el permiso de identificador publicitario y la biblioteca de compras. Eso contradecía la política de privacidad y podía causar un rechazo en Google Play.
 
 ## Antes de publicar en Google Play (lista de lanzamiento)
-1. **Llave de subida:** el .aab y el .apk están firmados con la llave `industryart` (CN=OneZero, O=Infinite Tree). El archivo de la llave se entrega aparte y **no está en el repositorio**. Guárdalo en un lugar seguro con su contraseña: sin él no se pueden publicar actualizaciones. Al crear la app en Play Console, activa «Firma de apps de Google Play» y sube el .aab; Google guarda la llave final y esta queda como llave de subida.
-2. **Versión:** versionName 1.0, versionCode 16 (se instala encima de la entrega anterior, que era la 15). Cada actualización debe subir el versionCode (`VC=17 tools/android.sh …`).
-3. **Paquete:** `com.industryart.juego`, el mismo de la app 1.0. Si en el teléfono está instalada la 1.0 (firmada con otra llave), hay que desinstalarla antes de instalar el .apk.
+1. **Llave de subida:** desde el versionCode 17 el .aab y el .apk usan una llave nueva, `industryart` (CN=OneZero, O=Infinite Tree, RSA de 4096 bits).
+   - La llave anterior se perdió al limpiarse el espacio temporal donde se armaba la app. Nunca estuvo en el repositorio.
+   - La llave nueva y su contraseña se entregan aparte, por privado. **No están en el repositorio.** Guárdalas en dos lugares seguros; sin ellas no se pueden publicar actualizaciones.
+   - La Edición Estudio usa otra llave (`industryart-estudio`), entregada igual.
+   - Al crear la app en Play Console, activa «Firma de apps de Google Play» y sube el .aab. Google guarda la llave final y esta queda como llave de subida.
+2. **Versión:** versionName 1.0, versionCode 17. Cada actualización debe subir el versionCode (`VC=18 tools/android.sh …`).
+3. **Paquete:** `com.industryart.juego`.
+   - Como la firma cambió, Android no deja instalar el versionCode 17 encima del 16.
+   - Primero hay que exportar la partida (Menú → «Exportar .iasave»), desinstalar la app anterior, instalar la nueva e importar la partida.
 4. **Seguridad de los datos (ficha de Play):** el juego no recoge ni comparte datos, no tiene anuncios ni compras, y guarda las partidas solo en el teléfono. Se puede declarar «No se recogen datos».
 5. **Clasificación de contenido:** el contenido adulto existe, pero siempre sugerido. En el cuestionario conviene declarar violencia, lenguaje y temas adultos opcionales.
 6. **Probar en un teléfono real** (aquí no hay emulador): instalación, guardado y carga, exportar e importar partidas, guardar la ficha pop y el documento de la idea, imprimir o guardar en PDF, el botón Atrás y el teclado sobre los campos de texto.
 
-## Qué se corrigió y mejoró (sobre la V40)
+## Qué se corrigió y mejoró (sobre la versión anterior)
 **Pedidos de las capturas**
 - **Temas de la compañía (nueva partida):** antes eran tres listas. Ahora es un botón que abre un selector con buscador (ignora tildes), en orden alfabético y agrupado. Se eligen hasta 3.
 - **Avatar:** 7 partes nuevas: color de labios, cicatriz, tatuaje, piercing, mirada, cuello (perlas, cadena, bufanda, pajarita…) e iluminación del retrato (estudio, dramática, neón, hora dorada, blanco y negro). La iluminación da volumen a todos los retratos. El avatar al azar también usa las partes nuevas.
@@ -516,6 +525,57 @@ La app Android es propia (carpeta `android/`): una pantalla con el juego, sin an
   - Partidas 1700–2120 sin errores ni quiebra.
   - Recorrido de todas las pestañas en francés y portugués tras 17 años de partida, sin bloqueos.
 
+## Ronda de cierre: oficina, vida comercial, seguridad y Edición Estudio
+Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue en su pestaña.
+
+**Oficina en píxeles** (`src/mod/z_ofi.js` y `z_ofi.css`)
+- En **Estudio → Inicio**, donde estaba el dibujo del edificio, ahora está la oficina del estudio en píxeles, vista en diagonal desde arriba. Es un dibujo propio: personajes, muebles y salas se generan con código, sin imágenes de otros juegos.
+- **Tu personaje camina** por la oficina: se toca el suelo para ir, o un mueble para ir hasta él y abrirlo. En computador también se mueve con las flechas y se abre con Intro.
+- **Cada mueble abre una pantalla que ya existía.** El escritorio crea una obra, el archivador abre la filmografía, la vitrina el Salón, el mapa el mapa del mundo, el calendario el calendario, y así.
+  - Al terminar aparece «Volver a la oficina».
+  - Debajo del dibujo están los mismos accesos en botones, para quien prefiera no caminar.
+- **Seis salas:** Mi oficina, el pasillo con sus puertas, Creación (guiones, material, franquicias, taxonomía), Negocios (finanzas, banco, distribución, TV, streaming, inversiones, construcciones, junta, piratería), Talentos (academia, avatar, casting) y Mundo (cartelera, rivales, premios, prensa, noticias, ranking, tendencias).
+  - Desde el pasillo se ven las cuatro puertas. El ascensor lleva al edificio de siempre, piso por piso, y tocar un piso entra a la sala que le corresponde.
+- **La gente trabaja:** el personal contratado y el equipo de cada obra en producción aparecen sentados en sus puestos, escribiendo. Hay visitas en el pasillo y un gato. Tocar a una persona abre su ficha.
+- **Las máquinas cambian con la época:** pluma y vela antes de 1870, máquina de escribir hasta 1980, monitor de tubo hasta 2000, pantalla plana hasta 2080 y hologramas después. La ventana muestra la ciudad de la época. Los premios ganados se ven en la pared.
+- **Avisos de la semana:** al pasar la semana salen burbujas con el dinero ganado o perdido, el avance de la producción, los fans y los premios.
+- **Personalizar:** piso y pared de cada sala, muebles, alfombra, sofá, ropa, pelo, piel y peinado del personaje, y adornos que se desbloquean con los años (plantas, carteles, reloj, lámparas, globo, cuadros, estantería, gato, acuario y una vitrina de exposición). Se guarda en la partida.
+- **Ampliar:** la oficina ocupa toda la pantalla, con fecha, dinero, «+1 sem» y «Auto». El juego automático sigue corriendo hasta que se detiene.
+- Se puede apagar en Personalizar para volver al dibujo del edificio anterior.
+- Respeta «Animaciones» de Ajustes y el modo de movimiento reducido del teléfono, y se detiene cuando no está a la vista.
+- Traducida a los cuatro idiomas.
+
+**Vida comercial de las obras** (`src/mod/z_vida.js`)
+- La ficha de cada obra propia tiene una tarjeta nueva, «Vida comercial», con las acciones que esa industria usa hoy, según el medio, la etapa y la época:
+  - **Antes del estreno:** pase de prueba, panel en convención, funciones previas, demo, preventa, beta abierta, financiación colectiva, sencillo adelanto y lanzamiento sorpresa.
+  - **Videojuegos:** parche, contenido descargable, temporadas (pagan cada semana durante 12 semanas), torneo de deportes electrónicos (según el género), herramientas para mods, rebaja, catálogo por suscripción, versión para otras consolas y edición de colección.
+  - **Música:** radio, videoclip, listas, momento viral, remix, vinilo (en las épocas en que se vende), canción en una película o anuncio, gira, mercancía y aniversario (desde los 10 años).
+  - **Libros:** edición de bolsillo, audiolibro, libro electrónico, traducción y firma de ejemplares.
+  - **Series y teatro:** venta del formato, maratón, traslado a una sala mayor y grabación de la función.
+- Cada acción cuesta una parte del presupuesto, tiene tiempo de espera y un máximo de usos. Repetir la misma acción en el mismo año rinde menos, y en videojuegos rinde menos cuanto más vieja es la obra.
+- Lo que pagan va a la línea «Vida comercial de tus obras» de las finanzas y a lo recaudado por la obra.
+
+**Seguridad**
+- **El juego no se conecta a nada:** el HTML trae una política de seguridad de contenido que bloquea cualquier conexión, script o marco externo. Se revisaron todas las pestañas y fichas con cero bloqueos indebidos.
+- **App Android:**
+  - Solo abre fuera del juego enlaces https o de correo que el jugador toque.
+  - Corta cualquier pedido a otro sitio.
+  - No permite tráfico sin cifrar, ni acceso a archivos desde la página, ni ubicación, ni depuración remota.
+- **Llaves:** `tools/android.sh` ya no trae contraseña escrita. La lee de `KSPASS` o de un archivo (`KSPASSFILE`). `.gitignore` deja fuera llaves, certificados y archivos de contraseñas.
+- **Documentos:** `LICENSE` (todos los derechos reservados) y `SECURITY.md` (qué protege el juego, cómo guardar las llaves, cómo reportar un fallo y qué ajustes conviene activar en el repositorio).
+
+**Edición Estudio**
+- `ED=estudio OUT=dist/INDUSTRY_ART_Estudio.html python3 tools/build.py` arma la segunda edición: el mismo juego, que abre directamente en la oficina a pantalla completa.
+- La app es `com.industryart.estudio` («INDUSTRY ART Estudio»), con su propia llave. Puede instalarse junto a la principal y lee las mismas partidas exportadas.
+
+**Documentos del proyecto** (carpeta `docs/`)
+- La biblia del proyecto, el registro de derechos de autor, la guía para reclamar derechos, el análisis de patentes posibles, el estudio de mercado con el plan de lanzamiento y el informe de relevo. Hay un índice en `docs/README.md`.
+
+**Pruebas de esta ronda**
+- Oficina: las seis salas en 1750, 1985 y 2150; caminar, abrir cada mueble y volver, puertas, ascensor y pisos, pantalla completa con «Auto», personalizar y guardar, flechas del teclado, y los cuatro idiomas. Sin errores.
+- Vida comercial: 60 acciones en los seis medios y en todas las etapas (2005–2022), sin errores.
+- Política de contenido: cero bloqueos indebidos en todas las pestañas, fichas y en francés.
+
 ## Lo que queda pendiente
 - Probar la app en un teléfono real. Aquí no se puede: el contenedor no tiene la aceleración que necesita el emulador de Android. El envoltorio se probó en Chromium con el mismo origen y el mismo puente.
 - De la versión 1.0 no se trajo «Quitar anuncios», porque esta versión no tiene anuncios.
@@ -523,7 +583,10 @@ La app Android es propia (carpeta `android/`): una pantalla con el juego, sin an
 ## Cómo trabajar
 - **Base:** `src/base.html`. Los módulos nuevos van en `src/mod/*.js` y `src/mod/*.css`, que se cargan en orden alfabético.
 - **Armar:** `python3 tools/build.py` genera `dist/INDUSTRY_ART.html`.
-- **App Android:** `tools/android.sh dist/INDUSTRY_ART.html dist/INDUSTRY_ART_1.0 <llave.jks> <android.jar> <bundletool.jar>` arma el .apk y el .aab desde `android/`. Necesita Java, las build-tools de Android (variable `BT`), el `android.jar` de la plataforma 36 y bundletool.
+- **App Android:** `KSPASSFILE=<archivo con la contraseña> VC=<versionCode> tools/android.sh dist/INDUSTRY_ART.html dist/INDUSTRY_ART_1.0 <llave.jks> <android.jar> <bundletool.jar>` arma el .apk y el .aab desde `android/`.
+  - Necesita Java, las build-tools de Android (variable `BT`), el `android.jar` de la plataforma 36 y bundletool. No están en el repositorio: se descargan del sitio de Android y de GitHub (bundletool).
+  - La contraseña de la llave va en `KSPASS` o en un archivo (`KSPASSFILE`), nunca escrita en el script.
+  - Edición Estudio: `APPID=com.industryart.estudio NOMBRE="INDUSTRY ART Estudio" KSALIAS=industryart-estudio` y su propia llave.
 - **Probar:** `node tools/run.js 'await BOT.correr({y0:1990,y1:2010}); return 1'`.
 - **Prueba de estrés:** `node tools/monkey.js <año inicial> <año final> <ancho> [es|en|fr|pt]`.
 - **Cobertura de idiomas:** `node tools/cov2.js fr salida.txt [largo máximo]` recorre las pestañas, el creador (detallado y rápido) de los seis medios, los ajustes y el plan de salida, y lista los textos que siguen en español.
