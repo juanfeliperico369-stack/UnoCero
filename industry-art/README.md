@@ -41,6 +41,25 @@
 - **Web**: favicon, ícono de Apple, Open Graph con imagen para compartir, manifiesto, service worker (abre sin
   conexión y al instante) y almacenamiento persistente para las partidas. Nada de esto se activa dentro de la app.
 
+## Tu oficina
+
+En Inicio, tu personaje camina por tu oficina, vista desde arriba como una sala de un juego de mazmorras en píxeles
+mezclada con la oficina de un simulador de estudio. Se mueve tocando el suelo o con el joystick a pantalla completa
+(«Ampliar»), y el botón de acción abre lo que tengas cerca:
+
+- **Ambones**: el tablero de proyectos, la mesa de creación (pluma, máquina de escribir, computador u holograma según
+  la época), el archivo, la vitrina de trofeos (Salón), el mapa del mundo, la mesa de talentos, la de negocios y el
+  calendario. Cada uno tiene un marcador encima y un círculo en el suelo que se enciende al acercarte. Al abrirlo
+  aparece la misma pantalla de siempre.
+- **Cuatro puertas** con pilares dorados llevan a los cuartos de Creación, Talentos, Negocios y Mundo, en vista
+  isométrica con tu gente trabajando. También están el pasillo y el ascensor (o la escalera) hacia el edificio.
+- **Ambiente** (Personalizar): Aventura (predeterminado: penumbra, braseros, faroles, lámparas o tótems de neón según
+  la época, chispas y suelo de piedra), Clásico (la oficina iluminada), Noche y Neón. También se eligen el suelo
+  (ahora con piedra de castillo y arenisca), las paredes (con sillería), los muebles, la alfombra, el sofá, la
+  decoración y tu personaje.
+- El motor de la oficina viene de otra sesión de trabajo (`build/oficina/ofi_motor.js` y `ofi_cenital.js`).
+  El ambiente Aventura está en `ofi_aventura.js`.
+
 ## Versión web
 
 `web/` es la carpeta lista para subir tal cual a cualquier hosting estático con HTTPS (GitHub Pages, Netlify,

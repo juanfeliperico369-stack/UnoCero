@@ -32,6 +32,9 @@ Aplica, con reemplazos exactos (cada uno comprueba cuántas veces aparece):
      justicia, ciencia ficción, fantasía, terror, catástrofes, arcos del héroe, mundo
      antiguo, Edad Media a Barroco, siglos XIX y XX, mitologías y culturas de cada
      continente), en 4 idiomas, con su etiqueta, su época y si son solo de ficción.
+ 13. Oficina: tu personaje camina por tu oficina (vista desde arriba, ambiente «Aventura» con penumbra,
+     braseros o lámparas según la época, ambones que se encienden) y por sus cuatro puertas llega a los
+     cuartos de los departamentos en vista isométrica, al pasillo y al edificio (build/oficina/).
  11. Web: favicon, íconos, Open Graph, manifiesto, service worker (sin conexión) y
      almacenamiento persistente; nada de eso se activa dentro de la app Android.
      Si se pasa una carpeta como tercer argumento, deja ahí la versión web lista
@@ -206,7 +209,13 @@ if (!/[?&]bot=/.test(location.search)) mn();''', 1, 'temas')
 a = h.index('<script id="juego">')
 b = h.index('</script>', a)
 bloque = open(os.path.join(AQUI, 'pulido_1_0.js'), encoding='utf-8').read().strip('\n')
-h = h[:b] + '\n' + bloque + '\n' + h[b:]
+# 13. Oficina: motor de la oficina (vista cenital, cuartos isométricos de los departamentos, edificio, personalizar)
+#     y el ambiente «Aventura» encima. Va antes del bloque de pulido para que este quede como envoltorio exterior de pg.
+OFI = os.path.join(AQUI, 'oficina')
+oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js'))
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + h[b:]
+css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n')
+h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></head><body><div id="app">', 1, 'css oficina')
 
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
