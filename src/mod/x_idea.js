@@ -1,3 +1,8 @@
+// Texto de un bloque que no se traduce solo (translate="no"): se pasa al idioma del jugador
+function trVis(s) {
+  const l = espL();
+  return l == 0 ? s : l == 1 ? trTxt(s) : trX(s);
+}
 // ===== La idea primero: 1 · idea, 2 · contratación y producción, 3 · marketing, 4 · lanzamiento =====
 // La idea se guarda en Proyectos; desde ahí se produce, se encomienda o se coproduce con un rival, se encarga a tus artistas
 // (música), se vende con crédito o se archiva como material. Las ideas vendidas quedan en el archivo con su resultado.
@@ -60,7 +65,7 @@ castH = function () {
 const wzBotEt = wzBotones;
 wzBotones = function (er) {
   const e = wEt(),
-    doc = bt("wdoc", "", ic("libro") + " Documento de la historia"),
+    doc = bt("wdoc", "", ic("libro") + " " + tx4("Documento de la historia", "Story document", "Document de l'histoire", "Documento da história")),
     sv = (a) => bt("idsv", "", ic("idea") + " " + tx4("Guardar idea en Proyectos", "Save idea to Projects", "Garder l'idée dans Projets", "Guardar ideia em Projetos"), a);
   if (S.taller) return wzBotEt.apply(this, arguments);
   if (!e) return wzBotEt.apply(this, arguments);
@@ -667,7 +672,7 @@ pqH = function () {
     `<div class="c" translate="no"><b>${esc(tx4("Parque de una de tus obras o franquicias", "Park of one of your works or franchises", "Parc d'une de tes œuvres ou franchises", "Parque de uma das suas obras ou franquias"))}</b><div class="m">${esc(
       tx4("Todo el parque gira alrededor de ella: atrae más gente cuanto más popular es y la mantiene viva entre estreno y estreno.", "The whole park revolves around it: it draws more people the more popular it is and keeps it alive between releases.", "Tout le parc tourne autour d'elle : il attire plus de monde quand elle est populaire et la garde vivante entre deux sorties.", "O parque inteiro gira em torno dela: atrai mais gente quanto mais popular ela é e a mantém viva entre um lançamento e outro."),
     )}</div><select onchange="if(this.value!=='')act('pqfr',this.value)"><option value="">+ ${esc(tx4("Abrir el parque de…", "Open the park of…", "Ouvrir le parc de…", "Abrir o parque de…"))} · ${fm(pqCosto(0))}</option>${F.slice(0, 40)
-      .map((f) => `<option value="${f}">${esc(frG(f).n)} · ${frH(f)} %</option>`)
+      .map((f) => `<option value="${f}">${esc(trVis(frG(f).n))} · ${frH(f)} %</option>`)
       .join("")}</select></div>`
   );
 };

@@ -528,21 +528,54 @@ La app Android es propia (carpeta `android/`): una pantalla con el juego, sin an
 ## Ronda de cierre: oficina, vida comercial, seguridad y Edición Estudio
 Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue en su pestaña.
 
-**Oficina en píxeles** (`src/mod/z_ofi.js` y `z_ofi.css`)
-- En **Estudio → Inicio**, donde estaba el dibujo del edificio, ahora está la oficina del estudio en píxeles, vista en diagonal desde arriba. Es un dibujo propio: personajes, muebles y salas se generan con código, sin imágenes de otros juegos.
-- **Tu personaje camina** por la oficina: se toca el suelo para ir, o un mueble para ir hasta él y abrirlo. En computador también se mueve con las flechas y se abre con Intro.
-- **Cada mueble abre una pantalla que ya existía.** El escritorio crea una obra, el archivador abre la filmografía, la vitrina el Salón, el mapa el mapa del mundo, el calendario el calendario, y así.
-  - Al terminar aparece «Volver a la oficina».
-  - Debajo del dibujo están los mismos accesos en botones, para quien prefiera no caminar.
-- **Seis salas:** Mi oficina, el pasillo con sus puertas, Creación (guiones, material, franquicias, taxonomía), Negocios (finanzas, banco, distribución, TV, streaming, inversiones, construcciones, junta, piratería), Talentos (academia, avatar, casting) y Mundo (cartelera, rivales, premios, prensa, noticias, ranking, tendencias).
-  - Desde el pasillo se ven las cuatro puertas. El ascensor lleva al edificio de siempre, piso por piso, y tocar un piso entra a la sala que le corresponde.
-- **La gente trabaja:** el personal contratado y el equipo de cada obra en producción aparecen sentados en sus puestos, escribiendo. Hay visitas en el pasillo y un gato. Tocar a una persona abre su ficha.
-- **Las máquinas cambian con la época:** pluma y vela antes de 1870, máquina de escribir hasta 1980, monitor de tubo hasta 2000, pantalla plana hasta 2080 y hologramas después. La ventana muestra la ciudad de la época. Los premios ganados se ven en la pared.
+**Oficina en píxeles** (`src/mod/z_ofi.js`, `z_ofi2.js` y `z_ofi.css`)
+- En **Estudio → Inicio**, donde estaba el dibujo del edificio, ahora está tu oficina en píxeles. Es un dibujo propio: personajes, muebles y salas se generan con código, sin imágenes de otros juegos.
+- **Tu oficina se ve desde arriba, en tres cuartos:** el suelo de frente y la cara de las paredes y los muebles a la vista. La cámara sigue a tu personaje.
+- **Cuatro puertas** llevan a los departamentos, que están fuera de la oficina y se ven en perspectiva isométrica:
+  - Creación al norte, Talentos al oeste, Negocios al este y Mundo al sur.
+  - Por cada puerta se ve el suelo del departamento.
+  - Al volver, entras a la oficina por la misma puerta.
+- **Tu personaje camina:**
+  - Se toca el suelo para ir, o un mueble para ir hasta él y abrirlo.
+  - En pantalla completa hay un joystick, y empujar hacia una puerta cambia de sala.
+  - En computador se usan las flechas e Intro.
+- **Botones sobre la oficina:**
+  - El botón de acción usa la estación cercana.
+  - El rayo pasa una semana.
+  - El minimapa lleva a cualquier sala o al edificio.
+  - En pantalla completa hay además un panel con la caja, el avance de las producciones y los fans.
+- **Cada mueble abre una pantalla que ya existía:**
+  - Escritorio: crear una obra.
+  - Tablero: proyectos.
+  - Archivo: filmografía.
+  - Vitrina: Salón.
+  - Mapa: mapa del mundo.
+  - También el calendario, el personal y la mesa de negocios.
+  - Al terminar aparece «Volver a la oficina». Debajo del dibujo están los mismos accesos en botones.
+- **Salas:**
+  - Mi oficina.
+  - El pasillo, con todas las puertas y el ascensor.
+  - Creación: guiones, material, franquicias y taxonomía.
+  - Negocios: finanzas, banco, distribución, TV, streaming, inversiones, construcciones, junta y piratería.
+  - Talentos: academia, avatar y casting.
+  - Mundo: cartelera, rivales, premios, prensa, noticias, ranking y tendencias.
+  - El ascensor (una escalera antes de 1880) lleva al edificio de siempre, piso por piso. Tocar un piso entra a su sala.
+- **La gente trabaja:** el personal contratado aparece sentado a sus escritorios y el equipo de cada obra en producción, en Creación. Hay un gato. Tocar a una persona abre su ficha.
+- **La oficina cambia con la época:**
+  - Máquinas: pluma y vela antes de 1870, máquina de escribir hasta 1980, monitor de tubo hasta 2000, pantalla plana hasta 2080 y hologramas después.
+  - Las lámparas de los pedestales pasan de braseros a globos de gas, lámparas de pantalla, columnas de luz y orbes flotantes.
+  - La pizarra es de tiza, luego de corcho y luego blanca, con una nota por cada proyecto en curso y su avance.
+  - La ventana muestra la ciudad de la época.
+  - El archivo se llena de libros con tus estrenos y la vitrina, con tus premios.
 - **Avisos de la semana:** al pasar la semana salen burbujas con el dinero ganado o perdido, el avance de la producción, los fans y los premios.
-- **Personalizar:** piso y pared de cada sala, muebles, alfombra, sofá, ropa, pelo, piel y peinado del personaje, y adornos que se desbloquean con los años (plantas, carteles, reloj, lámparas, globo, cuadros, estantería, gato, acuario y una vitrina de exposición). Se guarda en la partida.
+- **Personalizar:**
+  - Piso y pared de cada sala, muebles, alfombra y sofá.
+  - Tu personaje: ropa, pelo, piel y peinado.
+  - Adornos que se desbloquean con los años: plantas, pósters, reloj, lámpara, globo, cuadros, estatua, gato, acuario y máquina expendedora.
+  - Se guarda en la partida.
 - **Ampliar:** la oficina ocupa toda la pantalla, con fecha, dinero, «+1 sem» y «Auto». El juego automático sigue corriendo hasta que se detiene.
 - Se puede apagar en Personalizar para volver al dibujo del edificio anterior.
-- Respeta «Animaciones» de Ajustes y el modo de movimiento reducido del teléfono, y se detiene cuando no está a la vista.
+- Respeta «Animaciones» de Ajustes y el modo de movimiento reducido del teléfono. Se detiene cuando no está a la vista o hay una ventana abierta encima.
 - Traducida a los cuatro idiomas.
 
 **Vida comercial de las obras** (`src/mod/z_vida.js`)
@@ -572,7 +605,13 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - La biblia del proyecto, el registro de derechos de autor, la guía para reclamar derechos, el análisis de patentes posibles, el estudio de mercado con el plan de lanzamiento y el informe de relevo. Hay un índice en `docs/README.md`.
 
 **Pruebas de esta ronda**
-- Oficina: las seis salas en 1750, 1985 y 2150; caminar, abrir cada mueble y volver, puertas, ascensor y pisos, pantalla completa con «Auto», personalizar y guardar, flechas del teclado, y los cuatro idiomas. Sin errores.
+- Oficina, en 1750, 1985 y 2150, sin errores:
+  - Las seis salas, en teléfono y en computador.
+  - Tocar un mueble, caminar hasta él, abrirlo y volver.
+  - Tocar el suelo, el botón de acción, el rayo y el minimapa.
+  - Joystick: caminar, chocar con los muebles y salir por una puerta.
+  - Entrar de vuelta por la misma puerta; el ascensor, el edificio y sus pisos.
+  - Flechas del teclado, pantalla completa con «Auto», personalizar y guardar, y los cuatro idiomas.
 - Vida comercial: 60 acciones en los seis medios y en todas las etapas (2005–2022), sin errores.
 - Política de contenido: cero bloqueos indebidos en todas las pestañas, fichas y en francés.
 

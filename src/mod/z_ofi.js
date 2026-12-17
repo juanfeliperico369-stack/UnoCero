@@ -1,4 +1,4 @@
-// Oficina en píxeles: tu estudio visto en perspectiva, con estaciones de trabajo, pasillo de departamentos y edificio
+// Oficina en píxeles: tu oficina en vista cenital y los departamentos en perspectiva, con pasillo y edificio
 const OXS = { modo: "sala", sala: "ofi", px: 5.5, py: 5.5, ruta: [], obj: null, dir: 0, paso: 0, dist: 0, raf: 0, ult: 0, t0: 0, hits: [], prompt: null, bur: [], ev: [], full: 0, vuelta: 0, ver: 0, room: null, rk: "", gato: null, npc: [], anc: {}, k: 3, lw: 0, lh: 0, c0: null, f0: null, a0: null };
 const OX_WH = 34;
 let OXX = 0,
@@ -356,6 +356,7 @@ function oxTrab() {
   return L;
 }
 function oxSalaDef(k) {
+  if (k == "ofi") return oxSalaTD();
   const y = yr(),
     I = [],
     seats = [],
@@ -418,7 +419,7 @@ function oxSalaDef(k) {
     W({ m: "R", k: "ven", a: 4, b: 5.4, h0: 10, h1: 27 });
     W({ m: "R", k: "poster", a: 6, b: 7.1, h0: 9, h1: 24, i: 0, st: "fran" });
     W({ m: "R", k: "poster", a: 7.5, b: 8.6, h0: 9, h1: 24, i: 1, st: "fran" });
-    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dpas" });
+    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dofi" });
     W({ m: "L", k: "tax", a: 5.6, b: 7.6, h0: 10, h1: 25, st: "tax" });
     F({ k: "estante", x: 0, y: 3, w: 0.8, d: 2, h: 18, st: "mat" });
     F({ k: "mesa", x: 3, y: 4, w: 3, d: 1.4, h: 7, st: "guion", maqs: [3.5, 4.5, 5.5], maqs2: [3.5, 4.5, 5.5] });
@@ -432,7 +433,7 @@ function oxSalaDef(k) {
     W({ m: "R", k: "ven", a: 3.8, b: 5.2, h0: 10, h1: 27 });
     W({ m: "R", k: "pantalla", a: 5.8, b: 8, h0: 10, h1: 24, st: y >= 2005 ? "strm" : y >= 1950 ? "tv" : "dist" });
     W({ m: "R", k: "aviso", a: 8.5, b: 9.5, h0: 12, h1: 22, st: "pir" });
-    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dpas" });
+    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dofi" });
     W({ m: "L", k: "plano", a: 5.2, b: 7.8, h0: 9, h1: 24, st: "cons" });
     F({ k: "caja", x: 0.05, y: 3, w: 0.9, d: 0.9, h: 11, st: "banco" });
     F({ k: "mesa", x: 2, y: 5, w: 2, d: 1, h: 7, st: "dist", maqs: [2.5, 3.5] });
@@ -443,7 +444,7 @@ function oxSalaDef(k) {
   } else if (k == "tal") {
     W({ m: "R", k: "pizarra", a: 0.6, b: 3.4, h0: 9, h1: 25, st: "aca", verde: 1 });
     W({ m: "R", k: "telon", a: 5.6, b: 9.9, h0: 0, h1: 31 });
-    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dpas" });
+    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dofi" });
     W({ m: "L", k: "espejo", a: 3.4, b: 4.6, h0: 4, h1: 27, st: "avat" });
     if (oxDeco("cua")) W({ m: "L", k: "poster", a: 6, b: 7.2, h0: 9, h1: 24, i: 2 });
     F({ k: "tarima", x: 6, y: 0.4, w: 3.8, d: 2.4, h: 3, st: "cast" });
@@ -456,7 +457,7 @@ function oxSalaDef(k) {
     W({ m: "R", k: "mapa", a: 0.6, b: 4.6, h0: 8, h1: 27, st: "mapa" });
     W({ m: "R", k: "pantalla", a: 5.2, b: 6.8, h0: 11, h1: 23, st: "nws", noti: 1 });
     W({ m: "R", k: "barras", a: 7.2, b: 9.6, h0: 9, h1: 25, st: "rank" });
-    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dpas" });
+    W({ m: "L", k: "puerta", a: 0.9, b: 2.1, h0: 0, h1: 23, st: "dofi" });
     W({ m: "L", k: "poster", a: 3.2, b: 4.4, h0: 9, h1: 24, i: 3, st: "prem" });
     W({ m: "L", k: "rivales", a: 5, b: 7.4, h0: 10, h1: 24, st: "riv" });
     W({ m: "L", k: "cal", a: 8.1, b: 8.8, h0: 12, h1: 22, st: "cal" });
@@ -465,7 +466,10 @@ function oxSalaDef(k) {
     F({ k: "mueble", x: 8.3, y: 3, w: 0.8, d: 0.8, h: 7, st: "tend", glo: 1 });
     if (oxDeco("pla")) F({ k: "planta", x: 9.25, y: 9.25, w: 0.5, d: 0.5, h: 3 });
   }
-  // Celdas ocupadas y celdas desde donde se usa cada estación
+  return oxRejilla(k, N, M, I, seats, ent);
+}
+// Celdas ocupadas y celdas desde donde se usa cada estación
+function oxRejilla(k, N, M, I, seats, ent) {
   const G = [];
   for (let i = 0; i < N; i++) G.push(new Array(M).fill(0));
   const ok = (i, j) => i >= 0 && j >= 0 && i < N && j < M;
@@ -486,7 +490,10 @@ function oxSalaDef(k) {
       for (let q = Math.floor(o.a); q < Math.ceil(o.b); q++)
         if (q + 0.5 >= o.a && q + 0.5 <= o.b) {
           n0++;
-          o.m == "R" ? (pon(o.st, q, 0), G[q] && G[q][0] && pon(o.st, q, 1)) : (pon(o.st, 0, q), G[0][q] && pon(o.st, 1, q));
+          if (o.m == "R") pon(o.st, q, 0), G[q] && G[q][0] && pon(o.st, q, 1);
+          else if (o.m == "E") pon(o.st, N - 1, q), G[N - 1][q] && pon(o.st, N - 2, q);
+          else if (o.m == "S") pon(o.st, q, M - 1), G[q] && G[q][M - 1] && pon(o.st, q, M - 2);
+          else pon(o.st, 0, q), G[0][q] && pon(o.st, 1, q);
         }
       if (!n0) {
         const q = Math.floor((o.a + o.b) / 2);
@@ -587,6 +594,7 @@ function oxCamino(R, a, b, metas) {
   return null;
 }
 function oxSala(k, pg2) {
+  const de = OXS.modo == "edi" ? (yr() < 1880 && k == "ofi" ? "esc" : "asc") : "d" + OXS.sala;
   OXS.modo = "sala";
   OXS.sala = k;
   OXS.ruta = [];
@@ -594,11 +602,14 @@ function oxSala(k, pg2) {
   OXS.rk = "";
   const R = oxRoom();
   let e = R.ent;
-  if (k == "pas" && OXS.desde && R.ST["d" + OXS.desde]) e = R.ST["d" + OXS.desde][0];
+  const pu = de != "d" + k && R.ST[de];
+  if (pu && pu.length) e = pu[Math.floor((pu.length - 1) / 2)];
+  OXS.bur = [];
+  OXS.cam = null;
+  OXS.joy = null;
   OXS.px = e[0] + 0.5;
   OXS.py = e[1] + 0.5;
   OXS.dir = 0;
-  OXS.desde = k == "pas" ? OXS.desde : k;
   if (pg2) oxRefresca();
 }
 function oxModo(m) {
@@ -1205,8 +1216,8 @@ function oxPremios() {
   S.pj.forEach((x) => (x.aw || []).forEach((z) => (/GANADOR/.test(z) ? g++ : p++)));
   return { g, p: Math.min(p, 6) };
 }
-function oxGato(c, o, t) {
-  const B = oxP(o.x, o.y, 0),
+function oxGato(c, o, t, B0) {
+  const B = B0 || oxP(o.x, o.y, 0),
     f = o.dir & 1 ? -1 : 1,
     a = o.anda ? Math.floor(o.dist * 6) & 1 : 0,
     R = (dx, dy, w, h, col) => oxR(c, f > 0 ? B[0] + dx : B[0] - dx - w, B[1] + dy, w, h, col);
@@ -1223,6 +1234,7 @@ function oxGato(c, o, t) {
 }
 // Dibuja la sala en el lienzo pequeño (OXS.buf) y lo amplía con píxeles nítidos
 function oxPinta(cv, t, prev) {
+  if (oxRoom().td) return oxPintaTD(cv, t, prev);
   const R = oxRoom(),
     dpr = Math.min(3, window.devicePixelRatio || 1),
     par = cv.parentElement,
@@ -1389,6 +1401,8 @@ function oxPinta(cv, t, prev) {
       return [x0, y2 - h, w, h];
     };
   pill(8 * dpr, 30 * dpr, oxN(OXSA[R.k][0]) + " · " + y, "rgba(10,14,24,.72)", OXSA[R.k][1]);
+  OXS.ui = [];
+  oxMini(v, cv, dpr);
   // Letreros de las puertas del pasillo
   R.I.filter((o) => o.mur && o.sala).forEach((o) => {
     const p = oxPR((o.a + o.b) / 2, o.h1 + 5),
@@ -1458,6 +1472,9 @@ function oxIni() {
   if (!cv || cv._ox) return;
   cv._ox = 1;
   cv.addEventListener("pointerdown", oxToca);
+  cv.addEventListener("pointermove", oxJoyMov);
+  cv.addEventListener("pointerup", oxJoyFin);
+  cv.addEventListener("pointercancel", oxJoyFin);
   oxRoom();
   if (!OXS.raf) OXS.raf = requestAnimationFrame(oxLoop);
 }
@@ -1471,7 +1488,8 @@ function oxLoop(t) {
   oxMueve(dt);
   if (OXS.trab > 0) OXS.trab -= dt;
   const lento = CFG.anim === false || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
-  if (t - OXS.ult < (lento && !OXS.ruta.length ? 500 : 66)) return;
+  if (t - OXS.ult < (lento && !OXS.ruta.length && !OXS.joy ? 500 : 66)) return;
+  if (typeof hojaAbierta == "function" && hojaAbierta()) return;
   const r = cv.getBoundingClientRect();
   if (r.bottom < 0 || r.top > window.innerHeight) return;
   OXS.ult = t;
@@ -1489,11 +1507,13 @@ function oxDentro(P, x, y) {
   return d;
 }
 function oxToca(e) {
+  if (OXS.room && OXS.room.td) return oxTocaTD(e);
   const cv = e.currentTarget,
     r = cv.getBoundingClientRect(),
     dpr = cv.width / r.width,
     X = (e.clientX - r.left) * dpr,
     Y = (e.clientY - r.top) * dpr;
+  if (oxUI(X, Y)) return;
   if (OXS.prompt) {
     const q = OXS.prompt.r;
     if (X >= q[0] && X <= q[0] + q[2] && Y >= q[1] && Y <= q[1] + q[3]) return oxVe(OXS.prompt.st);

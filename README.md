@@ -16,7 +16,7 @@ Simulador de un estudio de arte de 1700 a 2300: cine, series, videojuegos, teatr
 ## Desarrollo
 - `src/base.html`: el motor del juego.
 - `src/mod/*.js` y `src/mod/*.css`: los módulos, que se cargan en orden alfabético.
-  - `z_ofi.js` es la oficina en píxeles.
+  - `z_ofi.js` es la oficina en píxeles (departamentos, pasillo, edificio y personalizar) y `z_ofi2.js`, tu oficina en vista cenital con joystick, minimapa y botones.
   - `z_vida.js` es la vida comercial de las obras.
 - `python3 tools/build.py`: arma `dist/INDUSTRY_ART.html`.
 - `ED=estudio OUT=dist/INDUSTRY_ART_Estudio.html python3 tools/build.py`: arma la Edición Estudio.

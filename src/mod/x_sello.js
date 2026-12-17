@@ -67,7 +67,7 @@ musica41H = function () {
     a = O.length
       ? `<div class="c" translate="no"><h3 style="margin:0 0 6px">${esc(tx4("Quieren firmar contigo", "They want to sign with you", "Ils veulent signer avec toi", "Querem assinar com você"))}</h3><div class="m">${esc(tx4("Solistas, bandas, dúos, grupos, orquestas y DJs que llegan solos: crean su propia música, tu sello les da la infraestructura y se queda con la mitad de lo que publican.", "Solo artists, bands, duos, groups, orchestras and DJs who come on their own: they make their own music, your label gives them the infrastructure and keeps half of what they release.", "Solistes, groupes, duos, ensembles, orchestres et DJ qui viennent d'eux-mêmes : ils créent leur musique, ton label leur offre l'infrastructure et garde la moitié de ce qu'ils publient.", "Solistas, bandas, duplas, grupos, orquestras e DJs que chegam sozinhos: criam sua própria música, seu selo dá a infraestrutura e fica com metade do que publicam."))}</div>${O.map(
           (o, k) =>
-            `<div class="c sub"><div class="k"><b>${esc(o.n)}</b><span class="m">${esc(LL(ART41[o.a]))} · ${o.m.length} · ${nfc(o.fans)} fans</span></div><div class="m">${o.m
+            `<div class="c sub"><div class="k"><b>${esc(o.n)}</b><span class="m">${esc(trVis(LL(ART41[o.a])))} · ${o.m.length} · ${nfc(o.fans)} fans</span></div><div class="m">${o.m
               .map((id) => S.tl[id])
               .filter(Boolean)
               .map((t) => esc(t.n) + " (" + esc(RO[t.r]) + ", " + tx4("música", "music", "musique", "música") + " " + bndMus41(t) + ")")
