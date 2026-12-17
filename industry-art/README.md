@@ -115,11 +115,12 @@ node build/verificar_1_0.js <index-1.6.6.html> index.html <partida.json> [es,en,
 ## Android
 
 La 1.0 se firma con una clave nueva (`industry-art-subida.jks`, alias `industryart`, certificado
-`CN=OneZero, OU=Industry Art`, SHA-256 `FC:F2:B8:2F:…:25:6E`). Es la clave de subida para todas las
+`CN=OneZero, OU=Industry Art`, SHA-256 `4B:BB:E3:83:…:2E:D2`, creada el 17 de diciembre de 2026). La del 3 de
+noviembre (`FC:F2:B8:2F:…:25:6E`) se perdió al reiniciarse el entorno. Es la clave de subida para todas las
 actualizaciones. **No está en el repositorio** (`.gitignore` bloquea `*.jks`): guárdala tú, con su contraseña,
 en al menos dos sitios.
 
-- `versionCode 19`, `versionName "1.0"` (la 1.0 con los temas nuevos). Cada actualización necesita un `versionCode` mayor.
+- `versionCode 20`, `versionName "1.0"` (la 1.0 con la oficina). Cada actualización necesita un `versionCode` mayor.
 - Para publicar en Play Store se sube el AAB. Con la firma de apps de Play, Google firma lo que reciben los usuarios.
   Si algún día pierdes la clave de subida, se puede pedir que la restablezcan desde Play Console.
 
@@ -137,3 +138,8 @@ Necesita Java (con `javac` y `jarsigner`) y Python 3.
 
 Si cambias el código nativo de la app (la Activity, los permisos o el ícono), genera la plantilla de nuevo desde
 Android Studio. Es el AAB de release sin firmar, con `base/assets/index.html` quitado.
+
+## Documentación
+
+`docs/` trae la biblia del proyecto, el informe de relevo, los derechos de autor con las huellas de cada entrega,
+la guía para reclamar derechos, el análisis de patentes y el estudio de mercado con el plan de lanzamiento.
