@@ -165,13 +165,29 @@ Estas huellas identifican los archivos exactos de la versión 1.0 publicada en e
 
 - El HTML que va dentro del `.apk` (`assets/public/index.html`) y del `.aab` (`base/assets/public/index.html`) es idéntico byte a byte a `dist/INDUSTRY_ART.html` (MD5 `cde269fdb0027cd93d89f582d9e15297`).
 - Ese `.apk` y ese `.aab` son el versionCode 16, firmados con la llave anterior, que se perdió.
-- **La versión se vuelve a armar como versionCode 17** con la llave nueva, la oficina en píxeles y la vida comercial. Al cerrar esa versión, agrega aquí sus tres huellas en una tabla nueva («versionCode 17») sin borrar esta.
+- La versión se volvió a armar como versionCode 17 con la llave nueva, la oficina en píxeles y la vida comercial. Sus huellas están en la tabla siguiente.
 - Desde el commit `258c96d`, `dist/INDUSTRY_ART.html` en el repositorio ya es una compilación de esa ronda y no coincide con este depósito. Para recuperar el HTML exacto de la 1.0: `git show baded05:dist/INDUSTRY_ART.html > INDUSTRY_ART_1.0_vc16.html`.
+
+### versionCode 17 (17 de diciembre de 2026)
+
+| Archivo | Tamaño (bytes) | SHA-256 |
+|---|---|---|
+| `dist/INDUSTRY_ART.html` | 5.955.308 | `7dae406becc12fbb4efbf1aa5e6d4ca8a14bb9da50f9b2c61531a6206dd3bf09` |
+| `dist/INDUSTRY_ART_1.0.apk` | 2.521.473 | `9c6079b2300bb5146a31ce8135df53886c9deee3798d965cf358260d4f82f26c` |
+| `dist/INDUSTRY_ART_1.0.aab` | 2.519.978 | `11574abbaed44578bb7977e960865d319c4ec43e2e4abf30ea6a7c0f7ef7681b` |
+| `dist/INDUSTRY_ART_Estudio.html` | 5.955.334 | `c75f1cffe0466df1d00592f2b9d65addf64f559a51fc484d3c2c50fddcabfb43` |
+| `dist/INDUSTRY_ART_Estudio_1.0.apk` | 2.521.473 | `8239dc2c47290b86dbef8092993a79165ae7b2c014c46508abf07a5bafb92c81` |
+| `dist/INDUSTRY_ART_Estudio_1.0.aab` | 2.520.010 | `1604afba247dd65202929eeb23de0370e56d1450c781c51ecd96df381cdd0cda` |
+
+- El HTML de cada app es idéntico byte a byte al de `dist/` de su edición.
+- **Firmas:**
+  - Edición principal: llave `industryart`, huella del certificado `36:49:BB:4D:76:64:4B:CC:3B:45:80:41:86:9C:8F:DE:D8:D4:4D:58:5C:55:75:9B:B4:34:37:F1:52:20:05:0C`.
+  - Edición Estudio: llave `industryart-estudio`, huella `29:56:DD:D0:AB:78:76:A1:2C:B3:ED:11:CC:34:14:F2:1D:EA:8D:46:1C:ED:9E:2D:7A:D6:D6:6D:12:1F:E5:5E`.
 
 Para calcularlas:
 
 ```bash
-sha256sum dist/INDUSTRY_ART.html dist/INDUSTRY_ART_1.0.apk dist/INDUSTRY_ART_1.0.aab
+sha256sum dist/INDUSTRY_ART*.html dist/INDUSTRY_ART*.apk dist/INDUSTRY_ART*.aab
 ```
 
 ---

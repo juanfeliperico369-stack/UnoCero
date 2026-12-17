@@ -182,10 +182,10 @@ public class MainActivity extends Activity {
     @Override
     public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest q) {
       Uri u = q.getUrl();
-      String e = u.getScheme();
+      String sc = u.getScheme();
       // El juego no se conecta a nada: cualquier pedido a otro sitio se corta aquí
       if (!HOST.equals(u.getHost())) {
-        if ("http".equals(e) || "https".equals(e) || "ws".equals(e) || "wss".equals(e))
+        if ("http".equals(sc) || "https".equals(sc) || "ws".equals(sc) || "wss".equals(sc))
           return new WebResourceResponse("text/plain", "utf-8", 403, "Forbidden", null, null);
         return null;
       }

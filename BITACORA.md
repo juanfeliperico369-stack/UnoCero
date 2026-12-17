@@ -614,6 +614,17 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
   - Flechas del teclado, pantalla completa con «Auto», personalizar y guardar, y los cuatro idiomas.
 - Vida comercial: 60 acciones en los seis medios y en todas las etapas (2005–2022), sin errores.
 - Política de contenido: cero bloqueos indebidos en todas las pestañas, fichas y en francés.
+- Prueba de estrés, sin errores ni textos rotos:
+  - Con la versión final: español 1990–2008 en teléfono (3.520 pulsaciones) y francés 2060–2080 en pantalla ancha (3.566).
+  - Antes de la oficina cenital: español 1995–2012 (3.577), inglés 2040–2060 (3.615), francés 1890–1910 (3.360) y portugués 1960–1980 (3.506).
+- Partidas automáticas 1700–1800, 1800–1900, 1900–2000, 2000–2120 y 2120–2300, sin errores ni quiebra.
+- Traducción al portugués estable (`estable.js` vacío). Se corrigieron dos casos dentro de bloques que no se traducen solos:
+  - El nombre de la franquicia en «Parque de una de tus obras».
+  - El tipo de grupo en los sellos de música.
+  - También el botón «Documento de la historia».
+- Edición Estudio: abre en la oficina a pantalla completa.
+- Apps: el HTML de cada una es idéntico al de `dist/`. `bundletool validate`, `apksigner` y `jarsigner` correctos. Paquetes `com.industryart.juego` y `com.industryart.estudio`, versionCode 17.
+- Las huellas SHA-256 de los seis archivos están en `docs/DERECHOS_DE_AUTOR.md`.
 
 ## Lo que queda pendiente
 - Probar la app en un teléfono real. Aquí no se puede: el contenedor no tiene la aceleración que necesita el emulador de Android. El envoltorio se probó en Chromium con el mismo origen y el mismo puente.
