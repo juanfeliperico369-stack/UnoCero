@@ -1,15 +1,18 @@
-dist/.code.js
-node_modules/
+# Claves de firma y secretos: nunca al repositorio
 *.jks
 *.keystore
+*.keystore.*
 *.p12
 *.pfx
 *.pem
 *.key
-*.keystore.*
 .env
 .env.*
 *secret*
 *contrasena*
 *password*
+LEEME-CLAVE.txt
+# Archivos de trabajo
 dist/.code.js
+node_modules/
+.herramientas/
