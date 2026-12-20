@@ -1,3 +1,4 @@
+// Origen: módulo de oficina de la rama claude/industry-art-v40-final (src/mod/z_ofi2.js), con enganches para el ambiente «Aventura».
 // Tu oficina en vista cenital de tres cuartos: cámara que sigue al personaje, joystick, botón de acción, minimapa y cuatro puertas
 const OXT = 16,
   OXWH = 26;
@@ -689,7 +690,7 @@ function oxPintaTD(cv, t, prev) {
     dpr = Math.min(3, window.devicePixelRatio || 1),
     par = cv.parentElement,
     cw = Math.max(240, Math.floor(par.clientWidth)),
-    ch = prev ? Math.round(cw * 0.62) : OXS.full ? Math.max(260, Math.floor(window.innerHeight - (par.querySelector(".pxbar") || { offsetHeight: 40 }).offsetHeight - (par.querySelector(".pxst") || { offsetHeight: 0 }).offsetHeight - 40)) : Math.min(Math.round(cw * 0.72), Math.round(window.innerHeight * 0.6)),
+    ch = prev ? Math.round(cw * 0.62) : OXS.full ? Math.max(260, Math.floor(window.innerHeight - (par.querySelector(".pxbar") || { offsetHeight: 40 }).offsetHeight - (par.querySelector(".pxst") || { offsetHeight: 0 }).offsetHeight - 40)) : Math.min(Math.round(cw * 0.92), Math.round(window.innerHeight * 0.64)),
     mx0 = -34,
     mx1 = R.N * T + 34,
     my0 = -WH - 40,
@@ -769,6 +770,7 @@ function oxPintaTD(cv, t, prev) {
     c.fillRect(x - 30, yy - 30, 60, 60);
     c.globalAlpha = 1;
   });
+  if (typeof oxSKSuelo == "function") oxSKSuelo(c, R, CX, CY, t);
   const hits = [],
     anc = {},
     cerca = OXS.ruta.length ? null : oxCerca(),
@@ -849,6 +851,7 @@ function oxPintaTD(cv, t, prev) {
     oxR(c, x - 3, yy, 7, 1, "#ffffff");
     oxR(c, x, yy - 2, 1, 5, "#ffffff");
   }
+  if (typeof oxSKLuz == "function") oxSKLuz(c, R, CX, CY, t, LW, LH);
   const v = cv.getContext("2d"),
     S2 = k * dpr;
   v.imageSmoothingEnabled = false;

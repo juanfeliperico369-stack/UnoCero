@@ -1,0 +1,44 @@
+# INDUSTRY ART · Plan por fases (vivo)
+
+Plan flexible: cada fase se puede reabrir si aparece una falla o una idea mejor. Estados: **Completado**, **En proceso**, **Pendiente**, **No completado**.
+Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y completas, nada de demos; diseño original (inspirarse, nunca copiar); divertido, atractivo, intuitivo y profundo; trabajo quirúrgico sin pruebas largas salvo que el autor las pida; cada IA deja su registro aquí y en `docs/RELEVO.md`.
+
+## Fase 0 · Estabilizar (20‑dic)
+| Pedido | Estado |
+|---|---|
+| Unir las dos líneas del 17‑dic (modular `src/` + optimizada `industry-art/`) en una rama, sin perder historia | Completado |
+| Llevar a la línea modular el rendimiento de la 1.0 optimizada, los 221 temas, autoguardado cada 3 meses, informe de errores y versión web PWA (`tools/pulido.py`) | Completado |
+| Ambiente «Aventura» de la oficina en la línea modular (`src/mod/z_ofi3.js`) | Completado |
+| Un solo comando arma las dos ediciones: `tools/armar.sh` | Completado |
+| Política de contenido: permite el Worker del guardado y la PWA (`worker-src 'self' blob:`, `manifest-src 'self'`) | Completado |
+| APK y AAB 1.1 (versionCode 21) firmadas de las dos ediciones con llaves nuevas fuera del repositorio | Completado |
+| Publicar la web 1.1 en `gh-pages` | Pendiente (falta el visto bueno del autor) |
+
+## Fase 1 · Oficina híbrida (pedido del autor con referencias de mazmorra en píxeles y simulador de estudio)
+| Pedido | Estado |
+|---|---|
+| Tu oficina en vista cenital con ambones; los cuartos isométricos quedan *fuera* de la oficina, tras sus 4 puertas | Completado (base) |
+| Estilo híbrido más marcado: muros de bloque en los 4 lados, contorno oscuro en muebles y personas, HUD enmarcado de juego de acción | En proceso |
+| Al alejar la cámara se ven, tras las 4 puertas, las antesalas de cada departamento con su gente trabajando | Pendiente |
+| Botón de acercar/alejar en la oficina | Pendiente |
+| Más diseños para personalizar (suelos, muros, muebles, personaje) | Pendiente |
+
+## Fase 2 · Industria más profunda (sin quitar nada)
+| Pedido | Estado |
+|---|---|
+| Vida comercial por medio y época (demo, preventa, DLC, temporadas, giras, vinilo, sincronización, bolsillo, audiolibro…) | Completado (`src/mod/z_vida.js`) |
+| Videojuegos: acceso anticipado, servicio en vivo con métricas, plataformas y certificación | Pendiente |
+| Música: regalías por streaming, catálogo y masters, colaboraciones, festivales | Pendiente |
+| Mismo repaso para cine, series, teatro y libros | Pendiente |
+
+## Fase 3 · Ediciones
+| Pedido | Estado |
+|---|---|
+| Original (`com.onezero.industryart`) y Estudio (`com.onezero.industryart.estudio`), mismo juego y partidas compatibles, firmas distintas | Completado (1.1) |
+| Estudio con mejoras propias: arranque en la oficina, desbloqueo progresivo de ambones para no saturar al nuevo jugador | En proceso |
+
+## Fase 4 · Documentos y lanzamiento
+| Pedido | Estado |
+|---|---|
+| Biblia, derechos de autor, reclamo, patentes posibles, mercado y futuro | Completado (1.0) · actualizar a 1.1: Pendiente |
+| Prueba completa (todas las pantallas, 4 idiomas, partidas largas, teléfono real) | Pendiente: solo cuando el proyecto esté por terminar |

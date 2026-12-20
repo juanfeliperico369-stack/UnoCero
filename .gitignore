@@ -16,3 +16,5 @@ LEEME-CLAVE.txt
 dist/.code.js
 node_modules/
 .herramientas/
+dist/.base*.html
+dist/*.etapaA.html

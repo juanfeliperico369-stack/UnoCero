@@ -1,5 +1,12 @@
 # INDUSTRY ART — Informe de relevo
 
+> **Al 20‑dic‑2026 (manda sobre lo de abajo):**
+> - Hay **una sola línea**: la modular (`src/`), rama `claude/determined-sagan-6nvnny`. La línea optimizada (`industry-art/`) quedó unida y se conserva como historia; sus mejoras viven ahora en `tools/pulido.py` y `tools/pulido/`.
+> - Armar: `tools/armar.sh` (base + módulos + pulido, las dos ediciones y sus carpetas web). Versión 1.1, versionCode 21.
+> - Paquetes: Original `com.onezero.industryart`, Estudio `com.onezero.industryart.estudio`, llaves `industryart` e `industryart-estudio` (RSA 4096, en poder del autor, fuera del repositorio). Huellas SHA-256 de los certificados: Original `eb166b5f…a100947a`, Estudio `6852324d…bdf42ee` (completas en `BITACORA.md`).
+> - Qué sigue y su estado: `docs/PLAN-POR-FASES.md`. Lo de abajo describe la estructura y sigue vigente donde no choque.
+
+
 Para quien sigue mañana con el proyecto. Léelo junto con `README.md`, `BITACORA.md` (todos los cambios y pruebas) y `SECURITY.md`. El diseño del juego está en `docs/BIBLIA.md`.
 
 ---

@@ -642,3 +642,11 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - **Cobertura de idiomas:** `node tools/cov2.js fr salida.txt [largo máximo]` recorre las pestañas, el creador (detallado y rápido) de los seis medios, los ajustes y el plan de salida, y lista los textos que siguen en español.
 - **Textos largos sin traducir:** `node tools/huecos.js salida.json` juega 17 años en español y lista los trozos que el francés o el portugués dejan en español (los números van como «#»).
 - **Estabilidad de la traducción:** `node tools/estable.js fr salida.txt` lista los textos que cambiarían si se tradujeran otra vez. Debe salir vacío: un texto inestable hace que la traducción de la pantalla no termine nunca.
+
+## Ronda 20‑dic‑2026 · Estabilización 1.1 (versionCode 21)
+- Líneas unidas (modular + optimizada + historia 1.6.x) en `claude/determined-sagan-6nvnny`.
+- `tools/pulido.py`: rendimiento de franquicias, catálogo de streaming por páginas, guardado en Worker, diccionarios FR/PT diferidos, autoguardado cada 3 meses, informe de errores, búsquedas sin tildes, 221 temas, web PWA.
+- Oficina: ambiente «Aventura» (`z_ofi3.js`).
+- Prueba rápida: partida 1985–1990 y oficina abierta, sin errores.
+- Huellas SHA-256: HTML Original `6bb2f645…e920`, HTML Estudio `3acbe55d…6bac`; APK Original `a3b09162…6a94`, APK Estudio `c6eeefcc…4dc8`; AAB Original `7b8991f9…0982`, AAB Estudio `a327feef…b2b2`.
+- Certificados: Original `eb166b5f49f9b16885c6426e47c52bca50674d2808f8fdc2670bb352a100947a`; Estudio `6852324d31316d7b6e10061dbbb06a49af1732d45feead57b25d9621bfdf42ee`.

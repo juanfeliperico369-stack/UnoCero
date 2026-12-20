@@ -1,3 +1,4 @@
+// ===== Oficina: motor (cuartos isométricos, pasillo, edificio, personalizar) =====
 // Oficina en píxeles: tu oficina en vista cenital y los departamentos en perspectiva, con pasillo y edificio
 const OXS = { modo: "sala", sala: "ofi", px: 5.5, py: 5.5, ruta: [], obj: null, dir: 0, paso: 0, dist: 0, raf: 0, ult: 0, t0: 0, hits: [], prompt: null, bur: [], ev: [], full: 0, vuelta: 0, ver: 0, room: null, rk: "", gato: null, npc: [], anc: {}, k: 3, lw: 0, lh: 0, c0: null, f0: null, a0: null };
 const OX_WH = 34;
@@ -141,7 +142,10 @@ const oxRm = (k) => {
   const o = ofx(),
     r = o.rm[k] || {},
     d = OXSA[k];
-  return { pi: r.pi != null ? r.pi : d[2], pa: r.pa != null ? r.pa : d[3] };
+  return {
+    pi: r.pi != null ? r.pi : typeof oxSKDef == "function" ? oxSKDef(k, "pi", d[2]) : d[2],
+    pa: r.pa != null ? r.pa : typeof oxSKDef == "function" ? oxSKDef(k, "pa", d[3]) : d[3],
+  };
 };
 const oxDeco = (k) => {
   const d = OXDE.find((x) => x[0] == k);
