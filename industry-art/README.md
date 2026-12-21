@@ -1,4 +1,6 @@
-# Industry Art · 1.0.2
+# Industry Art · 1.0.3
+
+**1.0.3 (22‑dic‑2026):** servicio en vivo para videojuegos (desde 2009): ingresos semanales que decaen con los años, costo fijo de servidores, balance en la ficha, cierre manual o automático tras 12 semanas en pérdida. APK `versionCode 23`.
 
 **1.0.2 (21‑dic‑2026):** vida comercial de las obras (`build/vida_1_0.js`): al final de la ficha de cada obra propia, las jugadas reales de su industria antes y después del estreno, cada una desde su año, con costo, espera, tope de usos e historial. Versión de las APK: `versionCode 22`, `1.0.2`.
 

@@ -2,7 +2,9 @@
 
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
-> **Lo vigente (21‑dic, 1.0.2):** la vida comercial de las obras ya está en la línea definitiva (`build/vida_1_0.js`, panel al final de la ficha de cada obra).
+> **Lo vigente (22‑dic, 1.0.3):** servicio en vivo de los videojuegos en la vida comercial (`vivo` y `cierre` en `build/vida_1_0.js`, cobro y cierre automático en el evento `semana`). APK `versionCode 23`.
+>
+> **Antes (1.0.2):** la vida comercial de las obras ya está en la línea definitiva (`build/vida_1_0.js`, panel al final de la ficha de cada obra).
 >
 > **Antes (1.0.1):** rama `claude/eager-cerf-k4d4w0` (parte de `ccr-01f9f92a-e2haoe`). Lee `docs/PLAN.md` (pedidos con su estado y fases). La 1.0.1 trae la oficina Bastión (`build/oficina/ofi_bastion.js`), CSP y las dos ediciones en `dist/` armadas con `android/armar.sh` y llaves nuevas (ver README › Android 1.0.1). Lo siguiente es la fase 2: industrias vivas.
 >
