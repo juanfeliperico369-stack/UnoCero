@@ -42,3 +42,9 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 |---|---|
 | Biblia, derechos de autor (huellas 1.3), patentes posibles: actualizados a 1.3 · reclamo y mercado siguen vigentes desde la 1.0 | Completado (1.3) |
 | Prueba completa (todas las pantallas, 4 idiomas, partidas largas, teléfono real) | Pendiente: solo cuando el proyecto esté por terminar |
+
+## Transversal
+| Pedido | Estado |
+|---|---|
+| Skill `industry-art` compartida en los otros 10 repositorios (`.claude/skills/` y `.agents/skills/`) con instrucciones de instalación por IA | Completado (21‑dic) |
+| Prueba completa con teléfono real | Pendiente: al cierre del proyecto, cuando el autor lo pida |
