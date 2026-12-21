@@ -156,7 +156,7 @@ La **ficha pop** es una tarjeta para compartir con la portada que diseñó el ju
 - 112 logros (algunos ocultos) y metas.
 - Eventos con requisitos verosímiles: nadie te invita a dar clases sin prestigio, y ninguna decisión de un evento se lleva más del 20 % de la caja.
 
-### 6.10 Vida comercial (solo en la rama alterna; pendiente de traer a la 1.0 definitiva)
+### 6.10 Vida comercial (en la 1.0 definitiva desde la 1.0.2, `build/vida_1_0.js`)
 Panel en la ficha de cada obra propia con lo que la industria real hace antes y después del estreno. Cada acción existe solo desde su año, tiene costo (una parte del presupuesto actualizado), espera entre usos, máximo de usos, rendimientos decrecientes si se repite mucho en un año e historial en la ficha.
 
 | Etapa | Acciones |
