@@ -2,7 +2,7 @@
 
 > **Al 20‑dic‑2026 (manda sobre lo de abajo):**
 > - Hay **una sola línea**: la modular (`src/`), rama `claude/determined-sagan-6nvnny`. La línea optimizada (`industry-art/`) quedó unida y se conserva como historia; sus mejoras viven ahora en `tools/pulido.py` y `tools/pulido/`.
-> - Armar: `tools/armar.sh` (base + módulos + pulido, las dos ediciones y sus carpetas web). Versión 1.1, versionCode 21.
+> - Armar: `tools/armar.sh` (base + módulos + pulido, las dos ediciones y sus carpetas web). Versión 1.2, versionCode 22 (la 1.1 fue el 21).
 > - Paquetes: Original `com.onezero.industryart`, Estudio `com.onezero.industryart.estudio`, llaves `industryart` e `industryart-estudio` (RSA 4096, en poder del autor, fuera del repositorio). Huellas SHA-256 de los certificados: Original `eb166b5f…a100947a`, Estudio `6852324d…bdf42ee` (completas en `BITACORA.md`).
 > - Web publicada (21‑dic): Original en `https://juanfeliperico369-stack.github.io/UnoCero/`, Estudio en `…/UnoCero/estudio/` (rama `gh-pages`; copiar `dist/web/` a la raíz y `dist/web-estudio/` a `estudio/`, con `og:url` absoluto).
 > - Qué sigue y su estado: `docs/PLAN-POR-FASES.md`. Lo de abajo describe la estructura y sigue vigente donde no choque.

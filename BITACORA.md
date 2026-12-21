@@ -650,3 +650,9 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - Prueba rápida: partida 1985–1990 y oficina abierta, sin errores.
 - Huellas SHA-256: HTML Original `6bb2f645…e920`, HTML Estudio `3acbe55d…6bac`; APK Original `a3b09162…6a94`, APK Estudio `c6eeefcc…4dc8`; AAB Original `7b8991f9…0982`, AAB Estudio `a327feef…b2b2`.
 - Certificados: Original `eb166b5f49f9b16885c6426e47c52bca50674d2808f8fdc2670bb352a100947a`; Estudio `6852324d31316d7b6e10061dbbb06a49af1732d45feead57b25d9621bfdf42ee`.
+
+## Ronda 21‑dic‑2026 · 1.2 (versionCode 22) · Oficina Arcade
+- Ambiente «Arcade» predeterminado (`src/mod/z_ofi4.js`); quien eligió otro ambiente lo conserva. Ganchos nuevos en `z_ofi2.js`: `oxBordesTD`, `oxSKExtra`, `oxSKCapa`, `oxSKHud`, `OXS.lejos`.
+- Antesalas de Creación, Talentos, Negocios y Mundo tras pasillos cortos, con el personal real de cada departamento; tocar a alguien abre su ficha, tocar la antesala lleva a su cuarto isométrico.
+- Prueba rápida: 1985–1987 y 1750–1753, los 5 ambientes, cuartos y lupa, sin errores.
+- Huellas SHA-256: HTML Original `b395a46e…afd8d`, Estudio `18b42973…951cb`. Mismos certificados de firma que la 1.1.

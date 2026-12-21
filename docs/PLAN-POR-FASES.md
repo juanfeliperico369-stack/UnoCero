@@ -18,9 +18,9 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 | Pedido | Estado |
 |---|---|
 | Tu oficina en vista cenital con ambones; los cuartos isométricos quedan *fuera* de la oficina, tras sus 4 puertas | Completado (base) |
-| Estilo híbrido más marcado: muros de bloque en los 4 lados, contorno oscuro en muebles y personas, HUD enmarcado de juego de acción | En proceso |
-| Al alejar la cámara se ven, tras las 4 puertas, las antesalas de cada departamento con su gente trabajando | Pendiente |
-| Botón de acercar/alejar en la oficina | Pendiente |
+| Estilo híbrido «Arcade» (predeterminado): muros de bloque en los 4 lados, contorno oscuro en muebles y personas, marcador enmarcado (`src/mod/z_ofi4.js`) | Completado (1.2) |
+| Al alejar la cámara se ven, tras las 4 puertas, las antesalas de cada departamento con su gente trabajando; tocar una antesala lleva a su cuarto | Completado (1.2) |
+| Botón de lupa para acercar/alejar en la oficina | Completado (1.2) |
 | Más diseños para personalizar (suelos, muros, muebles, personaje) | Pendiente |
 
 ## Fase 2 · Industria más profunda (sin quitar nada)

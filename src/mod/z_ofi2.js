@@ -691,13 +691,15 @@ function oxPintaTD(cv, t, prev) {
     par = cv.parentElement,
     cw = Math.max(240, Math.floor(par.clientWidth)),
     ch = prev ? Math.round(cw * 0.62) : OXS.full ? Math.max(260, Math.floor(window.innerHeight - (par.querySelector(".pxbar") || { offsetHeight: 40 }).offsetHeight - (par.querySelector(".pxst") || { offsetHeight: 0 }).offsetHeight - 40)) : Math.min(Math.round(cw * 0.92), Math.round(window.innerHeight * 0.64)),
-    mx0 = -34,
-    mx1 = R.N * T + 34,
-    my0 = -WH - 40,
-    my1 = R.M * T + 34,
+    BB = typeof oxBordesTD == "function" ? oxBordesTD(R) : [-34, R.N * T + 34, -WH - 40, R.M * T + 34],
+    mx0 = BB[0],
+    mx1 = BB[1],
+    my0 = BB[2],
+    my1 = BB[3],
     wW = mx1 - mx0,
     wH = my1 - my0,
-    k = Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
+    k0 = Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
+    k = !prev && OXS.lejos ? Math.max(1, Math.ceil(k0 / 2)) : k0,
     LW = Math.floor(cw / k),
     LH = Math.floor(ch / k);
   if (cv.width != Math.round(LW * k * dpr) || cv.height != Math.round(LH * k * dpr)) {
@@ -804,11 +806,16 @@ function oxPintaTD(cv, t, prev) {
   (R.gente || []).forEach((g) => g && L.push({ y: g.y + 0.25, x: g.x, tp: 1, o: g }));
   if (OXS.gato) L.push({ y: OXS.gato.y + 0.2, x: OXS.gato.x, tp: 3, o: OXS.gato });
   L.push({ y: OXS.py + 0.25, x: OXS.px, tp: 4 });
+  if (typeof oxSKExtra == "function") oxSKExtra(R).forEach((e) => L.push({ y: e.y, x: e.x, tp: 5, o: e }));
   L.sort((a, b) => a.y - b.y || a.x - b.x);
   const yo = oxYo(),
     mu = OXMU[ofx().mu % OXMU.length][1];
-  L.forEach((d) => {
-    if (d.tp == 0) {
+  const pintaL = (c) => L.forEach((d) => {
+    if (d.tp == 5) {
+      const e = d.o;
+      e.pinta(c, CX, CY, t);
+      if (e.hit) hits.push({ st: e.hit, gente: /^tl:/.test(e.hit) ? 1 : 0, poly: e.poly(CX, CY) });
+    } else if (d.tp == 0) {
       const o = d.o,
         X = Math.round(o.x * T) - CX,
         Y = Math.round(o.y * T) - CY,
@@ -843,6 +850,7 @@ function oxPintaTD(cv, t, prev) {
       anc.yo = [OXS.px * T, OXS.py * T - 18];
     }
   });
+  if (!(typeof oxSKCapa == "function" && oxSKCapa(c, pintaL, LW, LH))) pintaL(c);
   // Destino al tocar el suelo
   if (OXS.ruta.length && !OXS.obj) {
     const q = OXS.ruta[OXS.ruta.length - 1],
@@ -882,7 +890,8 @@ function oxPintaTD(cv, t, prev) {
     pill(x, yy, n, "rgba(10,14,24,.82)", OXSA[d[0]][1], "c", 9.5);
   });
   // Panel del estudio (en pantalla completa; en la tarjeta ya está arriba)
-  if (OXS.full) {
+  if (typeof oxSKHud == "function" && oxSKHud(v, u, W2, H2)) {
+  } else if (OXS.full) {
   const pr = S.pj.filter((p) => p.st == 0 && p.pw),
     av = pr.length ? pr.reduce((s, p) => s + (1 - (p.pl || 0) / p.pw), 0) / pr.length : 0,
     fans = S.fans || 0,
