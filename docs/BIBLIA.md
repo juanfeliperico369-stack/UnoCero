@@ -236,6 +236,14 @@ La pestaña Estudio abre en tu oficina, en píxeles. Todo se dibuja con código 
 
 ---
 
+## 9b. Novedades 1.1 a 1.3 (diciembre de 2026)
+
+- **Una sola línea del juego (1.1):** rendimiento de la versión optimizada, 221 temas nuevos, autoguardado cada 3 meses, informe de errores y versión web instalable, sobre el código modular.
+- **Oficina Arcade (1.2), predeterminada:** muros de bloque en los cuatro lados, contorno oscuro en muebles y personas y marcador enmarcado de dinero, producción y fans. Tras cada puerta, un pasillo llega a la antesala de Creación, Talentos, Negocios o Mundo, con el personal real del estudio trabajando. La lupa aleja la cámara para ver el conjunto. Los cuartos isométricos siguen detrás de cada antesala.
+- **Industria más profunda (1.3):** acceso anticipado, juego como servicio, eventos en vivo, nube y móviles, creadores de contenido y edición completa en videojuegos; colaboraciones, sesión acústica, festivales, auditoría de regalías, edición deluxe y masters en música; estreno en festival de cine, gira teatral y feria del libro.
+- **Guía «siguiente paso» (1.3):** una sola sugerencia en la oficina (crear, lanzar, contratar o avanzar la semana) que se toca para ir allí. Nunca bloquea nada y se oculta en Personalizar.
+- **Ediciones:** Original y Estudio comparten juego y partidas; la Estudio abre en la oficina a pantalla completa. Paquetes y firmas distintos.
+
 ## 10. Resumen del modelo de datos
 
 Toda la partida vive en un objeto global `S`, que se guarda entero como JSON. Las configuraciones del jugador van aparte en `CFG`.

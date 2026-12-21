@@ -40,5 +40,5 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 ## Fase 4 · Documentos y lanzamiento
 | Pedido | Estado |
 |---|---|
-| Biblia, derechos de autor, reclamo, patentes posibles, mercado y futuro | Completado (1.0) · actualizar a 1.1: Pendiente |
+| Biblia, derechos de autor (huellas 1.3), patentes posibles: actualizados a 1.3 · reclamo y mercado siguen vigentes desde la 1.0 | Completado (1.3) |
 | Prueba completa (todas las pantallas, 4 idiomas, partidas largas, teléfono real) | Pendiente: solo cuando el proyecto esté por terminar |

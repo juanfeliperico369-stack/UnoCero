@@ -192,6 +192,22 @@ sha256sum dist/INDUSTRY_ART*.html dist/INDUSTRY_ART*.apk dist/INDUSTRY_ART*.aab
 
 ---
 
+
+### versionCode 23 · versión 1.3 (21 de diciembre de 2026)
+
+Rama `claude/determined-sagan-6nvnny`, commit `d924762`. Certificados: Original `eb166b5f49f9b16885c6426e47c52bca50674d2808f8fdc2670bb352a100947a` · Estudio `6852324d31316d7b6e10061dbbb06a49af1732d45feead57b25d9621bfdf42ee`.
+
+| Archivo | Tamaño (bytes) | SHA-256 |
+|---|---|---|
+| `dist/INDUSTRY_ART.html` | 6.035.260 | `bdbba28babbb88c528d00930062c43f5c52d07895614386f9150d79cd7de1d1a` |
+| `dist/INDUSTRY_ART_1.3.apk` | 2.595.201 | `9bc37d037c3a827ac1d0c75b7e8f722de70cad315b7b1f520bdfc6b788c660d8` |
+| `dist/INDUSTRY_ART_1.3.aab` | 2.592.829 | `b346cf7b714280834d2ea17dc2da8652b10bebf3fa2a834076928d6c7db5b931` |
+| `dist/INDUSTRY_ART_Estudio.html` | 6.035.286 | `6eaee4b0046e00145c452d1701bc8fefbb4a35756c4f105c160b9c910ab181a2` |
+| `dist/INDUSTRY_ART_Estudio_1.3.apk` | 2.595.201 | `2dd0b1ce01b4e8414f9c935b9681f9767bf5fb55d6e95d2fde6a0132fc2d3f31` |
+| `dist/INDUSTRY_ART_Estudio_1.3.aab` | 2.592.857 | `178e3f18c0479da82b8ca6ddb92922ac3043efe95f3c8669f663c39d4c17d5c8` |
+
+Las versiones 1.1 (versionCode 21) y 1.2 (22) tienen sus huellas en `BITACORA.md`. Para el depósito ante la DNDA conviene usar esta 1.3: es la primera con las dos líneas del juego unidas, la oficina Arcade y la vida comercial completa.
+
 ## 7. Evidencia que conviene guardar
 
 1. **Historial de git completo**, con fechas y mensajes. El primer commit es del 27 de octubre de 2026. Haz copias del repositorio entero (`git clone --mirror`) en al menos dos lugares fuera de GitHub.

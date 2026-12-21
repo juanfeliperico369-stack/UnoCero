@@ -102,6 +102,7 @@ La ley de propiedad industrial también excluye los programas de computación y 
 ### 3.5 Otros elementos revisados
 
 - **Oficina en píxeles:** salas isométricas dibujadas por código, sin imágenes, con objetos de cada época, caminos entre muebles y estaciones que abren pantallas. Arte previo muy alto en juegos de gestión con oficinas y edificios por pisos. Patentabilidad baja como invención. Si se quiere proteger la **apariencia**, existe el registro de diseño de interfaces gráficas en la Unión Europea y la patente de diseño en Estados Unidos, ambos con un plazo de gracia de 12 meses para la divulgación del propio diseñador (verifica las condiciones y si la oficina colombiana acepta interfaces como diseño industrial).
+- **Oficina Arcade con antesalas (1.2):** una sala central vista desde arriba cuyas cuatro puertas llevan, por pasillos cortos, a antesalas donde trabaja el personal real de cada departamento; alejar la cámara muestra el conjunto, y tocar una antesala lleva al cuarto isométrico del departamento. Es una forma de navegar menús de gestión moviendo un personaje. Arte previo alto (juegos de gestión y de mazmorras). No patentable como invención en Colombia; protegible su apariencia como diseño de interfaz donde exista esa figura y, siempre, por derecho de autor.
 - **Vida comercial, embudo de verosimilitud, clasificación por contenido, crossovers y demás sistemas del juego:** son reglas de juego. Excluidos. Se protegen sus textos y su código con derecho de autor.
 
 ---
