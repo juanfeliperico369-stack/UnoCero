@@ -309,6 +309,12 @@ function oxSKHud(v, u, W2, H2) {
     v.fillText(String(f[3]), bx + ww / 2, yy + rh / 2 + u * 0.5, ww - 4 * u);
   });
   v.textAlign = "left";
+  // Siguiente paso: una sola sugerencia, sin bloquear nada (se oculta en Personalizar)
+  const sg = oxARPaso();
+  if (sg && ofx().guia !== 0) {
+    const q = oxPill(v, u, x0 - 6 * u, y0 - 6 * u + bh + 22 * u, "➜ " + sg[1], "rgba(217,180,124,.95)", "#2b1d14", "l", 9.5);
+    OXS.ui.push({ x: q[0], y: q[1], w: q[2], h: q[3], f: sg[0] });
+  }
   // Lupa: acercar o alejar
   const r = 13 * u,
     cx = W2 - 10 * u - r,
@@ -336,3 +342,42 @@ function oxSKHud(v, u, W2, H2) {
   OXS.ui.push({ x: cx, y: cy, r: r * 1.25, f: () => ((OXS.lejos = OXS.lejos ? 0 : 1), (OXS.cam = null)) });
   return 1;
 }
+
+// El paso que más ayuda ahora, según el estado del estudio
+function oxARPaso() {
+  const P = S.pj.filter((p) => !p.rvo && p.id >= 0),
+    t = (e, n, f, p) => oxT(e, n, f, p);
+  if (P.some((p) => p.st == 1 || p.st == 2)) return [() => oxVe("proy"), t("Tablero: lanza tu obra lista", "Board: release your finished work", "Tableau : sors ton œuvre prête", "Quadro: lance sua obra pronta")];
+  if (!P.some((p) => p.st == 0)) return [() => oxVe("crea"), t("Mesa de creación: empieza una obra", "Creation desk: start a work", "Bureau de création : lance une œuvre", "Mesa de criação: comece uma obra")];
+  if (!(S.stf || []).length && P.length > 1) return [() => oxVe("pers"), t("Talentos: contrata a tu equipo", "Talent: hire your team", "Talents : recrute ton équipe", "Talentos: contrate sua equipe")];
+  if (!AUTO.on) return [() => act("adv", 1), t("Avanza una semana (⚡)", "Advance one week (⚡)", "Avance d'une semaine (⚡)", "Avance uma semana (⚡)")];
+  return null;
+}
+
+// Más diseños para personalizar (al final de cada lista: las partidas guardadas conservan sus elecciones)
+OXPI.push(
+  [["Obsidiana", "Obsidian", "Obsidienne", "Obsidiana"], "#2c2a36", "#3a3746", "ajedrez"],
+  [["Mosaico hidráulico", "Encaustic tile", "Carreau ciment", "Ladrilho hidráulico"], "#2f6f73", "#e2d3b5", "ajedrez"],
+  [["Cubierta de barco", "Ship deck", "Pont de navire", "Convés de navio"], "#8b6a43", "#7a5a36", "tabla"],
+  [["Arena", "Sand", "Sable", "Areia"], "#d8bb86", "#c9aa75", "liso"],
+  [["Jade", "Jade", "Jade", "Jade"], "#4f9a7f", "#3f8a6f", "marmol"],
+  [["Circuito", "Circuit", "Circuit", "Circuito"], "#10261f", "#3df28a", "neon"],
+);
+OXPA.push(
+  [["Vino", "Wine", "Lie-de-vin", "Vinho"], "#6e2c3a", ""],
+  [["Musgo", "Moss", "Mousse", "Musgo"], "#5d6e3f", "ladrillo"],
+  [["Cobalto", "Cobalt", "Cobalt", "Cobalto"], "#2c3f7a", "puntos"],
+  [["Adobe", "Adobe", "Adobe", "Adobe"], "#c9a77a", "ladrillo"],
+  [["Noche estrellada", "Starry night", "Nuit étoilée", "Noite estrelada"], "#1d2142", "puntos"],
+);
+OXMU.push(
+  [["Ébano", "Ebony", "Ébène", "Ébano"], "#2a1e1a"],
+  [["Jade", "Jade", "Jade", "Jade"], "#4f9a7f"],
+  [["Rosa", "Pink", "Rose", "Rosa"], "#d98aa0"],
+  [["Oro", "Gold", "Or", "Ouro"], "#c9a227"],
+);
+OXAL.push(
+  [["Turquesa", "Turquoise", "Turquoise", "Turquesa"], "#2a9d9a"],
+  [["Naranja", "Orange", "Orange", "Laranja"], "#d0702a"],
+  [["Gris piedra", "Stone grey", "Gris pierre", "Cinza-pedra"], "#5c6373"],
+);

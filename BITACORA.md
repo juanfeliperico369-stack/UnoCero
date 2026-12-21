@@ -656,3 +656,10 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - Antesalas de Creación, Talentos, Negocios y Mundo tras pasillos cortos, con el personal real de cada departamento; tocar a alguien abre su ficha, tocar la antesala lleva a su cuarto isométrico.
 - Prueba rápida: 1985–1987 y 1750–1753, los 5 ambientes, cuartos y lupa, sin errores.
 - Huellas SHA-256: HTML Original `b395a46e…afd8d`, Estudio `18b42973…951cb`. Mismos certificados de firma que la 1.1.
+
+## Ronda 21‑dic‑2026 · 1.3 (versionCode 23) · Industria más profunda y guía
+- `src/mod/z_vida2.js`: 15 acciones nuevas de vida comercial (videojuegos, música, cine, teatro, libros), en 4 idiomas.
+- Guía «siguiente paso» en la oficina Arcade (`oxARPaso`), opción en Personalizar.
+- 18 diseños nuevos para personalizar, al final de cada lista (partidas compatibles).
+- Prueba rápida: partida 2016–2024 con todas las acciones nuevas ejecutadas, personalizar con los diseños nuevos; sin errores.
+- Huellas SHA-256: HTML Original `bdbba28b…de1d1a`, Estudio `6eaee4b0…b181a2`. Mismos certificados.
