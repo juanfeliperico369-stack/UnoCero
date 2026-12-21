@@ -12,7 +12,7 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 | Un solo comando arma las dos ediciones: `tools/armar.sh` | Completado |
 | Política de contenido: permite el Worker del guardado y la PWA (`worker-src 'self' blob:`, `manifest-src 'self'`) | Completado |
 | APK y AAB 1.1 (versionCode 21) firmadas de las dos ediciones con llaves nuevas fuera del repositorio | Completado |
-| Publicar la web 1.1 en `gh-pages` | Pendiente (falta el visto bueno del autor) |
+| Publicar la web 1.1 en `gh-pages`: Original en https://juanfeliperico369-stack.github.io/UnoCero/ y Estudio en …/UnoCero/estudio/ | Completado (21‑dic) |
 
 ## Fase 1 · Oficina híbrida (pedido del autor con referencias de mazmorra en píxeles y simulador de estudio)
 | Pedido | Estado |
