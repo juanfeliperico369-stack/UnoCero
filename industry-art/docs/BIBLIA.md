@@ -240,7 +240,9 @@ La pestaña Estudio abre en tu oficina, en píxeles. Todo se dibuja con código 
 
 **Ampliar:** modo a pantalla completa con fecha, caja, +1 semana y Automático, para ver la oficina mientras corre la simulación.
 
-**Código:** `industry-art/build/oficina/`. El motor de la oficina (`ofi_motor.js`, `ofi_cenital.js`) viene de la rama alterna. El ambiente Aventura está en `ofi_aventura.js`. La Edición Estudio de la rama alterna no forma parte de la 1.0 definitiva.
+**Bastión (1.0.1):** cámara cercana (toda la sala, cerca o muy cerca), muros gruesos de bloques con el vacío afuera, estandartes del estudio, contorno y sombra en muebles y personas, y tu gente en racha con llamas y burbujas de +puntos. Tus creativos ocupan los puestos libres de la oficina.
+
+**Código:** `industry-art/build/oficina/` (`ofi_bastion.js` para el Bastión). El motor de la oficina (`ofi_motor.js`, `ofi_cenital.js`) viene de la rama alterna. El ambiente Aventura está en `ofi_aventura.js`. La Edición Estudio de la rama alterna no forma parte de la 1.0 definitiva.
 
 ---
 

@@ -248,3 +248,14 @@ Más adelante, si hay mercancía o libros: clase 16 (impresos) y clase 25 (ropa)
 8. **Vigencia:** 10 años renovables. La marca debe **usarse**: tres años seguidos sin uso permiten pedir su cancelación.
 9. **Fuera de Colombia:** con la solicitud colombiana se tiene prioridad de 6 meses (Convenio de París) para pedirla en otros países con la misma fecha. Colombia es parte del **Protocolo de Madrid**: desde la SIC se puede extender la marca a Estados Unidos, la Unión Europea, México y otros miembros en una sola solicitud internacional.
 10. Registra también el dominio web, el nombre de desarrollador en las tiendas y las cuentas en redes con el mismo nombre.
+
+## 1.0.1 (19‑dic‑2026) · huellas SHA‑256
+
+```
+dd5a0bb66edc6cb19a9b976ae81831958f68025ff8bb08ac015651a39fd389b7  INDUSTRY_ART.html
+5eeb988a1ddc7a7f13109d77d09ec9a58766b389d4733538de3057138f911d8a  INDUSTRY_ART_1.0.1.aab
+0bd84e99bca3ae5b9b4a1c599bbcb7be664cafab3f3e7d59cc2ee6f3fec27eab  INDUSTRY_ART_1.0.1.apk
+286eda55837af1aa47e9bd190e98849c9fc82f34c9a28d6e3d3784d894b9a2e8  INDUSTRY_ART_Estudio.html
+d4dca5b01f23295041c16020e5eb8a8b691cd53662af72171fdb0a2f369ec543  INDUSTRY_ART_Estudio_1.0.1.aab
+457019d64f1c604c2759b1457013e692e37424fa5c9a8e81cd5f7a069c2570a8  INDUSTRY_ART_Estudio_1.0.1.apk
+```

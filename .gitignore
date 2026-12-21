@@ -3,3 +3,6 @@
 *.keystore
 *.p12
 LEEME-CLAVE.txt
+*.pass
+.env
+*.pem
