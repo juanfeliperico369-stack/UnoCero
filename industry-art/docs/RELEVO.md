@@ -1,6 +1,6 @@
 # INDUSTRY ART 1.0 — Informe de relevo
 
-Para quien siga con el proyecto. Al 17 de diciembre de 2026.
+Para quien siga con el proyecto (y para las otras IAs que lo relevan). Al 22 de diciembre de 2026.
 
 ## 1. Dónde está todo
 
@@ -96,3 +96,26 @@ cd ../ghp && git add -A && git commit -m "…" && git push origin gh-pages
 4. Publicar `web/` en `gh-pages` y comprobar el enlace.
 5. Anotar las huellas SHA-256 en `DERECHOS_DE_AUTOR.md` (sección 6).
 6. Commit, push y una etiqueta (`git tag v1.0.x`).
+
+## 9. Estado de lo pedido
+
+| Pedido | Estado |
+|---|---|
+| Crasheo del catálogo, optimización, versión 1.0 | Completado |
+| Temas nuevos (705), web instalable, informe de errores | Completado |
+| Oficina estilo mazmorra en píxeles (ambones, 4 puertas, ambientes) | Completado |
+| Documentos: biblia, derechos, reclamo, patentes, mercado, relevo | Completado |
+| Clave de Android nueva y APK/AAB firmados (versionCode 21) | Completado |
+| Seguridad: nombres importados o de la sala LAN sin HTML, escapes en las pantallas de medios y Periódico, política de contenido (CSP) | Completado |
+| Segunda edición (otra firma, mismas partidas, mejoras propias) | No completado |
+| Videojuegos y música más profundos (vida comercial de la rama alterna) | No completado |
+| Skills y plugins compartidos para otras IAs | No completado |
+| Prueba en teléfono real | No completado (la hace el titular) |
+
+## 10. Reglas de trabajo (del titular)
+
+- Cada versión sale completa y profesional, nunca demo.
+- El diseño es original: las referencias inspiran, no se copian.
+- El juego tiene que ser divertido, intuitivo y profundo.
+- Trabajo preciso y sin gasto innecesario: pruebas largas solo cuando el titular las pida o antes de publicar.
+- Actualizar este relevo y la tabla de estado en cada entrega.

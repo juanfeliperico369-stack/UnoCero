@@ -190,6 +190,14 @@ for old, new, n in [
 ]:
     h = rep(h, old, new, n, 'busca ' + old[:30])
 
+# ------------------------------------------------------------------ 14. seguridad: nombres escapados donde faltaba y política de contenido
+h = rep(h, 'dual(`Tú (${S.pn}) eres el productor ejecutivo mayoritario', 'dual(`Tú (${esc(S.pn)}) eres el productor ejecutivo mayoritario', 1, 'xss pn')
+_i = h.index('<p class="peri-op">')
+_j = h.index('</p>', _i)
+_seg = h[_i:_j].replace('${mio.n}', '${esc(mio.n)}').replace('${S.sn}', '${esc(S.sn)}')
+h = h[:_i] + _seg + h[_j:]
+h = rep(h, '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">', '<meta http-equiv="Content-Security-Policy" content="default-src \'self\' data: blob:; script-src \'self\' \'unsafe-inline\' blob:; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data: blob:; font-src \'self\' data:; connect-src \'self\' data: blob:; worker-src \'self\' blob:; media-src \'self\' data: blob:; frame-src \'self\' data: blob:; object-src \'none\'; base-uri \'none\'; form-action \'none\'"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">', 1, 'csp')
+
 # ------------------------------------------------------------------ edificio animado: datos calculados una vez por repintado, no en cada fotograma
 h = rep(h, '''  if (z) edif(z.c, z.w, z.h, t, edifDatos());''', '''  if (z) edif(z.c, z.w, z.h, t, edifD9());''', 1, 'edC')
 
