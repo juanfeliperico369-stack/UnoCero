@@ -1,7 +1,7 @@
 // Industry Art · service worker de la versión web.
 // Sirve el juego desde la caché (abre al instante y sin conexión) y la actualiza en segundo plano:
 // una versión nueva subida al servidor se usa a partir de la siguiente vez que se abre.
-const CACHE = "industry-art-1.3-6eaee4b004";
+const CACHE = "industry-art-1.4-30bd20e15d";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icono-192.png", "icono-512.png", "icono-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
