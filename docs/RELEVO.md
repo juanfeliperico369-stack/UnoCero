@@ -1,6 +1,11 @@
 # INDUSTRY ART — Informe de relevo
 
-> **Al 20‑dic‑2026 (manda sobre lo de abajo):**
+> **Al 22‑dic‑2026 (1.5, manda sobre lo de abajo):**
+> - La rama `claude/eager-cerf-k4d4w0` unió la línea estable 1.4 (`claude/determined-sagan-6nvnny`) y le sumó el mando en la oficina (`src/mod/z_ofi5.js`) y el servicio en vivo con balance (`src/mod/z_vida.js`). Versión 1.5, versionCode 25. Las dos ramas Claude deben seguir desde aquí.
+> - Firmas de la 1.5: se firmó con las llaves de esta sesión (Original alias `industryart`, certificado SHA‑256 `C9:92:E2:5F…C0:FC:F3`; Estudio alias `industryartestudio`, `76:2D:71:70…21:70:96`), entregadas al autor en un zip y fuera del repositorio. No son las de la 1.1–1.4 (`eb166b5f…`, `6852324d…`): quien tenga instalada una 1.4 exporta la partida, desinstala e instala la 1.5. **Antes de Google Play el autor elige una sola llave por edición y no la cambia nunca más.**
+> - Web: se arma aparte con `SITIO=https://juanfeliperico369-stack.github.io/UnoCero/` (y `…/estudio/` para la Estudio) para que `og:url` sea absoluto; `dist/web*` del repositorio va sin `SITIO`.
+>
+> **Al 20‑dic‑2026:**
 > - Hay **una sola línea**: la modular (`src/`), rama `claude/determined-sagan-6nvnny`. La línea optimizada (`industry-art/`) quedó unida y se conserva como historia; sus mejoras viven ahora en `tools/pulido.py` y `tools/pulido/`.
 > - Armar: `tools/armar.sh` (base + módulos + pulido, las dos ediciones y sus carpetas web). Versión 1.4, versionCode 24 (1.1 = 21, 1.2 = 22, 1.3 = 23).
 > - Paquetes: Original `com.onezero.industryart`, Estudio `com.onezero.industryart.estudio`, llaves `industryart` e `industryart-estudio` (RSA 4096, en poder del autor, fuera del repositorio). Huellas SHA-256 de los certificados: Original `eb166b5f…a100947a`, Estudio `6852324d…bdf42ee` (completas en `BITACORA.md`).

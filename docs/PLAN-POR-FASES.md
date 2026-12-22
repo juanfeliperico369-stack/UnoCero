@@ -22,6 +22,8 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 | Al alejar la cámara se ven, tras las 4 puertas, las antesalas de cada departamento con su gente trabajando; tocar una antesala lleva a su cuarto | Completado (1.2) |
 | Botón de lupa para acercar/alejar en la oficina; desde la 1.4 la vista alejada cabe entera en el teléfono | Completado (1.4) |
 | Más diseños para personalizar: 6 suelos, 5 paredes, 4 maderas y 3 alfombras nuevas | Completado (1.3) |
+| Mando (gamepad) en la oficina: palanca o cruceta caminan, A usa el ambón o la puerta, B cierra, Start pasa la semana (`src/mod/z_ofi5.js`) | Completado (1.5) |
+| Pisos del edificio que se recorren y más decoración por época | Pendiente |
 
 ## Fase 2 · Industria más profunda (sin quitar nada)
 | Pedido | Estado |
@@ -29,6 +31,8 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 | Vida comercial por medio y época (demo, preventa, DLC, temporadas, giras, vinilo, sincronización, bolsillo, audiolibro…) | Completado (`src/mod/z_vida.js`) |
 | Videojuegos: acceso anticipado, juego como servicio, eventos en vivo, nube y móviles, creadores de contenido, edición completa (`src/mod/z_vida2.js`) | Completado (1.3) · métricas de jugadores en la ficha y certificación de plataforma (`src/mod/z_vida3.js`): Completado (1.4) |
 | Música: colaboraciones, sesión acústica, festivales, auditoría de regalías, edición deluxe, recuperar o regrabar los masters | Completado (1.3) |
+| Servicio en vivo con balance propio: ingreso semanal que decae, costo de servidores, «● En vivo · balance» en la ficha, cierre manual o automático tras 12 semanas en pérdida (`z_vida.js`, acciones `vivo` y `cierre`) | Completado (1.5) |
+| Regalías por reproducción visibles por canción y acceso anticipado con votos de la comunidad | Pendiente |
 | Cine (estreno en festival), teatro (gira), libros (feria del libro) | Completado (1.3) · series: doblaje, sindicación, escenas en redes, pódcast oficial, reunión del elenco: Completado (1.4) |
 
 ## Fase 3 · Ediciones
@@ -40,6 +44,7 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 ## Fase 4 · Documentos y lanzamiento
 | Pedido | Estado |
 |---|---|
+| Web 1.5 publicada en `gh-pages` (Original y /estudio/) y APK/AAB 1.5 (versionCode 25) | Completado (22‑dic) |
 | Biblia, derechos de autor (huellas 1.3), patentes posibles: actualizados a 1.3 · reclamo y mercado siguen vigentes desde la 1.0 | Completado (1.3) |
 | Prueba completa (todas las pantallas, 4 idiomas, partidas largas, teléfono real) | Pendiente: solo cuando el proyecto esté por terminar |
 

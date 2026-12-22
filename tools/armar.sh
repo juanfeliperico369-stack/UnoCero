@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export NODE_PATH="${NODE_PATH:-$(npm root -g)}"
-export VERN="${VERN:-1.1}"
+export VERN="${VERN:-1.5}"
 OUT=dist/.base.html python3 tools/build.py
 node --check dist/.code.js
 python3 tools/pulido.py dist/.base.html dist/INDUSTRY_ART.html dist/web

@@ -626,6 +626,21 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - Apps: el HTML de cada una es idéntico al de `dist/`. `bundletool validate`, `apksigner` y `jarsigner` correctos. Paquetes `com.industryart.juego` y `com.industryart.estudio`, versionCode 17.
 - Las huellas SHA-256 de los seis archivos están en `docs/DERECHOS_DE_AUTOR.md`.
 
+## Ronda 1.5 (22‑dic‑2026)
+- Une la 1.4 (rama `claude/determined-sagan-6nvnny`) con la rama `claude/eager-cerf-k4d4w0`.
+- Mando en la oficina (`src/mod/z_ofi5.js`) y servicio en vivo con balance y cierre automático (`src/mod/z_vida.js`).
+- Pruebas cortas: el mando camina y Start pasa la semana; servicio en vivo 20 semanas con balance positivo y cierre manual; sin errores de página.
+- APK/AAB versionCode 25. Huellas SHA‑256:
+
+```
+11d9399aadde88a36f01166c3281239a53655bcba3d28c842abc20851d55ff46  dist/INDUSTRY_ART.html
+b1a4e4c5981116a05e3d46ee458248bf973fbc917d924b3fc513473479b10bdf  dist/INDUSTRY_ART_Estudio.html
+49bb11b92430c018cf0b9a7dfca6ce5b96b5b30a14eaf653136b6252166c2dc0  dist/INDUSTRY_ART_1.5.apk
+89161d964c700049f7f116f64fdc49a617501ba9962a149a14b67c84868f5e7d  dist/INDUSTRY_ART_Estudio_1.5.apk
+06183451bec169591bd2042709d753d030bc1ec698a237a4794ec6a09e80585a  dist/INDUSTRY_ART_1.5.aab
+11571b2dc344ed1ebfdb7d81a95c92fbee65f46464d5f664b8883d5ce84e2da5  dist/INDUSTRY_ART_Estudio_1.5.aab
+```
+
 ## Lo que queda pendiente
 - Probar la app en un teléfono real. Aquí no se puede: el contenedor no tiene la aceleración que necesita el emulador de Android. El envoltorio se probó en Chromium con el mismo origen y el mismo puente.
 - De la versión 1.0 no se trajo «Quitar anuncios», porque esta versión no tiene anuncios.

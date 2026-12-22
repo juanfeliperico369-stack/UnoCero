@@ -1,4 +1,6 @@
-# INDUSTRY ART 1.0
+# INDUSTRY ART 1.5
+
+**Jugar en la web:** https://juanfeliperico369-stack.github.io/UnoCero/ (Edición Estudio: …/UnoCero/estudio/). APK: `dist/INDUSTRY_ART_1.5.apk` y `dist/INDUSTRY_ART_Estudio_1.5.apk`.
 
 Simulador de un estudio de arte de 1700 a 2300: cine, series, videojuegos, teatro, música y libros. Creado por OneZero · Infinite Tree. Todos los derechos reservados (ver `LICENSE`).
 
