@@ -48,3 +48,13 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 |---|---|
 | Skill `industry-art` compartida en los otros 10 repositorios (`.claude/skills/` y `.agents/skills/`) con instrucciones de instalación por IA | Completado (21‑dic) |
 | Prueba completa con teléfono real | Pendiente: al cierre del proyecto, cuando el autor lo pida |
+
+## Siguiente: fases 4 a 9 hacia el lanzamiento (detalle en `docs/ESTADO-Y-VALORACION-2026-12-22.md`)
+| Fase | Estado |
+|---|---|
+| 4 · Calidad: batería completa, teléfono real, guardados viejos, gama baja | Pendiente (siguiente) |
+| 5 · Primeros 30 minutos: tutorial jugable en la oficina, equilibrio, metas de largo plazo | Pendiente |
+| 6 · Escritorio (Electron, logros y nube de Steam) y demo | Pendiente |
+| 7 · Tienda y legal: capturas, tráiler, fichas, privacidad, DNDA, marca, repositorio privado | Pendiente |
+| 8 · Marketing: BIG Festival (15‑ene‑2027), página de Steam, videos cortos, Next Fest de junio | Pendiente |
+| 9 · Prueba final completa y lanzamiento (ago–sep 2027) | Pendiente |
