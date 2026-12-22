@@ -663,3 +663,9 @@ Nada de lo anterior se quitó. Lo nuevo se suma encima y todo lo de antes sigue 
 - 18 diseños nuevos para personalizar, al final de cada lista (partidas compatibles).
 - Prueba rápida: partida 2016–2024 con todas las acciones nuevas ejecutadas, personalizar con los diseños nuevos; sin errores.
 - Huellas SHA-256: HTML Original `bdbba28b…de1d1a`, Estudio `6eaee4b0…b181a2`. Mismos certificados.
+
+## Ronda 22‑dic‑2026 · 1.4 (versionCode 24)
+- `src/mod/z_vida3.js`: certificación de plataforma; series (doblaje, sindicación, escenas en redes, pódcast, reunión del elenco); métricas de jugadores en la ficha de cada videojuego (solo informativas).
+- Oficina: la vista alejada se ajusta a la pantalla (escala fraccionaria solo al alejar).
+- Prueba rápida: partida 2014–2020 con las acciones nuevas y la ficha con métricas; vista alejada revisada. Sin errores.
+- Huellas SHA-256: HTML Original `93fe8e44…3120a`, Estudio `30bd20e1…7d31a`. Mismos certificados.

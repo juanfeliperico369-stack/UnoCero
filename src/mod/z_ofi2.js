@@ -699,7 +699,7 @@ function oxPintaTD(cv, t, prev) {
     wW = mx1 - mx0,
     wH = my1 - my0,
     k0 = Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
-    k = !prev && OXS.lejos ? Math.max(1, Math.ceil(k0 / 2)) : k0,
+    k = !prev && OXS.lejos ? Math.max(0.5, Math.min(Math.ceil(k0 / 2), cw / wW, ch / wH)) : k0,
     LW = Math.floor(cw / k),
     LH = Math.floor(ch / k);
   if (cv.width != Math.round(LW * k * dpr) || cv.height != Math.round(LH * k * dpr)) {

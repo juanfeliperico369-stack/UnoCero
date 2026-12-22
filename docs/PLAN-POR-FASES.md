@@ -20,16 +20,16 @@ Reglas de trabajo del autor (20‑dic‑2026): versiones profesionales y complet
 | Tu oficina en vista cenital con ambones; los cuartos isométricos quedan *fuera* de la oficina, tras sus 4 puertas | Completado (base) |
 | Estilo híbrido «Arcade» (predeterminado): muros de bloque en los 4 lados, contorno oscuro en muebles y personas, marcador enmarcado (`src/mod/z_ofi4.js`) | Completado (1.2) |
 | Al alejar la cámara se ven, tras las 4 puertas, las antesalas de cada departamento con su gente trabajando; tocar una antesala lleva a su cuarto | Completado (1.2) |
-| Botón de lupa para acercar/alejar en la oficina | Completado (1.2) |
+| Botón de lupa para acercar/alejar en la oficina; desde la 1.4 la vista alejada cabe entera en el teléfono | Completado (1.4) |
 | Más diseños para personalizar: 6 suelos, 5 paredes, 4 maderas y 3 alfombras nuevas | Completado (1.3) |
 
 ## Fase 2 · Industria más profunda (sin quitar nada)
 | Pedido | Estado |
 |---|---|
 | Vida comercial por medio y época (demo, preventa, DLC, temporadas, giras, vinilo, sincronización, bolsillo, audiolibro…) | Completado (`src/mod/z_vida.js`) |
-| Videojuegos: acceso anticipado, juego como servicio, eventos en vivo, nube y móviles, creadores de contenido, edición completa (`src/mod/z_vida2.js`) | Completado (1.3) · métricas de jugadores y certificación de plataformas: Pendiente |
+| Videojuegos: acceso anticipado, juego como servicio, eventos en vivo, nube y móviles, creadores de contenido, edición completa (`src/mod/z_vida2.js`) | Completado (1.3) · métricas de jugadores en la ficha y certificación de plataforma (`src/mod/z_vida3.js`): Completado (1.4) |
 | Música: colaboraciones, sesión acústica, festivales, auditoría de regalías, edición deluxe, recuperar o regrabar los masters | Completado (1.3) |
-| Cine (estreno en festival), teatro (gira), libros (feria del libro) | Completado (1.3) · repaso de series: Pendiente |
+| Cine (estreno en festival), teatro (gira), libros (feria del libro) | Completado (1.3) · series: doblaje, sindicación, escenas en redes, pódcast oficial, reunión del elenco: Completado (1.4) |
 
 ## Fase 3 · Ediciones
 | Pedido | Estado |
