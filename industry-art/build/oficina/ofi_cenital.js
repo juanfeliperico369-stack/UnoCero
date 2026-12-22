@@ -697,7 +697,7 @@ function oxPintaTD(cv, t, prev) {
     my1 = R.M * T + 34,
     wW = mx1 - mx0,
     wH = my1 - my0,
-    k = typeof oxZoomK == "function" ? oxZoomK(cw, ch, wW, wH, prev) : Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
+    k = Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
     LW = Math.floor(cw / k),
     LH = Math.floor(ch / k);
   if (cv.width != Math.round(LW * k * dpr) || cv.height != Math.round(LH * k * dpr)) {
@@ -733,7 +733,7 @@ function oxPintaTD(cv, t, prev) {
     B.width = LW;
     B.height = LH;
   }
-  let c = B.getContext("2d"),
+  const c = B.getContext("2d"),
     y = yr(),
     ck = ["td", OXS.ver, OXS.rk, mesT(S.t) % 12, S.pj.filter((p) => p.st < 3).length, wk() % 12].join("|");
   if (!OXS.tdC || OXS.tdK != ck) {
@@ -806,10 +806,7 @@ function oxPintaTD(cv, t, prev) {
   L.push({ y: OXS.py + 0.25, x: OXS.px, tp: 4 });
   L.sort((a, b) => a.y - b.y || a.x - b.x);
   const yo = oxYo(),
-    mu = OXMU[ofx().mu % OXMU.length][1],
-    c0 = c;
-  // Capa de muebles y personas: con el ambiente de mazmorra se dibuja aparte para ponerle contorno
-  c = typeof oxCapaE == "function" ? oxCapaE(c0, LW, LH) : c0;
+    mu = OXMU[ofx().mu % OXMU.length][1];
   L.forEach((d) => {
     if (d.tp == 0) {
       const o = d.o,
@@ -828,7 +825,6 @@ function oxPintaTD(cv, t, prev) {
       const g = d.o,
         sx = Math.round(g.x * T) - CX,
         sy = Math.round(g.y * T) + 4 - CY;
-      if (typeof oxBTGente == "function") oxBTGente(c, sx, sy, g, t);
       oxR(c, sx - 4, sy - 19, 9, 9, oxSh(mu, -0.35));
       oxR(c, sx - 4, sy - 19, 9, 1, oxSh(mu, -0.15));
       oxPer(c, sx, sy, Object.assign({}, g, { tec: g.tec && (AUTO.on || OXS.trab > 0 || Math.floor(t / 2400 + g.sem) % 3 != 0) }), t);
@@ -847,10 +843,6 @@ function oxPintaTD(cv, t, prev) {
       anc.yo = [OXS.px * T, OXS.py * T - 18];
     }
   });
-  if (c !== c0) {
-    oxCapaFin(c0, c);
-    c = c0;
-  }
   // Destino al tocar el suelo
   if (OXS.ruta.length && !OXS.obj) {
     const q = OXS.ruta[OXS.ruta.length - 1],
@@ -1005,7 +997,6 @@ function oxPintaTD(cv, t, prev) {
     const r = pill(W2 / 2, H2 - big * 2 - 22 * u, "▶ " + oxN(OXST[cerca][0]), "rgba(10,14,24,.85)", "#ffffff", "c");
     OXS.prompt = { r, st: cerca };
   }
-  if (typeof oxBTUI == "function") oxBTUI(v, dpr, W2, H2, t, anc);
   OXS.anc = anc;
 }
 

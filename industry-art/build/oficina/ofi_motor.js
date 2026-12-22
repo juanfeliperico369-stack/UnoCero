@@ -535,8 +535,7 @@ function oxGente() {
   if (R.k == "neg") pool = L.filter((z) => z.r == "stf" && z.sr >= 3);
   else if (R.k == "cre") pool = L.filter((z) => z.r != "stf" || z.sr <= 2);
   else if (R.k == "tal") pool = L.filter((z) => z.r == "stf" || z.r == 0 || z.r == 6 || z.r == 7);
-  // En tu oficina se sienta primero el personal y, en los puestos libres, tus creativos
-  else if (R.k == "ofi") pool = L.filter((z) => z.r == "stf").concat(L.filter((z) => z.r != "stf"));
+  else if (R.k == "ofi") pool = L.filter((z) => z.r == "stf");
   else if (R.k == "mun") pool = [];
   R.gente = R.seats.map((s, i) => {
     const z = pool[i];

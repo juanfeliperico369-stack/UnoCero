@@ -1,10 +1,4 @@
-# Industry Art · 1.0.4
-
-**1.0.4 (22‑dic‑2026):** mando en la oficina: palanca o cruceta para caminar, A para usar el ambón o la puerta cercana, B para cerrar, Start para pasar la semana. APK `versionCode 24`. Web: <https://juanfeliperico369-stack.github.io/UnoCero/>.
-
-**1.0.3 (22‑dic‑2026):** servicio en vivo para videojuegos (desde 2009): ingresos semanales que decaen con los años, costo fijo de servidores, balance en la ficha, cierre manual o automático tras 12 semanas en pérdida. APK `versionCode 23`.
-
-**1.0.2 (21‑dic‑2026):** vida comercial de las obras (`build/vida_1_0.js`): al final de la ficha de cada obra propia, las jugadas reales de su industria antes y después del estreno, cada una desde su año, con costo, espera, tope de usos e historial. Versión de las APK: `versionCode 22`, `1.0.2`.
+# Industry Art · 1.0
 
 `index.html` es el juego completo en un solo archivo (web y `assets/index.html` de la app de Android).
 
@@ -66,20 +60,6 @@ mezclada con la oficina de un simulador de estudio. Se mueve tocando el suelo o 
 - El motor de la oficina viene de otra sesión de trabajo (`build/oficina/ofi_motor.js` y `ofi_cenital.js`).
   El ambiente Aventura está en `ofi_aventura.js`.
 
-### Bastión (1.0.1, 19‑dic‑2026)
-
-La oficina pasa a verse como una sala de juego de mazmorras en píxeles mezclada con un simulador de estudio
-(`build/oficina/ofi_bastion.js`): cámara cercana que sigue a tu personaje (Personalizar › Cámara: toda la sala,
-cerca o muy cerca, y un botón de lupa en el lienzo), muros gruesos de bloques alrededor de toda la sala con el vacío
-oscuro afuera, estandartes de tu estudio, contorno oscuro y sombra en muebles y personas, y tu gente trabajando en
-sus mesas: en racha arden en llamas y sueltan burbujas de +puntos. En la oficina se sienta primero el personal y en
-los puestos libres tus creativos. Los cuartos isométricos siguen detrás de las cuatro puertas, fuera de la oficina.
-
-## Seguridad (1.0.1)
-
-El HTML trae política de contenido (CSP): solo su propio código y recursos `data:`/`blob:` (y `'self'` para el
-service worker y el manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos; `referrer` apagado.
-
 ## Versión web
 
 `web/` es la carpeta lista para subir tal cual a cualquier hosting estático con HTTPS (GitHub Pages, Netlify,
@@ -132,26 +112,7 @@ node build/verificar_1_0.js <index-1.6.6.html> index.html <partida.json> [es,en,
   lento, registro y copia de errores, búsqueda sin tildes). La web se probó servida por HTTP: service worker activo,
   abre sin conexión y Chrome no reporta errores de instalabilidad.
 
-## Android (1.0.1)
-
-Desde la 1.0.1 las dos ediciones se arman con la app propia endurecida (`android/app/`: WebView servido desde los
-assets, corta pedidos a otros sitios, sin archivos por URL ni depuración) y `android/armar.sh` (aapt2, d8,
-apksigner y bundletool):
-
-```
-BT=<build-tools> VC=21 VN=1.0.1 KSPASSFILE=<pass> KSALIAS=industryart APPID=com.onezero.industryart \
-  android/armar.sh index.html dist/INDUSTRY_ART_1.0.1 <original.jks> <android.jar> <bundletool.jar>
-```
-
-| Edición | Paquete | Firma (SHA‑256 del certificado) |
-|---|---|---|
-| Original | `com.onezero.industryart` | `C9:92:E2:5F:…:C0:FC:F3` (alias `industryart`) |
-| Estudio (abre en la oficina a pantalla completa, `window.IA_ED="estudio"`) | `com.industryart.estudio` | `76:2D:71:70:…:21:70:96` (alias `industryartestudio`) |
-
-Las dos llaves son nuevas (19‑dic‑2026): la del 17‑dic no estaba en el entorno. Las tiene el titular; nunca van al
-repositorio. Quien tenga instalada una APK anterior debe exportar su partida, desinstalar e instalar la nueva.
-
-### Antes (1.0, plantilla)
+## Android
 
 La 1.0 se firma con una clave nueva (`industry-art-subida.jks`, alias `industryart`, certificado
 `CN=OneZero, OU=Industry Art`, SHA-256 `4B:BB:E3:83:…:2E:D2`, creada el 17 de diciembre de 2026). La del 3 de

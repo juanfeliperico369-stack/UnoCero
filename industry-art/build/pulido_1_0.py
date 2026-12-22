@@ -62,7 +62,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "1.0.4";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "1.0";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -212,17 +212,8 @@ bloque = open(os.path.join(AQUI, 'pulido_1_0.js'), encoding='utf-8').read().stri
 # 13. Oficina: motor de la oficina (vista cenital, cuartos isométricos de los departamentos, edificio, personalizar)
 #     y el ambiente «Aventura» encima. Va antes del bloque de pulido para que este quede como envoltorio exterior de pg.
 OFI = os.path.join(AQUI, 'oficina')
-oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_bastion.js', 'ofi_mando.js')) + '\n' + open(os.path.join(AQUI, 'vida_1_0.js'), encoding='utf-8').read().strip('\n')
+oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js'))
 h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + h[b:]
-# 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
-#     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
-CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
-       "media-src data: blob:; font-src data:; connect-src data: blob:; worker-src 'self' blob:; manifest-src 'self'; "
-       "frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
-INI = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
-if not h.startswith(INI):
-    sys.exit('[csp] el documento no empieza como se esperaba')
-h = INI + '<meta http-equiv="Content-Security-Policy" content="' + CSP + '"><meta name="referrer" content="no-referrer">' + h[len(INI):]
 css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n')
 h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></head><body><div id="app">', 1, 'css oficina')
 

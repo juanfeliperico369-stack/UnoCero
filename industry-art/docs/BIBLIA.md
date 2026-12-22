@@ -156,7 +156,7 @@ La **ficha pop** es una tarjeta para compartir con la portada que diseñó el ju
 - 112 logros (algunos ocultos) y metas.
 - Eventos con requisitos verosímiles: nadie te invita a dar clases sin prestigio, y ninguna decisión de un evento se lleva más del 20 % de la caja.
 
-### 6.10 Vida comercial (en la 1.0 definitiva desde la 1.0.2, `build/vida_1_0.js`)
+### 6.10 Vida comercial (solo en la rama alterna; pendiente de traer a la 1.0 definitiva)
 Panel en la ficha de cada obra propia con lo que la industria real hace antes y después del estreno. Cada acción existe solo desde su año, tiene costo (una parte del presupuesto actualizado), espera entre usos, máximo de usos, rendimientos decrecientes si se repite mucho en un año e historial en la ficha.
 
 | Etapa | Acciones |
@@ -240,9 +240,7 @@ La pestaña Estudio abre en tu oficina, en píxeles. Todo se dibuja con código 
 
 **Ampliar:** modo a pantalla completa con fecha, caja, +1 semana y Automático, para ver la oficina mientras corre la simulación.
 
-**Bastión (1.0.1):** cámara cercana (toda la sala, cerca o muy cerca), muros gruesos de bloques con el vacío afuera, estandartes del estudio, contorno y sombra en muebles y personas, y tu gente en racha con llamas y burbujas de +puntos. Tus creativos ocupan los puestos libres de la oficina.
-
-**Código:** `industry-art/build/oficina/` (`ofi_bastion.js` para el Bastión). El motor de la oficina (`ofi_motor.js`, `ofi_cenital.js`) viene de la rama alterna. El ambiente Aventura está en `ofi_aventura.js`. La Edición Estudio de la rama alterna no forma parte de la 1.0 definitiva.
+**Código:** `industry-art/build/oficina/`. El motor de la oficina (`ofi_motor.js`, `ofi_cenital.js`) viene de la rama alterna. El ambiente Aventura está en `ofi_aventura.js`. La Edición Estudio de la rama alterna no forma parte de la 1.0 definitiva.
 
 ---
 
