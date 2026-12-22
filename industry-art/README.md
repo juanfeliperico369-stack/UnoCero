@@ -1,4 +1,6 @@
-# Industry Art · 1.0.3
+# Industry Art · 1.0.4
+
+**1.0.4 (22‑dic‑2026):** mando en la oficina: palanca o cruceta para caminar, A para usar el ambón o la puerta cercana, B para cerrar, Start para pasar la semana. APK `versionCode 24`. Web: <https://juanfeliperico369-stack.github.io/UnoCero/>.
 
 **1.0.3 (22‑dic‑2026):** servicio en vivo para videojuegos (desde 2009): ingresos semanales que decaen con los años, costo fijo de servidores, balance en la ficha, cierre manual o automático tras 12 semanas en pérdida. APK `versionCode 23`.
 

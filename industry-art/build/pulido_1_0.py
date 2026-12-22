@@ -62,7 +62,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "1.0.3";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "1.0.4";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -212,7 +212,7 @@ bloque = open(os.path.join(AQUI, 'pulido_1_0.js'), encoding='utf-8').read().stri
 # 13. Oficina: motor de la oficina (vista cenital, cuartos isométricos de los departamentos, edificio, personalizar)
 #     y el ambiente «Aventura» encima. Va antes del bloque de pulido para que este quede como envoltorio exterior de pg.
 OFI = os.path.join(AQUI, 'oficina')
-oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_bastion.js')) + '\n' + open(os.path.join(AQUI, 'vida_1_0.js'), encoding='utf-8').read().strip('\n')
+oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_bastion.js', 'ofi_mando.js')) + '\n' + open(os.path.join(AQUI, 'vida_1_0.js'), encoding='utf-8').read().strip('\n')
 h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.

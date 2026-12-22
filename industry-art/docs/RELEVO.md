@@ -2,7 +2,9 @@
 
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
-> **Lo vigente (22‑dic, 1.0.3):** servicio en vivo de los videojuegos en la vida comercial (`vivo` y `cierre` en `build/vida_1_0.js`, cobro y cierre automático en el evento `semana`). APK `versionCode 23`.
+> **Lo vigente (22‑dic, 1.0.4):** mando en la oficina (`build/oficina/ofi_mando.js`: palanca o cruceta caminan, A usa, B cierra, Start pasa la semana). Web publicada en `gh-pages` (armada con `SITIO=https://juanfeliperico369-stack.github.io/UnoCero/`). APK `versionCode 24`.
+>
+> **Antes (1.0.3):** servicio en vivo de los videojuegos en la vida comercial (`vivo` y `cierre` en `build/vida_1_0.js`, cobro y cierre automático en el evento `semana`). APK `versionCode 23`.
 >
 > **Antes (1.0.2):** la vida comercial de las obras ya está en la línea definitiva (`build/vida_1_0.js`, panel al final de la ficha de cada obra).
 >
