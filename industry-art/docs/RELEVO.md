@@ -1,6 +1,24 @@
 # INDUSTRY ART 1.0 — Informe de relevo
 
-Para quien siga con el proyecto. Al 17 de diciembre de 2026.
+Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
+
+> **Lo vigente (25‑dic, 2.0) — manda sobre todo lo de abajo:**
+> - **La única base válida es la 1.0 definitiva del autor** (`definitiva-1.0/`, commit `b52bf0a`; se arma desde la 1.6.6 con `build/pulido_1_0.py`).
+> - **No usar como base la línea modular `src/`** (ramas `claude/industry-art-v40-final-mrx6ve` y `claude/determined-sagan-6nvnny`, versiones 1.1 a 1.5): viene de otra base y le falta, entre otras cosas, el modo LAN. El 22‑dic se unió aquí por error y el 25‑dic se revirtió; sigue en la historia. De ella solo se traen módulos sueltos (`build/oficina_alt/`, `build/vida_2_0.js`).
+> - **No publicar en `gh-pages` desde otra rama.** Raíz = nueva; `/alternativa/` = alternativa; `/estudio/` solo redirige.
+> - APK con `android/empaquetar.py` y la clave de subida original del autor (`FC:F2:B8:2F…`), nunca con otra. versionCode 30.
+> - Integrados los arreglos de seguridad de `ccr-01f9f92a-e2haoe` (22‑dic): nombres sin HTML en partidas importadas y en la sala LAN.
+> - Prueba de que las partidas de la 1.0 abren: `node build/pruebas/migra.js <web 1.0> <web nueva> <puerto>`.
+>
+> **Antes (22‑dic, 1.0.4):** mando en la oficina (`build/oficina/ofi_mando.js`: palanca o cruceta caminan, A usa, B cierra, Start pasa la semana). Web publicada en `gh-pages` (armada con `SITIO=https://juanfeliperico369-stack.github.io/UnoCero/`). APK `versionCode 24`.
+>
+> **Antes (1.0.3):** servicio en vivo de los videojuegos en la vida comercial (`vivo` y `cierre` en `build/vida_1_0.js`, cobro y cierre automático en el evento `semana`). APK `versionCode 23`.
+>
+> **Antes (1.0.2):** la vida comercial de las obras ya está en la línea definitiva (`build/vida_1_0.js`, panel al final de la ficha de cada obra).
+>
+> **Antes (1.0.1):** rama `claude/eager-cerf-k4d4w0` (parte de `ccr-01f9f92a-e2haoe`). Lee `docs/PLAN.md` (pedidos con su estado y fases). La 1.0.1 trae la oficina Bastión (`build/oficina/ofi_bastion.js`), CSP y las dos ediciones en `dist/` armadas con `android/armar.sh` y llaves nuevas (ver README › Android 1.0.1). Lo siguiente es la fase 2: industrias vivas.
+>
+> **Prompt de relevo:** «Asume Industry Art en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis (`node --check`) y la conexión de los archivos; pruebas largas solo si el autor las pide. Arma con build/pulido_1_0.py, no edites index.html a mano. Cada versión profesional y completa, diseño propio (inspiración, nunca copia), divertida e intuitiva. Al cerrar: PLAN.md con estados, este relevo y la bitácora al día.»
 
 ## 1. Dónde está todo
 

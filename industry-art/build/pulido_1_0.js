@@ -293,3 +293,31 @@ ajM = function () {
       navigator.serviceWorker.register("sw.js").catch(() => {});
     });
 })();
+// Seguridad: los nombres que llegan de partidas importadas o de la sala LAN no pueden traer HTML
+function limpiaNom9(o, d) {
+  if (!o || typeof o != "object" || (d | 0) > 12) return o;
+  for (const k of Object.keys(o)) {
+    const v = o[k];
+    if (typeof v == "string") {
+      if (/[<>]/.test(v) && /^(n|sn|pn|fn|on|nm|g0|t|txt|m)$/.test(k)) o[k] = v.replace(/[<>]/g, "");
+    } else if (v && typeof v == "object") limpiaNom9(v, (d | 0) + 1);
+  }
+  if (Array.isArray(o)) o.forEach((v, i) => typeof v == "string" && /[<>]/.test(v) && (o[i] = v.replace(/[<>]/g, "")));
+  return o;
+}
+(() => {
+  const c0 = cargarS;
+  cargarS = function (x) {
+    try {
+      limpiaNom9(x);
+    } catch (e) {}
+    return c0.apply(this, arguments);
+  };
+  const l0 = lanRecibe;
+  lanRecibe = function (o) {
+    try {
+      limpiaNom9(o);
+    } catch (e) {}
+    return l0.apply(this, arguments);
+  };
+})();

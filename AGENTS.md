@@ -1,4 +1,8 @@
-# Instrucciones para agentes (Claude, Codex, Gemini, Antigravity, Cursor…) · INDUSTRY ART
+# Instrucciones para agentes (Claude, Codex, Gemini, Antigravity, Cursor…) · Industry Art
 
-Lee primero `docs/PLAN-POR-FASES.md` y `docs/RELEVO.md`. Sigue la skill `industry-art` (`.claude/skills/` y `.agents/skills/`).
-Comando: `tools/armar.sh`. Prueba rápida: `node tools/run.js '...'`. Nunca subas llaves ni contraseñas. Trabaja en ramas.
+- **Empieza por:** `industry-art/docs/PLAN.md` (pedidos y estado), `industry-art/docs/RELEVO.md` (con el prompt de relevo) y `industry-art/docs/BIBLIA.md`.
+- **Skill del proyecto:** `.agents/skills/industry-art/SKILL.md` (Codex, Antigravity, Gemini CLI y Cursor la cargan de `.agents/skills/`; Claude Code de `.claude/skills/`). Para otra IA: pega el contenido del SKILL.md en sus instrucciones.
+- **Skills y plugins del ecosistema** (Hallmark, Modern Web Guidance, find-skills, HyperFrames y las skills de Motor City): con el repositorio `motorcity` al lado, `node ../motorcity/motor.mjs skills --integrar --agente <claude-code|codex|antigravity|gemini-cli|cursor>`.
+- **Base única:** la 1.0 definitiva del autor (`industry-art/definitiva-1.0/`). No uses la línea modular `src/` de otras ramas (1.1 a 1.5) ni publiques desde ellas.
+- **Rama de trabajo:** `claude/eager-cerf-k4d4w0` (2.0). Nadie sube a `main` sin PR.
+- **Reglas:** un solo HTML sin red; no editar `index.html` a mano (se arma con `industry-art/build/pulido_1_0.py`); no romper el guardado; nunca subir llaves; español de Colombia para todo público.

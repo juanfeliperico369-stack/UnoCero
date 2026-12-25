@@ -65,6 +65,10 @@ def main():
     ap.add_argument('--clave', required=True, help='keystore .jks de subida')
     ap.add_argument('--salida', required=True)
     ap.add_argument('--herramientas', default=os.path.join(tempfile.gettempdir(), 'industry-art-android'))
+    ap.add_argument('--alias', default=ALIAS)
+    ap.add_argument('--paquete', default='', help='otra edición: identificador de la app (con --titulo)')
+    ap.add_argument('--titulo', default='INDUSTRY ART')
+    ap.add_argument('--archivo', default='industry-art', help='comienzo del nombre de los archivos')
     a = ap.parse_args()
     pw = os.environ.get('CLAVE_PW') or getpass.getpass('Contraseña de la clave: ')
     bt, aapt2 = herramientas(a.herramientas)
@@ -75,9 +79,9 @@ def main():
         with zipfile.ZipFile(PLANTILLA) as z:
             open(os.path.join(tmp, 'm0.xml'), 'wb').write(z.read('base/manifest/AndroidManifest.xml'))
         sh('javac', '-cp', bt, '-d', tmp, os.path.join(AQUI, 'ParcheManifiesto.java'))
-        sh('java', '-cp', bt + os.pathsep + tmp, 'ParcheManifiesto', os.path.join(tmp, 'm0.xml'), os.path.join(tmp, 'm1.xml'), str(a.codigo), a.nombre)
+        sh('java', '-cp', bt + os.pathsep + tmp, 'ParcheManifiesto', os.path.join(tmp, 'm0.xml'), os.path.join(tmp, 'm1.xml'), str(a.codigo), a.nombre, *([a.paquete, a.titulo] if a.paquete else []))
         # 2. AAB: plantilla + juego + manifiesto
-        aab = os.path.join(a.salida, f'industry-art-{a.nombre}.aab')
+        aab = os.path.join(a.salida, f'{a.archivo}-{a.nombre}.aab')
         html = open(a.html, 'rb').read()
         with zipfile.ZipFile(PLANTILLA) as zi, zipfile.ZipFile(aab, 'w') as zo:
             for info in zi.infolist():
@@ -89,15 +93,15 @@ def main():
                     ni = zipfile.ZipInfo('base/assets/index.html', date_time=info.date_time)
                     ni.compress_type = zipfile.ZIP_DEFLATED
                     zo.writestr(ni, html, compresslevel=9)
-        sh('jarsigner', '-keystore', a.clave, '-storepass', pw, '-sigalg', 'SHA256withRSA', '-digestalg', 'SHA-256', '-sigfile', 'INDUSTRY', aab, ALIAS)
+        sh('jarsigner', '-keystore', a.clave, '-storepass', pw, '-sigalg', 'SHA256withRSA', '-digestalg', 'SHA-256', '-sigfile', 'INDUSTRY', aab, a.alias)
         sh('java', '-jar', bt, 'validate', '--bundle=' + aab)
         man = sh('java', '-jar', bt, 'dump', 'manifest', '--bundle=' + aab)
         assert f'android:versionCode="{a.codigo}"' in man and f'android:versionName="{a.nombre}"' in man, man[:400]
         # 3. APK universal desde el mismo AAB
         apks = os.path.join(tmp, 'u.apks')
         sh('java', '-jar', bt, 'build-apks', '--bundle=' + aab, '--output=' + apks, '--mode=universal', '--aapt2=' + aapt2,
-           '--ks=' + a.clave, '--ks-pass=pass:' + pw, '--ks-key-alias=' + ALIAS, '--key-pass=pass:' + pw)
-        apk = os.path.join(a.salida, f'industry-art-{a.nombre}.apk')
+           '--ks=' + a.clave, '--ks-pass=pass:' + pw, '--ks-key-alias=' + a.alias, '--key-pass=pass:' + pw)
+        apk = os.path.join(a.salida, f'{a.archivo}-{a.nombre}.apk')
         with zipfile.ZipFile(apks) as z:
             open(apk, 'wb').write(z.read('universal.apk'))
         with zipfile.ZipFile(apk) as z:

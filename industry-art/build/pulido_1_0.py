@@ -62,7 +62,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "1.0";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "2.0";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -190,6 +190,12 @@ for old, new, n in [
 ]:
     h = rep(h, old, new, n, 'busca ' + old[:30])
 
+# ------------------------------------------------------------------ seguridad: nombres escapados donde faltaba
+h = rep(h, 'dual(`Tú (${S.pn}) eres el productor ejecutivo mayoritario', 'dual(`Tú (${esc(S.pn)}) eres el productor ejecutivo mayoritario', 1, 'xss pn')
+_i = h.index('<p class="peri-op">')
+_j = h.index('</p>', _i)
+h = h[:_i] + h[_i:_j].replace('${mio.n}', '${esc(mio.n)}').replace('${S.sn}', '${esc(S.sn)}') + h[_j:]
+
 # ------------------------------------------------------------------ edificio animado: datos calculados una vez por repintado, no en cada fotograma
 h = rep(h, '''  if (z) edif(z.c, z.w, z.h, t, edifDatos());''', '''  if (z) edif(z.c, z.w, z.h, t, edifD9());''', 1, 'edC')
 
@@ -211,12 +217,27 @@ b = h.index('</script>', a)
 bloque = open(os.path.join(AQUI, 'pulido_1_0.js'), encoding='utf-8').read().strip('\n')
 # 13. Oficina: motor de la oficina (vista cenital, cuartos isométricos de los departamentos, edificio, personalizar)
 #     y el ambiente «Aventura» encima. Va antes del bloque de pulido para que este quede como envoltorio exterior de pg.
-OFI = os.path.join(AQUI, 'oficina')
-oficina = '\n'.join(open(os.path.join(OFI, f), encoding='utf-8').read().strip('\n') for f in ('ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js'))
+#     ED=alternativa arma la edición alternativa: oficina «Arcade» con antesalas y guía, y arranque en la oficina.
+ALT = os.environ.get('ED', '') == 'alternativa'
+OFI = os.path.join(AQUI, 'oficina_alt' if ALT else 'oficina')
+lee = lambda *r: open(os.path.join(*r), encoding='utf-8').read().strip('\n')
+partes = ['ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_arcade.js' if ALT else 'ofi_bastion.js', 'ofi_mando.js']
+oficina = '\n'.join([lee(OFI, f) for f in partes] + [lee(AQUI, 'vida_1_0.js'), lee(AQUI, 'vida_2_0.js')])
 h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + h[b:]
+# 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
+#     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
+CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
+       "media-src data: blob:; font-src data:; connect-src data: blob:; worker-src 'self' blob:; manifest-src 'self'; "
+       "frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
+INI = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
+if not h.startswith(INI):
+    sys.exit('[csp] el documento no empieza como se esperaba')
+h = INI + '<meta http-equiv="Content-Security-Policy" content="' + CSP + '"><meta name="referrer" content="no-referrer">' + h[len(INI):]
 css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n')
 h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></head><body><div id="app">', 1, 'css oficina')
 
+if ALT:
+    h = rep(h, '<script id="juego">', '<script id="juego">\nwindow.IA_ED = "estudio";', 1, 'edición')
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 open(etapa_a, 'w', encoding='utf-8').write(h)
@@ -351,7 +372,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'industry-art-1.0-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'2.0-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

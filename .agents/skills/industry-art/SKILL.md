@@ -1,12 +1,18 @@
 ---
 name: industry-art
-description: Trabajar en INDUSTRY ART (simulador de estudio creativo 1700-2300, repositorio UnoCero) - armar las dos ediciones, módulos de src/mod, oficina en píxeles, APK firmadas y reglas del autor. Úsala antes de tocar el juego.
+description: Trabajar en Industry Art (simulador de estudio creativo 1700–2300, repositorio UnoCero) - armado con pulido_1_0.py, oficina en píxeles, vida comercial, ediciones Original y Estudio, APK y reglas del autor.
 ---
-# INDUSTRY ART
 
-1. Lee `docs/PLAN-POR-FASES.md` (qué sigue y su estado) y `docs/RELEVO.md` (cómo está hecho).
-2. El juego: `src/base.html` + `src/mod/*.js|*.css` (orden alfabético, mismo ámbito: nombres con sufijo propio, nunca repetir `const` ni `ACT[...]`).
-3. Armar todo: `tools/armar.sh` → `dist/INDUSTRY_ART.html`, `dist/INDUSTRY_ART_Estudio.html`, `dist/web/`, `dist/web-estudio/`.
-4. Prueba rápida (siempre): `node tools/run.js 'await BOT.correr({y0:1985,y1:1990}); irA(0,0); return yr()'` sin errores. Pruebas largas (`tools/monkey.js`, partidas de siglos) solo si el autor lo pide o antes del cierre.
-5. Android: `tools/android.sh` con `APPID`, `KSALIAS`, `VC` (sube siempre), `KSPASS`. Las llaves nunca van al repositorio.
-6. Reglas del autor: versiones completas y profesionales; diseño original (inspiración, nunca copia de arte, nombres o niveles ajenos); divertido, intuitivo y profundo; trabajo quirúrgico; al terminar marca estados en el plan y actualiza el relevo.
+> **2.0 (25‑dic‑2026):** la única base es la 1.0 definitiva del autor (`industry-art/definitiva-1.0/`). Dos ediciones: la nueva y `ED=alternativa`. APK solo con `android/empaquetar.py`. No uses la línea `src/` de otras ramas. Detalle: `industry-art/docs/RELEVO.md`.
+
+# Industry Art
+
+1. Lee `industry-art/docs/PLAN.md` (pedidos con estado), `industry-art/docs/RELEVO.md` y `industry-art/docs/BIBLIA.md`.
+2. El juego es un solo HTML (`industry-art/index.html`) que se **arma**; no se edita a mano:
+   `git show origin/ccr-7913d667-v3va8u:industry-art/index.html > base.html && python3 industry-art/build/pulido_1_0.py base.html industry-art/index.html industry-art/web`
+3. Código nuevo: un archivo en `industry-art/build/` (o `build/oficina/`) que `pulido_1_0.py` inserta. Ojo con nombres globales que ya existen en el motor (pasó con `VC`): si el armado falla al capturar diccionarios, abre `index.html.etapaA.html` y mira el error de la página.
+4. Verifica con `node --check` y la conexión de nombres entre archivos. Pruebas largas solo si el autor las pide; rápidas: `node industry-art/build/pruebas/tofi.js $PWD/industry-art/index.html`.
+5. Ediciones: Original (`com.onezero.industryart`) y Estudio (`com.industryart.estudio`, `window.IA_ED="estudio"`), cada una con su llave (fuera del repositorio). Android: `industry-art/android/armar.sh`.
+6. Reglas: un solo HTML sin red, CSP, español de Colombia para todo público, no romper el guardado (`S` como JSON, `VER = 40`), nunca subir llaves.
+7. Tres propósitos: versión profesional y completa; diseño propio (inspiración, nunca copia); divertido, intuitivo y profundo.
+8. Al cerrar: `PLAN.md` con estados, el relevo al día y huellas en `DERECHOS_DE_AUTOR.md`.

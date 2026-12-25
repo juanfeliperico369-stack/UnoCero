@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
   const [file] = process.argv.slice(2);
   const b = await chromium.launch();
   let fallos = 0;
-  for (const [idi, y0] of [['es', 1750], ['en', 1925], ['fr', 1990], ['pt', 2150]]) {
+  for (const [idi, y0] of [['es', 1750], ['en', 1925], ['fr', 1990], ['pt', 2150]].filter((x) => !process.argv[3] || x[0] == process.argv[3])) {
     const p = await b.newPage({ viewport: { width: 412, height: 900 } });
     const errs = []; p.on('pageerror', e => errs.push(e.message + ' @' + (e.stack||'').split('\n')[1])); p.on('dialog', d => d.dismiss());
     await p.addInitScript((l) => { const c = JSON.parse(localStorage.getItem('ia16.cfg') || '{}'); c.idi = l; localStorage.setItem('ia16.cfg', JSON.stringify(c)); }, idi);
