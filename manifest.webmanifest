@@ -5,7 +5,9 @@
   "lang": "es",
   "start_url": "./",
   "scope": "./",
+  "id": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#efe9d6",
   "theme_color": "#efe9d6",
   "categories": [
