@@ -1,5 +1,7 @@
 # INDUSTRY ART 1.0 — Mercado y futuro
 
+> **Desde la 3.0** la monetización, la simulación y el lanzamiento vigentes están en `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`. Aquí siguen valiendo la competencia, el público y los festivales.
+
 Investigación de mercado, simulación de ventas y plan de lanzamiento. Creado por OneZero · Infinite Tree.
 
 - **Fecha de corte de los datos:** 16 de diciembre de 2026.

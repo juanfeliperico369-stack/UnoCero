@@ -1,0 +1,79 @@
+/* ===== Diseño vivo: tira, ánimo, estación, telón de corriente y museo ===== */
+.vv-mu{display:block;background:var(--mo,none) 50% 50%/auto,var(--mc,var(--co,var(--a)))}
+html.vivo #top::before,html.vivo #top::after{content:"";position:absolute;left:0;right:25%;bottom:-13px;height:12px;border-bottom:2px solid var(--ink);pointer-events:none;background:var(--mo,none) 0 50%/auto 24px,var(--mast)}
+html.vivo #top::after{left:75%;right:0;border-left:2px solid var(--ink);background:var(--me,none) 0 50%/auto 10px,var(--est,var(--mast))}
+html.vivo[data-es=invierno]{--est:#2c5a7a}html.vivo[data-es=primavera]{--est:#7a3160}html.vivo[data-es=verano]{--est:#7a5200}html.vivo[data-es=otono]{--est:#7a3a14}html.vivo[data-es=lluvia]{--est:#1f5a5a}html.vivo[data-es=sol]{--est:#80500a}
+html[data-me=cine]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9'%3E%3Crect x='3' y='2' width='6' height='5' rx='1' fill='%23fff'/%3E%3C/svg%3E")}
+html[data-me=series]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M0 1.500H14M0 4.500H14M0 7.500H14' stroke='%23fff' stroke-width='1.200'/%3E%3C/svg%3E")}
+html[data-me=juegos]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='9'%3E%3Cpath d='M0 0H3V3H0ZM6 0H9V3H6ZM3 3H6V6H3ZM9 3H12V6H9ZM0 6H3V9H0ZM6 6H9V9H6Z' fill='%23fff'/%3E%3C/svg%3E")}
+html[data-me=teatro]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='9'%3E%3Cpath d='M0 0A8 7.500 0 0 0 16 0Z' fill='%23fff'/%3E%3C/svg%3E")}
+html[data-me=musica]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='9'%3E%3Cpath d='M0 2H26M0 4.500H26M0 7H26' stroke='%23fff' stroke-width='.7'/%3E%3Cpath d='M12 6V0' stroke='%23fff' stroke-width='1.200'/%3E%3Cellipse cx='10' cy='6.500' rx='2.600' ry='1.900' fill='%23fff'/%3E%3C/svg%3E")}
+html[data-me=libros]{--me:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='9'%3E%3Cpath d='M1 1h5v7H1ZM8 0h3v8H8ZM13 2h6v6h-6Z' fill='%23fff'/%3E%3C/svg%3E")}
+/* Ánimo del estudio: se nota en las sombras y en la cabecera, nunca en la lectura */
+html.vivo.t-revista[data-an=gloria]{--shd:#c08a00}
+html.vivo.t-revista[data-an=crisis]{--shd:#b3261e}
+html.vivo.t-revista[data-an=luto]{--mast:#26262a;--shd:#6b6b70}
+html.vivo[data-an=crisis] #top::before{background:repeating-linear-gradient(-45deg,#1a1a1a 0 9px,#ffd23a 9px 18px)}
+html.vivo[data-an=gloria] #top::before{background:linear-gradient(100deg,#8a5d00,#ffd76a 30%,#8a5d00 55%,#ffe9a8 80%,#8a5d00) 0 0/220% 100%}
+html.vivo[data-an=luto] #top::before{background:#0d0d0f}
+html.vivo:not(.quieto)[data-an=gloria] #top::before{animation:vvbri 5s linear infinite}
+@keyframes vvbri{to{background-position:-220% 0}}
+html.vivo:not(.quieto) #top{transition:background-color .9s}
+.vv-cam{position:fixed;left:10px;right:10px;top:calc(96px + env(safe-area-inset-top));z-index:8;display:flex;gap:0;padding:0;text-align:left;background:var(--p);color:var(--t);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--shd);font:inherit;cursor:pointer;max-width:520px;margin:0 auto;overflow:hidden}
+.vv-cam .vv-mu{flex:0 0 74px;border-right:3px solid var(--ink)}
+.vv-cam span{padding:9px 12px 11px;min-width:0}
+.vv-cam small{display:block;color:var(--m);font-size:.8rem}
+.vv-cam b{display:block;font-family:var(--fd);font-size:1.5rem;line-height:1.08;margin:1px 0 3px}
+.vv-cam em{font-style:normal;font-size:.92rem;line-height:1.35;display:block}
+html:not(.quieto) .vv-cam{animation:vvcae .5s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes vvcae{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(-9px)}}
+.vv-nube{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+.vv-nube svg{position:absolute;top:-30px;width:var(--z);height:var(--z);fill:none;stroke:var(--est,var(--a));stroke-width:1.4;opacity:0;animation:vvcaer var(--t) var(--r) linear}
+.vv-nube.nprimavera svg,.vv-nube.notono svg,.vv-nube.nsol svg,.vv-nube.nverano svg{fill:var(--est,var(--a));stroke:none}
+.vv-nube.nsol svg,.vv-nube.nverano svg{animation-name:vvsube}
+@keyframes vvcaer{0%{opacity:0;transform:none}12%{opacity:.75}100%{opacity:0;transform:translate(var(--x),102vh) rotate(300deg)}}
+@keyframes vvsube{0%{opacity:0;transform:translateY(100vh) scale(.4)}25%{opacity:.6}100%{opacity:0;transform:translate(var(--x),30vh) scale(1.2)}}
+.vv-nube.nlluvia svg{animation-name:vvllu}
+@keyframes vvllu{0%{opacity:0;transform:none}8%{opacity:.7}100%{opacity:0;transform:translate(-30px,102vh)}}
+html.vivo.t-revista .inicio .hero h1{font-family:"Titulos","Arial Narrow",Impact,sans-serif}
+.vv-cam small span{padding:0}
+.vv-fi{display:flex;border:var(--bw) solid var(--ink);background:var(--p2);margin:10px 0}
+.vv-fi .vv-mu{flex:0 0 92px;border-right:var(--bw) solid var(--ink)}
+.vv-fi>div{padding:10px 12px;min-width:0}
+.vv-fi small{color:var(--m)}
+.vv-fi b{display:block;font-family:var(--fd);font-size:1.4rem;line-height:1.1}
+.vv-fi p{margin:4px 0 10px}
+.rt-ca .vv-mu{width:100%;height:44px;border:2px solid var(--ink)}
+.rt-ca.no .vv-mu{filter:grayscale(1);opacity:.45}
+/* ===== Cinemáticas ===== */
+#cine{position:fixed;inset:0;z-index:95;background:#0b0a0c;overflow:hidden;cursor:pointer;touch-action:manipulation}
+#cine.sale{opacity:0;transition:opacity .25s}
+.cn-m,.cn-v,.cn-fx{position:absolute;inset:0;overflow:hidden}
+.cn-fx{width:100%;height:100%;pointer-events:none}
+.cn-c{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.cn-c .vnt{display:block;width:100%;height:100%;border:0}
+#cine::before,#cine::after{content:"";position:absolute;left:0;right:0;height:7vh;background:#0b0a0c;z-index:2}
+#cine::before{top:0}#cine::after{bottom:0}
+.cn-fun{animation:cnfun .6s both}
+.cn-tinta{animation:cntin .75s cubic-bezier(.6,0,.3,1) both}
+.cn-pag{animation:cnpag .6s cubic-bezier(.6,0,.2,1) both}
+@keyframes cnfun{from{opacity:0}}
+@keyframes cntin{from{clip-path:circle(0 at 50% 62%)}to{clip-path:circle(120% at 50% 62%)}}
+@keyframes cnpag{from{clip-path:polygon(100% 0,100% 0,112% 100%,112% 100%)}to{clip-path:polygon(-12% 0,100% 0,112% 100%,0 100%)}}
+.cn-t{position:absolute;z-index:3;left:max(16px,calc(50% - 330px));right:max(16px,calc(50% - 330px));bottom:calc(12vh + env(safe-area-inset-bottom));color:#111}
+.cn-t small{display:table;background:#111;color:#fff;padding:4px 10px;font-size:.9rem;font-weight:700}
+.cn-t b{display:block;font-family:"Titulos","Arial Narrow",Impact,sans-serif;font-size:clamp(2.6rem,13vw,5.4rem);line-height:.95;color:#fff;-webkit-text-stroke:7px #111;paint-order:stroke fill;text-transform:uppercase;margin:6px 0;overflow-wrap:anywhere}
+.cn-t p{display:inline-block;margin:0;background:#fffdf4;border:3px solid #111;padding:10px 14px;font-size:clamp(1.12rem,4.6vw,1.5rem);line-height:1.36;font-weight:600;box-shadow:5px 5px 0 #111}
+html:not(.quieto) .cn-t p span{animation:cnpal .3s calc(.25s + var(--n)*var(--pasoms)) both}
+html:not(.quieto) .cn-t b{animation:cngol .5s .1s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes cnpal{from{opacity:0}}
+@keyframes cngol{from{opacity:0;transform:scale(1.5)}}
+.cn-p{position:absolute;z-index:3;left:16px;right:16px;top:calc(8vh + env(safe-area-inset-top));display:flex;gap:4px}
+.cn-p i{flex:1;height:5px;background:rgba(255,255,255,.4);border:1px solid #111;overflow:hidden}
+.cn-p i::after{content:"";display:block;height:100%;background:#fff;transform-origin:0 0;transform:scaleX(0)}
+.cn-p .ya::after{transform:none}.cn-p .va::after{animation:cnbar var(--d) linear both}
+@keyframes cnbar{to{transform:none}}
+.cn-s{position:absolute;z-index:4;right:16px;top:calc(8vh + 16px + env(safe-area-inset-top));min-height:44px;min-width:44px;padding:0 16px;background:#111;color:#fff;border:2px solid #fff;font:inherit;font-weight:700;cursor:pointer}
+.cn-s:focus-visible{outline:3px solid #ffd23a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#cine *,.vv-cam,.vv-nube *,#top::before{animation:none!important}.cn-p .va::after{transform:none}}
+@media (max-height:480px){.cn-t{bottom:9vh}.cn-t b{font-size:clamp(2rem,9vw,3rem)}.cn-t p{font-size:1.05rem;padding:7px 12px}}

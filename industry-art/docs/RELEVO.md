@@ -2,7 +2,18 @@
 
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
-> **Lo vigente (25‑dic, 2.0) — manda sobre todo lo de abajo:**
+> **LO ÚLTIMO (25‑dic, 3.0) — manda sobre todo lo de abajo:**
+> - **Privacidad:** el autor pidió que lo único público sea el juego que se abre. No subas documentos, historia ni código a un repositorio público. Mira primero si UnoCero ya es privado.
+> - **Armar:** `python3 build/pulido_1_0.py <base 1.6.6> index.html web`; con `PLAN=completo` sale la versión de Pago. `SITIO` pone la dirección de la web.
+> - **Piezas nuevas:** `build/ruta/` (La Ruta, viñetas, diseño vivo, cinemáticas), `build/idiomas/`, `build/musica/`, `android/proyecto/` (Gradle, con las variantes `normal` y `completo`), `escritorio/`, `herramientas/`.
+> - **Textos:** la historia está en `build/ruta/historia.txt`, los acontecimientos en `canon.txt` y las corrientes de diseño en `corrientes.txt`. Cada línea trae es, en, fr y pt. Los siete idiomas en beta salen de `build/idiomas/glosario.txt` (a mano) y de los `.txt` por idioma (automáticos).
+> - **Diseño por defecto:** Revista, el de la 1.0. No lo cambies: es decisión del autor.
+> - **Guardado aparte del de la partida:** `ia30.ruta`, `ia30.museo`, `ia30.intro`. Las partidas de la 1.0 y la 2.0 abren.
+> - **Pruebas:** `build/pruebas/` (`migra`, `fuzz_w`, `tofi`, `cine`, `musica`). Lo que falta del autor está en `PREGUNTAS.md`.
+>
+> **Prompt de relevo (3.0):** «Asume Industry Art 3.0 en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO, PREGUNTAS y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis y con la conexión de los archivos; pruebas largas solo si el autor las pide. No edites index.html a mano: se arma. Diseño propio, nunca copiado. Nada se vende que no se pueda ganar jugando. Nada privado va a un repositorio público. Al cerrar, deja PLAN con estados y este relevo al día.»
+>
+> **Antes (25‑dic, 2.0):**
 > - **La única base válida es la 1.0 definitiva del autor** (`definitiva-1.0/`, commit `b52bf0a`; se arma desde la 1.6.6 con `build/pulido_1_0.py`).
 > - **No usar como base la línea modular `src/`** (ramas `claude/industry-art-v40-final-mrx6ve` y `claude/determined-sagan-6nvnny`, versiones 1.1 a 1.5): viene de otra base y le falta, entre otras cosas, el modo LAN. El 22‑dic se unió aquí por error y el 25‑dic se revirtió; sigue en la historia. De ella solo se traen módulos sueltos (`build/oficina_alt/`, `build/vida_2_0.js`).
 > - **No publicar en `gh-pages` desde otra rama.** Raíz = nueva; `/alternativa/` = alternativa; `/estudio/` solo redirige.

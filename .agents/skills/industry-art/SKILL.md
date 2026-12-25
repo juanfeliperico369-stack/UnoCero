@@ -1,9 +1,9 @@
 ---
 name: industry-art
-description: Trabajar en Industry Art (simulador de estudio creativo 1700–2300, repositorio UnoCero) - armado con pulido_1_0.py, oficina en píxeles, vida comercial, ediciones Original y Estudio, APK y reglas del autor.
+description: Trabajar en Industry Art (simulador de estudio creativo 1700–2300, repositorio UnoCero) - armado con pulido_1_0.py, oficina en píxeles, La Ruta, diseño vivo, cinemáticas, idiomas, planes Normal y Completo, APK y reglas del autor.
 ---
 
-> **2.0 (25‑dic‑2026):** la única base es la 1.0 definitiva del autor (`industry-art/definitiva-1.0/`). Dos ediciones: la nueva y `ED=alternativa`. APK solo con `android/empaquetar.py`. No uses la línea `src/` de otras ramas. Detalle: `industry-art/docs/RELEVO.md`.
+> **3.0 (25‑dic‑2026):** la base es la 1.0 definitiva del autor (`industry-art/definitiva-1.0/`). Dos planes: Normal y `PLAN=completo`. Android con `android/proyecto/` (Gradle). El diseño por defecto es la Revista con el diseño vivo encima: no lo cambies. No uses la línea `src/` de otras ramas. Nada privado va a un repositorio público. Detalle: `industry-art/docs/RELEVO.md`.
 
 # Industry Art
 
@@ -12,7 +12,7 @@ description: Trabajar en Industry Art (simulador de estudio creativo 1700–2300
    `git show origin/ccr-7913d667-v3va8u:industry-art/index.html > base.html && python3 industry-art/build/pulido_1_0.py base.html industry-art/index.html industry-art/web`
 3. Código nuevo: un archivo en `industry-art/build/` (o `build/oficina/`) que `pulido_1_0.py` inserta. Ojo con nombres globales que ya existen en el motor (pasó con `VC`): si el armado falla al capturar diccionarios, abre `index.html.etapaA.html` y mira el error de la página.
 4. Verifica con `node --check` y la conexión de nombres entre archivos. Pruebas largas solo si el autor las pide; rápidas: `node industry-art/build/pruebas/tofi.js $PWD/industry-art/index.html`.
-5. Ediciones: Original (`com.onezero.industryart`) y Estudio (`com.industryart.estudio`, `window.IA_ED="estudio"`), cada una con su llave (fuera del repositorio). Android: `industry-art/android/armar.sh`.
+5. Planes: Normal (`com.onezero.industryart`) y Completo (`….completo`), con llaves fuera del repositorio. Textos de la historia, los acontecimientos y las corrientes de diseño: `industry-art/build/ruta/*.txt`.
 6. Reglas: un solo HTML sin red, CSP, español de Colombia para todo público, no romper el guardado (`S` como JSON, `VER = 40`), nunca subir llaves.
 7. Tres propósitos: versión profesional y completa; diseño propio (inspiración, nunca copia); divertido, intuitivo y profundo.
 8. Al cerrar: `PLAN.md` con estados, el relevo al día y huellas en `DERECHOS_DE_AUTOR.md`.

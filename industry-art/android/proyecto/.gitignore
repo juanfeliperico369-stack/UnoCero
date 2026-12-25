@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+app/src/main/assets/index.html
+keystore.properties
+publicidad.properties
+app/src/*/assets/
+local.properties
+build/
+app/build/
+.gradle/

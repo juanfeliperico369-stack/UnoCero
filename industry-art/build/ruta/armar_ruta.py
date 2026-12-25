@@ -51,11 +51,22 @@ def canon():
     return C
 
 
+def corrientes():
+    C = []
+    for l in lee('corrientes.txt'):
+        y, k, a, f, fd, *t = part(l)
+        assert len(t) == 8, l
+        C.append({'y': int(y), 'k': k, 'a': a, 'f': f.split(','), 'fd': fd, 'n': t[:4], 'd': t[4:]})
+    assert [c['y'] for c in C] == sorted(c['y'] for c in C)
+    return C
+
+
 def js(ca=40, cb=4):
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
     r = open(os.path.join(AQ, 'ruta_3_0.js'), encoding='utf-8').read()
     r = r.replace('__HISTORIA__', j(historia())).replace('__CANON__', j(canon())).replace('__CA__', str(ca)).replace('__CB__', str(cb))
-    return open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read() + '\n' + r
+    v = open(os.path.join(AQ, 'vivo_3_0.js'), encoding='utf-8').read().replace('__CORRIENTES__', j([{q: c[q] for q in 'ykand'} for c in corrientes()]))
+    return '\n'.join([open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read(), r, v, open(os.path.join(AQ, 'cine_3_0.js'), encoding='utf-8').read()])
 
 
 # ---------- Estilos ----------
@@ -119,6 +130,50 @@ EST = [
 ]
 
 
+# Motivos del diseño vivo: baldosas vectoriales propias. ancho, alto, trazo (o relleno) y grosor
+MOT = {
+    'marmol': (60, 40, 'M0 10Q18 2 30 14T60 10M0 30Q14 40 34 28T60 32M20 0Q26 20 18 40', 1.3), 'concha': (28, 16, 'M0 16A14 14 0 0 1 28 16M5 16A9 9 0 0 1 23 16M10 16A4 4 0 0 1 18 16M14 2V16', 1.4),
+    'onda': (32, 16, 'M0 16A16 16 0 0 1 32 16M5 16A11 11 0 0 1 27 16M10 16A6 6 0 0 1 22 16M-16 8A16 16 0 0 1 16 8M16 8A16 16 0 0 1 48 8', 1.4), 'columna': (22, 40, 'M2 4H20M4 8H18M6 8V34M11 8V34M16 8V34M3 34H19M2 38H20', 1.4),
+    'grano': (24, 24, 'M3 4h.1M12 2h.1M20 7h.1M7 12h.1M16 14h.1M2 20h.1M11 21h.1M21 20h.1', 2.4), 'raya': (12, 12, 'M0 12L12 0M-3 3L3 -3M9 15L15 9', 1.2), 'veta': (48, 14, 'M0 4Q12 1 24 5T48 4M0 10Q16 14 30 9T48 10', 1.4),
+    'hoja': (30, 30, 'M15 30V10M15 18Q4 18 4 6Q15 6 15 18Q26 16 26 4Q15 6 15 14', 1.6), 'pincelada': (30, 20, 'M2 5h9M15 4l9 2M6 12l10 -1M20 13h8M1 17h7M13 18l9 -1', 3), 'rayo': (40, 24, 'M20 24L0 6V16ZM20 24L8 0H16ZM20 24L24 0H32ZM20 24L40 6V16Z', 0),
+    'latigo': (44, 30, 'M0 22C10 22 12 4 24 6S34 24 24 22S20 10 34 10T44 22', 2), 'papelpicado': (32, 26, 'M0 0H32V18L28 22L24 18L20 22L16 18L12 22L8 18L4 22L0 18ZM16 4L20 9L16 14L12 9ZM5 6A2 2 0 1 0 5.1 6ZM27 6A2 2 0 1 0 27.100 6Z', 0),
+    'bloque': (54, 36, 'M0 0H54M18 0V36M0 22H18M18 12H54M40 12V36M18 28H40', 3), 'geometria': (48, 24, 'M2 22L12 4L22 22ZM36 4A9 9 0 1 0 36.100 4Z', 0), 'cuna': (44, 24, 'M0 24L30 0L20 24ZM34 4H44V8H34ZM34 14H44V18H34Z', 0),
+    'abanico': (32, 16, 'M0 16A16 16 0 0 1 32 16M16 16V0M16 16L5 5M16 16L27 5M16 16L1 11M16 16L31 11', 1.5), 'ojo': (40, 24, 'M4 12Q20 -2 36 12Q20 26 4 12ZM20 7A5 5 0 1 0 20.100 7', 1.8), 'veloz': (60, 18, 'M0 4H40M12 9H60M0 14H30', 2.6), 'persiana': (20, 12, 'M0 3H20M0 9H20', 3),
+    'atomo': (44, 30, 'M22 15m-14 0a14 5 0 1 0 28 0a14 5 0 1 0 -28 0M22 3Q32 15 22 27Q12 15 22 3M22 15h.1', 1.6), 'cuadricula': (22, 22, 'M0 0H22M0 0V22', 1.2), 'punto': (12, 12, 'M3 3h.1M9 9h.1', 4.2), 'optico': (32, 32, 'M16 2A14 14 0 1 0 16.100 2M16 7A9 9 0 1 0 16.100 7M16 12A4 4 0 1 0 16.100 12', 2.4),
+    'aerosol': (50, 26, 'M4 20Q8 2 16 14T28 8Q34 2 34 14T46 10M6 23H40M34 14V22', 2.6), 'fotocopia': (40, 26, 'M4 6L36 3M8 14l5 5M13 14l-5 5M24 11h10v9h-10ZM3 24h.1M19 22h.1M38 24h.1', 1.8), 'confeti': (48, 30, 'M4 6l5 -4l5 4l5 -4M30 6v8M26 10h8M42 18l4 8h-8ZM10 20a4 4 0 1 0 .1 0M22 26l7 -4', 2.4),
+    'pixel': (24, 24, 'M4 0H12V4H16V8H20V16H16V12H12V16H8V12H4V16H0V8H4ZM4 20H8V24H4ZM12 20H16V24H12Z', 0), 'rombo': (28, 28, 'M14 2L26 14L14 26L2 14ZM14 9L19 14L14 19L9 14Z', 2.4), 'burbuja': (46, 30, 'M10 6A7 7 0 1 0 10.100 6M32 12A8 8 0 1 0 32.100 12M22 3A3 3 0 1 0 22.100 3M30 16A4 4 0 0 1 33 14', 1.8),
+    'trama': (30, 30, 'M0 0Q15 10 30 0M0 8Q15 20 30 8M0 16Q15 28 30 16M0 24Q15 36 30 24', 1.3), 'acordeon': (36, 24, 'M0 4L9 0L18 4L27 0L36 4V20L27 24L18 20L9 24L0 20ZM9 0V24M18 4V20M27 0V24', 1.6), 'nudo': (26, 34, 'M6 0V12A3 3 0 1 0 6.100 12M6 18V34M19 0V20A3 3 0 1 0 19.100 20M19 26V34M0 2H26', 1.8),
+    'grieta': (70, 40, 'M0 12L14 16L22 8L34 20L48 14L70 24M34 20L30 40M48 14L54 0', 1.6), 'nasca': (64, 40, 'M4 34L20 14L18 6L24 12L40 10L60 4L44 16L60 20L42 20L48 34L36 22L24 20Z', 1.4), 'celosia': (28, 28, 'M14 0L18 10L28 14L18 18L14 28L10 18L0 14L10 10ZM0 0L10 10M28 0L18 10M28 28L18 18M0 28L10 18', 1.5),
+    'orbita': (46, 30, 'M4 15A19 8 0 1 0 42 15A19 8 0 1 0 4 15M23 11A4 4 0 1 0 23.100 11M40 10h.1', 1.8), 'mano': (34, 38, 'M10 34Q6 24 5 14Q7 11 9 14L11 20V6Q13 3 15 6V18V3Q17 0 19 3V18L20 6Q22 3 24 6V22L28 17Q31 16 31 19L24 34Z', 0),
+}
+LET = {'d': SERIF, 't': '"Titulos","Arial Narrow",Impact,sans-serif', 's': SAN, 'm': MAQ}
+
+
+def baldosa(k, color, op=1):
+    w, h, d, g = MOT[k]
+    est = f"fill='none' stroke='{color}' stroke-width='{g}' stroke-linecap='round' stroke-linejoin='round'" if g else f"fill='{color}' fill-rule='evenodd'"
+    svg = f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'><path opacity='{op}' d='{d}' {est}/></svg>"
+    return 'url("data:image/svg+xml,' + svg.replace('%', '%25').replace('#', '%23').replace('<', '%3C').replace('>', '%3E') + '")'
+
+
+def vivo():
+    o = [f'.vv-mu.m{k},html[data-co] .vv-mu.m{k}{{--mo:{baldosa(k, "#ffffff")}}}' for k in MOT]
+    for i, c in enumerate(corrientes()):
+        bw, off, rad = c['f']
+        bw, rad = min(float(bw), 2.5 if c['fd'] != 'm' else 2), min(int(rad), 14)  # más grueso o más redondo parte los botones de arriba en el teléfono
+        base = f'html.vivo[data-co="{i}"]'
+        # La forma y la textura visten cualquier diseño del juego; el color, solo el principal
+        o.append(base + f'{{--mo:{baldosa(c["k"], "#ffffff")};--co:{c["a"]}}}')
+        for osc in (0, 1):
+            P, P2, B, T_ = ('#22201a', '#2b2820', '#16140f', '#f1ead6') if osc else ('#fffdf6', '#f4edda', '#efe9d6', '#151515')
+            a = legible(c['a'], [P, P2, B], 4.8)
+            mast = legible(mez(c['a'], '#000000', .55 if osc else .12), ['#fffdf6'], 6)
+            tex = baldosa(c['k'], T_, .06 if osc else .085)
+            o.append(base + '.t-revista' + ('.modo-oscuro' if osc else ':not(.modo-oscuro)') + f'{{--a:{a};--a2:{"#0f1210" if osc else "#fffdf6"};--mast:{mast};--mastt:#fffdf6;--s0:{a};--bw:{bw}px;--off:{off}px;--rad:{rad}px;--fd:{LET[c["fd"]]};--tex:{tex},var(--grano)}}')
+            assert con(a, '#0f1210' if osc else '#fffdf6') >= 4.5 and con(mast, '#fffdf6') >= 4.5, c['n'][0]
+    return '\n'.join(o)
+
+
 def css():
     o = []
     for i, (bg, p, t, a, b, c, bw, off, rad, fd, tx) in enumerate(EST):
@@ -153,7 +208,7 @@ def css():
             ]) + '}')
     # Rasgos propios de cada tinta
     o.append(open(os.path.join(AQ, 'ruta.css'), encoding='utf-8').read().strip('\n'))
-    return '\n'.join(o)
+    return '\n'.join(o + [vivo(), open(os.path.join(AQ, 'vivo.css'), encoding='utf-8').read().strip('\n')])
 
 
 if __name__ == '__main__':

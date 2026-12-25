@@ -42,6 +42,7 @@ Aplica, con reemplazos exactos (cada uno comprueba cuántas veces aparece):
 
 Requiere node + playwright (Chromium) para la captura de los diccionarios y los íconos.
 """
+import base64
 import json
 import os
 import re
@@ -227,7 +228,7 @@ oficina = '\n'.join([lee(OFI, f) for f in partes] + [lee(AQUI, 'vida_1_0.js'), l
 # 15. La Ruta 3.0: niveles, temporadas, historia en cómic, colección, tienda y apoyo (build/ruta/)
 sys.path.insert(0, os.path.join(AQUI, 'ruta'))
 import armar_ruta
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + h[b:]
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -242,7 +243,35 @@ h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></
 
 ENL = json.dumps(json.load(open(os.path.join(AQUI, 'enlaces.json'), encoding='utf-8')), ensure_ascii=False).replace('<', '\\u003c')
 h = rep(h, '<script id="juego">', f'<script id="juego">\nwindow.IA_PLAN = "{PLAN}";\nwindow.IA_ENLACES = {ENL};', 1, 'plan')
-h = rep(h, '{ tema: "revista", modo: "auto"', '{ tema: "cambiante", modo: "auto"', 1, 'tema inicial')
+# Política de privacidad: la versión de tienda lleva anuncios y compras; la web, escritorio y la completa no
+for viejo, nuevo in [
+    ('"Esta versión no tiene publicidad, compras dentro del juego, analíticas ni servicios de terceros, y no se conecta a ningún servidor. Si en el futuro se agregan, esta política se actualizará antes y te pediremos permiso cuando la ley lo exija."', 'polTer()'),
+    ('"This version has no ads, in-app purchases, analytics or third-party services, and it does not connect to any server. If any are added in the future, this policy will be updated first and we will ask for your consent where the law requires it."', 'polTer()'),
+    ('"Ninguno. El juego funciona sin conexión a internet, no pide cuenta ni registro y no recoge datos personales: ni tu nombre real, ni tu ubicación, ni tus contactos, ni identificadores de publicidad, ni datos de uso.', 'polDat() + "'),
+    ('"None. The game works offline, needs no account or sign-up and collects no personal data: not your real name, location, contacts, advertising identifiers or usage data.', 'polDat() + "'),
+    ('"Como el juego no envía datos por internet, no hay', '"Como el juego no envía tus partidas por internet, no hay'),
+    ('"Since the game sends no data over the internet, there', '"Since the game never sends your saved games over the internet, there'),
+    ('No recoge datos de nadie, tampoco de menores de edad."', 'El juego no recoge datos de menores de edad."'),
+    ('It collects no data from anyone, including minors."', 'The game collects no data from minors."'),
+    ('"Como no tratamos datos personales, no tenemos datos tuyos que consultar, corregir o borrar.', '"Nosotros no guardamos datos personales tuyos, así que no tenemos nada que consultar, corregir o borrar.'),
+    ('"Since we process no personal data, we hold no data of yours to access, correct or delete.', '"We store no personal data of yours, so there is nothing for us to access, correct or delete.'),
+]:
+    a = h.index('const S2 = es\n    ? [')
+    b = h.index('return `<div class="c pol">', a)
+    h = h[:a] + rep(h[a:b], viejo, nuevo, 1, 'privacidad 3.0') + h[b:]
+h = rep(h, 'const POL_FECHA = ["1 de noviembre de 2026", "November 1, 2026"];', 'const POL_FECHA = ["25 de diciembre de 2026", "December 25, 2026"];', 1, 'privacidad fecha')
+h = rep(h, 'dual("Versión 1.1 · vigente desde el ", "Version 1.1 · effective since ")', 'dual("Versión 2.0 · vigente desde el ", "Version 2.0 · effective since ")', 1, 'privacidad versión')
+
+
+def gz(n):
+    import gzip
+    d = open(os.path.join(AQUI, 'idiomas', n + '.txt'), 'rb').read()
+    return base64.b64encode(gzip.compress(d, 9, mtime=0)).decode()
+
+
+IXT = ''.join(f'<script type="text/plain" id="ix-{i}">{gz(n)}</script>' for i, n in [('k', 'claves')] + [(l, l) for l in 'de it ru zh ja ko tr'.split()])
+h = rep(h, 'const MUX_FIJAS = MUXP.length;', lee(AQUI, 'musica', 'musica_3_0.js') + '\nconst MUX_FIJAS = MUXP.length;', 1, 'música 3.0')
+h = rep(h, '<script id="juego">', IXT + '<script id="juego">', 1, 'idiomas beta')
 h = rep(h, 'const temaActual = (y) => (CFG.tema == "epoca"', 'const temaActual = (y) => (CFG.tema == "cambiante" ? rtTema(y) : CFG.tema == "epoca"', 1, 'tema cambiante')
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
@@ -292,7 +321,8 @@ h = rep(h, '''const XDIC = () => (CFG.idi == "fr" && typeof DIC_FR != "undefined
   TRCX.clear();
   return D;
 }
-const XDIC = () => (CFG.idi == "fr" ? dicCarga9("fr") : CFG.idi == "pt" ? dicCarga9("pt") : null);''', 1, 'XDIC')
+var IXM;
+const XDIC = () => (CFG.idx ? (IXM && IXM[CFG.idx]) || null : CFG.idi == "fr" ? dicCarga9("fr") : CFG.idi == "pt" ? dicCarga9("pt") : null);''', 1, 'XDIC')
 h = rep(h, '''
 
 aplicarCfg();

@@ -1,21 +1,25 @@
-# Industry Art · 2.0
+# Industry Art · 3.0
 
-**Base definitiva:** los archivos 1.0 que el autor entregó el 25‑dic‑2026 (`definitiva-1.0/`, idénticos al commit `b52bf0a`). Todo lo nuevo se construye encima de ellos.
+Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y sin librerías. La base es la 1.0 definitiva del autor (`definitiva-1.0/`).
 
-| | Nueva (2.0) | Alternativa (2.0) |
+| | Normal | De Pago (Completo) |
 |---|---|---|
-| Web | <https://juanfeliperico369-stack.github.io/UnoCero/> | <https://juanfeliperico369-stack.github.io/UnoCero/alternativa/> |
-| Qué es | Tu 1.0 más todo lo pedido | La propuesta: abre dentro de la oficina a pantalla completa, con antesalas tras las 4 puertas, marcador de juego y guía del siguiente paso |
-| App | `com.onezero.industryart`, firmada con la clave de subida original (`FC:F2:B8:2F…`): actualiza encima de la 1.0 | `com.onezero.industryart.estudio`, otra firma (`76:2D:71:70…`): se instala al lado |
-| Armar | `python3 build/pulido_1_0.py <base-1.6.6.html> index.html web` | `ED=alternativa python3 build/pulido_1_0.py <base-1.6.6.html> alternativa/index.html alternativa/web` |
+| Precio | Gratis: un anuncio por nivel y compras opcionales | USD 3, sin anuncios y con todo abierto |
+| Dónde | Google Play, App Store y página oficial | Steam, Epic, Microsoft y Amazon; dentro de la Normal, como compra |
+| App | `com.onezero.industryart` | `com.onezero.industryart.completo` |
+| Armar | `python3 build/pulido_1_0.py <base-1.6.6.html> index.html web` | `PLAN=completo python3 build/pulido_1_0.py <base> completo.html <carpeta>` |
 
-Los archivos están en `dist/` (versionCode 30). Las APK se arman con `android/empaquetar.py`, que conserva la app original con su **modo LAN**; `android/armar.sh` no lo tiene y no se debe usar para entregar.
-
-Los `.ipa` van sin firmar, como el de la 1.0: hay que firmarlos para instalarlos en un iPhone.
-
-**Qué trae la 2.0 sobre la 1.0:** oficina en píxeles con estaciones, 4 puertas, cuartos y edificio; vida comercial de los seis medios (60 jugadas); servicio en vivo; métricas de jugadores; mando; CSP; y la web muestra siempre la versión publicada (antes enseñaba primero la copia guardada).
+- **Android:** `android/proyecto/` (Gradle, variantes `normal` y `completo`). Copia los dos `.ejemplo` a su nombre real con tus datos; nunca los subas.
+- **iPhone:** `ios/` (XcodeGen y StoreKit 2; se compila en un Mac).
+- **Windows, Mac y Linux:** `escritorio/armar.py`.
+- **Página oficial:** `herramientas/pagina.js`. **Libro de la historia:** `herramientas/libro.js`. **Simulación:** `herramientas/simulacion.py`.
+- **Documentos:** `docs/README.md`. Las versiones anteriores están en el archivo privado del autor y en la historia de esta rama.
 
 ## Historial
+
+**3.0 (25‑dic‑2026):** La Ruta (100 niveles, 100 páginas, 198 piezas), diseño vivo con 46 corrientes, cinemáticas, música nueva, 11 idiomas, la oficina Archipiélago como opción, dos planes y apps para Android, iPhone y computador.
+
+**2.0 (25‑dic‑2026):** base unida a la 1.0 definitiva; oficina en píxeles, vida comercial, mando y seguridad.
 
 **1.0.4 (22‑dic‑2026):** mando en la oficina: palanca o cruceta para caminar, A para usar el ambón o la puerta cercana, B para cerrar, Start para pasar la semana. APK `versionCode 24`. Web: <https://juanfeliperico369-stack.github.io/UnoCero/>.
 

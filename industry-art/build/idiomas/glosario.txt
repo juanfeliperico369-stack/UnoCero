@@ -1,0 +1,214 @@
+en|de|it|ru|zh|ja|ko|tr|pl
+New game|Neues Spiel|Nuova partita|Новая игра|新游戏|ニューゲーム|새 게임|Yeni oyun|Nowa gra
+Quick game|Schnelles Spiel|Partita veloce|Быстрая игра|快速游戏|クイックゲーム|빠른 게임|Hızlı oyun|Szybka gra
+Choose era, country, style and difficulty|Wähle Epoche, Land, Stil und Schwierigkeit|Scegli epoca, paese, stile e difficoltà|Выберите эпоху, страну, стиль и сложность|选择时代、国家、风格和难度|時代、国、スタイル、難易度を選ぶ|시대, 나라, 스타일, 난이도를 선택하세요|Dönem, ülke, tarz ve zorluk seç|Wybierz epokę, kraj, styl i trudność
+Start now: the die picks the era, the country and your studio|Leg gleich los: Der Würfel wählt Epoche, Land und Studio|Inizia subito: il dado sceglie epoca, paese e studio|Начните сразу: кубик выберет эпоху, страну и студию|立即开始：骰子决定时代、国家和你的工作室|今すぐ開始：時代と国とスタジオはサイコロまかせ|바로 시작: 주사위가 시대, 나라, 스튜디오를 정합니다|Hemen başla: dönemi, ülkeyi ve stüdyoyu zar seçer|Zacznij od razu: kostka wybierze epokę, kraj i studio
+Run your film, TV, games, theatre, music and books studio, from 1700 to 2300.|Leite dein Studio für Film, TV, Spiele, Theater, Musik und Bücher, von 1700 bis 2300.|Dirigi il tuo studio di cinema, TV, videogiochi, teatro, musica e libri, dal 1700 al 2300.|Управляйте студией кино, ТВ, игр, театра, музыки и книг с 1700 по 2300 год.|经营你的电影、电视、游戏、戏剧、音乐与图书工作室，从1700年到2300年。|映画、テレビ、ゲーム、演劇、音楽、本のスタジオを経営しよう。1700年から2300年まで。|영화, TV, 게임, 연극, 음악, 책 스튜디오를 1700년부터 2300년까지 운영하세요.|1700'den 2300'e film, TV, oyun, tiyatro, müzik ve kitap stüdyonu yönet.|Prowadź studio filmów, TV, gier, teatru, muzyki i książek, od 1700 do 2300 roku.
+Edition|Ausgabe|Edizione|Издание|版本|エディション|에디션|Sürüm|Wydanie
+From # to #|Von # bis #|Dal # al #|С # по #|从#到#|#年から#年|#년부터 #년까지|#–#|Od # do #
+Contents|Inhalt|Sommario|Содержание|目录|目次|목차|İçindekiler|Spis treści
+Six centuries|Sechs Jahrhunderte|Sei secoli|Шесть веков|六个世纪|六つの世紀|여섯 세기|Altı yüzyıl|Sześć wieków
+Weekly challenge|Wochenaufgabe|Sfida settimanale|Испытание недели|每周挑战|ウィークリーチャレンジ|주간 도전|Haftalık meydan okuma|Wyzwanie tygodnia
+LAN mode|LAN-Modus|Modalità LAN|Режим LAN|局域网模式|LANモード|LAN 모드|LAN modu|Tryb LAN
+Saved games|Spielstände|Partite salvate|Сохранения|存档|セーブデータ|저장된 게임|Kayıtlı oyunlar|Zapisane gry
+Continue|Weiter|Continua|Продолжить|继续|つづける|계속|Devam|Dalej
+Load|Laden|Carica|Загрузить|读取|ロード|불러오기|Yükle|Wczytaj
+Save|Speichern|Salva|Сохранить|保存|セーブ|저장|Kaydet|Zapisz
+Settings|Einstellungen|Impostazioni|Настройки|设置|設定|설정|Ayarlar|Ustawienia
+Close|Schließen|Chiudi|Закрыть|关闭|閉じる|닫기|Kapat|Zamknij
+Cancel|Abbrechen|Annulla|Отмена|取消|キャンセル|취소|İptal|Anuluj
+Accept|OK|Accetta|Принять|接受|OK|수락|Kabul et|Akceptuj
+Back|Zurück|Indietro|Назад|返回|戻る|뒤로|Geri|Wstecz
+Studio|Studio|Studio|Студия|工作室|スタジオ|스튜디오|Stüdyo|Studio
+Works|Werke|Opere|Работы|作品|作品|작품|Eserler|Dzieła
+Talent|Talente|Talenti|Таланты|人才|タレント|인재|Yetenekler|Talenty
+Industry|Branche|Industria|Индустрия|行业|業界|업계|Sektör|Branża
+Business|Geschäft|Affari|Бизнес|商务|ビジネス|사업|İşler|Biznes
+Hall|Halle|Salone|Зал славы|殿堂|殿堂|전당|Salon|Sala
+Archive|Archiv|Archivio|Архив|档案|アーカイブ|기록|Arşiv|Archiwum
+Home|Start|Inizio|Главная|首页|ホーム|홈|Ana sayfa|Start
+Goals|Ziele|Obiettivi|Цели|目标|目標|목표|Hedefler|Cele
+Editor|Editor|Editor|Редактор|编辑器|エディター|편집기|Düzenleyici|Edytor
+Stats|Statistiken|Statistiche|Статистика|统计|統計|통계|İstatistikler|Statystyki
+Statistics|Statistiken|Statistiche|Статистика|统计|統計|통계|İstatistikler|Statystyki
+Search|Suche|Cerca|Поиск|搜索|検索|검색|Ara|Szukaj
++# wk|+# Wo.|+# sett.|+# нед.|+#周|+#週|+#주|+# hf|+# tyg.
++# mo|+# Mon.|+# mese|+# мес.|+#月|+#か月|+#개월|+# ay|+# mies.
+Event|Ereignis|Evento|Событие|事件|イベント|이벤트|Olay|Zdarzenie
+Skip|Springen|Salta|Пропуск|跳过|スキップ|건너뛰기|Atla|Pomiń
+Auto|Auto|Auto|Авто|自动|オート|자동|Oto|Auto
+tap: today's dollars|tippe: heutige Dollar|tocca: dollari di oggi|нажмите: доллары сегодня|点按：换算今日美元|タップ：現在のドル換算|탭: 오늘의 달러|dokun: bugünkü dolar|dotknij: dzisiejsze dolary
+in today's dollars|in heutigen Dollar|in dollari di oggi|в сегодняшних долларах|按今日美元|現在のドル換算|오늘의 달러 기준|bugünkü dolarla|w dzisiejszych dolarach
+Film|Film|Cinema|Кино|电影|映画|영화|Film|Film
+Movie|Film|Film|Фильм|电影|映画|영화|Film|Film
+Series|Serie|Serie|Сериал|剧集|ドラマ|시리즈|Dizi|Serial
+Video game|Videospiel|Videogioco|Видеоигра|电子游戏|ビデオゲーム|비디오 게임|Video oyunu|Gra wideo
+Video games|Videospiele|Videogiochi|Видеоигры|电子游戏|ビデオゲーム|비디오 게임|Video oyunları|Gry wideo
+Theatre|Theater|Teatro|Театр|戏剧|演劇|연극|Tiyatro|Teatr
+Theater|Theater|Teatro|Театр|戏剧|演劇|연극|Tiyatro|Teatr
+Play|Theaterstück|Opera teatrale|Пьеса|话剧|舞台|연극 작품|Oyun|Sztuka
+Music|Musik|Musica|Музыка|音乐|音楽|음악|Müzik|Muzyka
+Album|Album|Album|Альбом|专辑|アルバム|앨범|Albüm|Album
+Book|Buch|Libro|Книга|图书|本|책|Kitap|Książka
+Books|Bücher|Libri|Книги|图书|本|책|Kitaplar|Książki
+Fans|Fans|Fan|Фанаты|粉丝|ファン|팬|Hayranlar|Fani
+Cash|Kasse|Cassa|Касса|资金|資金|자금|Kasa|Kasa
+Prestige|Prestige|Prestigio|Престиж|声望|名声|명성|Prestij|Prestiż
+Awards|Preise|Premi|Награды|奖项|受賞|수상|Ödüller|Nagrody
+Award|Preis|Premio|Награда|奖项|賞|상|Ödül|Nagroda
+Critics|Kritik|Critica|Критики|影评|批評|평론|Eleştirmenler|Krytycy
+Audience|Publikum|Pubblico|Зрители|观众|観客|관객|İzleyici|Publiczność
+Budget|Budget|Budget|Бюджет|预算|予算|예산|Bütçe|Budżet
+Genre|Genre|Genere|Жанр|类型|ジャンル|장르|Tür|Gatunek
+Theme|Thema|Tema|Тема|主题|テーマ|주제|Tema|Temat
+Language|Sprache|Lingua|Язык|语言|言語|언어|Dil|Język
+Dark|Dunkel|Scuro|Тёмная|深色|ダーク|어두움|Koyu|Ciemny
+Light|Hell|Chiaro|Светлая|浅色|ライト|밝음|Açık|Jasny
+Automatic|Automatisch|Automatico|Авто|自动|自動|자동|Otomatik|Automatyczny
+Sound|Ton|Suono|Звук|声音|サウンド|소리|Ses|Dźwięk
+Background music|Hintergrundmusik|Musica di sottofondo|Фоновая музыка|背景音乐|BGM|배경 음악|Arka plan müziği|Muzyka w tle
+Accessibility and sound|Barrierefreiheit und Ton|Accessibilità e suono|Доступность и звук|无障碍与声音|アクセシビリティとサウンド|접근성 및 소리|Erişilebilirlik ve ses|Dostępność i dźwięk
+Text size|Textgröße|Dimensione del testo|Размер текста|文字大小|文字サイズ|글자 크기|Metin boyutu|Rozmiar tekstu
+Small|Klein|Piccolo|Мелкий|小|小|작게|Küçük|Mały
+Normal|Normal|Normale|Обычный|正常|標準|보통|Normal|Normalny
+Large|Groß|Grande|Крупный|大|大|크게|Büyük|Duży
+Very large|Sehr groß|Molto grande|Очень крупный|特大|特大|아주 크게|Çok büyük|Bardzo duży
+Autosave|Automatisch speichern|Salvataggio automatico|Автосохранение|自动保存|オートセーブ|자동 저장|Otomatik kayıt|Autozapis
+Privacy policy|Datenschutz|Informativa sulla privacy|Политика конфиденциальности|隐私政策|プライバシーポリシー|개인정보 처리방침|Gizlilik politikası|Polityka prywatności
+Credits|Mitwirkende|Riconoscimenti|Авторы|制作名单|クレジット|제작진|Emeği geçenler|Twórcy
+Created by|Erschaffen von|Creato da|Создано:|制作：|制作：|제작:|Yapan:|Stworzone przez
+The Route|Die Route|La Via|Путь|征途|道のり|여정|Yolculuk|Szlak
+My collection|Meine Sammlung|La mia collezione|Моя коллекция|我的收藏|コレクション|내 컬렉션|Koleksiyonum|Moja kolekcja
+Shop|Shop|Negozio|Магазин|商店|ショップ|상점|Mağaza|Sklep
+Shop and support|Shop und Unterstützung|Negozio e sostegno|Магазин и поддержка|商店与支持|ショップと応援|상점과 후원|Mağaza ve destek|Sklep i wsparcie
+Everything can be earned|Alles lässt sich erspielen|Tutto si guadagna giocando|Всё можно заработать в игре|一切皆可通过游玩获得|すべて遊んで手に入る|모두 플레이로 얻을 수 있어요|Her şey oynayarak kazanılır|Wszystko można zdobyć grając
+Level|Stufe|Livello|Уровень|等级|レベル|레벨|Seviye|Poziom
+Season|Staffel|Stagione|Сезон|季|シーズン|시즌|Sezon|Sezon
+Page|Seite|Pagina|Страница|页|ページ|페이지|Sayfa|Strona
+New page|Neue Seite|Nuova pagina|Новая страница|新的一页|新しいページ|새 페이지|Yeni sayfa|Nowa strona
+Canon page|Kanonseite|Pagina canonica|Каноническая страница|正史页|正史のページ|정사 페이지|Kanon sayfası|Strona kanoniczna
+Your reward|Deine Belohnung|La tua ricompensa|Ваша награда|你的奖励|報酬|보상|Ödülün|Twoja nagroda
+This page's reward|Belohnung dieser Seite|Ricompensa di questa pagina|Награда этой страницы|本页奖励|このページの報酬|이 페이지의 보상|Bu sayfanın ödülü|Nagroda tej strony
+Use|Benutzen|Usa|Использовать|使用|使う|사용|Kullan|Użyj
+Remove|Entfernen|Togli|Убрать|移除|外す|해제|Kaldır|Zdejmij
+Yours|Dein|Tuo|Ваше|已拥有|入手済み|보유|Senin|Twoje
+In use|Aktiv|In uso|Используется|使用中|使用中|사용 중|Kullanılıyor|W użyciu
+Seasons|Staffeln|Stagioni|Сезоны|季|シーズン|시즌|Sezonlar|Sezony
+No title yet|Noch kein Titel|Ancora nessun titolo|Пока без титула|尚无称号|称号はまだない|아직 칭호 없음|Henüz unvan yok|Jeszcze bez tytułu
+Ink's tasks|Tintes Aufträge|Gli incarichi di Inchiostro|Поручения Чернил|墨的委托|インクの依頼|잉크의 의뢰|Mürekkep'in görevleri|Zlecenia Atramentu
+Back to The Route|Zurück zur Route|Torna alla Via|Назад к Пути|返回征途|道のりへ戻る|여정으로|Yolculuğa dön|Wróć na Szlak
+Graphic novel|Graphic Novel|Graphic novel|Графический роман|图像小说|グラフィックノベル|그래픽 노블|Çizgi roman|Powieść graficzna
+Ever-changing|Wandelbar|Mutevole|Изменчивый|千变万化|うつろい|변화무쌍|Sürekli değişen|Zmienny
+Story pages|Geschichtsseiten|Pagine della storia|Страницы истории|故事页|物語のページ|이야기 페이지|Hikâye sayfaları|Strony opowieści
+Open right away|Sofort öffnen|Apri subito|Открывать сразу|立即打开|すぐに開く|바로 열기|Hemen aç|Otwieraj od razu
+Keep them for later|Für später aufheben|Tienile per dopo|Оставить на потом|留到以后|あとで読む|나중에 보기|Sonraya bırak|Zostaw na później
+Interface themes|Designs|Temi dell'interfaccia|Темы интерфейса|界面主题|UIテーマ|인터페이스 테마|Arayüz temaları|Motywy interfejsu
+Accent colours|Akzentfarben|Colori d'accento|Акцентные цвета|强调色|アクセントカラー|강조 색|Vurgu renkleri|Kolory akcentu
+Frames|Rahmen|Cornici|Рамки|边框|フレーム|테두리|Çerçeveler|Ramki
+Titles|Titel|Titoli|Титулы|称号|称号|칭호|Unvanlar|Tytuły
+Pets|Haustiere|Animali|Питомцы|宠物|ペット|펫|Evcil dostlar|Zwierzaki
+Trails|Spuren|Scie|Следы|足迹特效|軌跡|발자취|İzler|Ślady
+Office moods|Bürostimmungen|Atmosfere d'ufficio|Настроения офиса|办公室氛围|オフィスの雰囲気|사무실 분위기|Ofis ortamları|Nastroje biura
+Floors|Böden|Pavimenti|Полы|地板|床|바닥|Zeminler|Podłogi
+Walls|Wände|Pareti|Стены|墙面|壁|벽|Duvarlar|Ściany
+Furniture|Möbel|Mobili|Мебель|家具|家具|가구|Mobilya|Meble
+Rugs|Teppiche|Tappeti|Ковры|地毯|ラグ|러그|Halılar|Dywany
+Sofas|Sofas|Divani|Диваны|沙发|ソファ|소파|Koltuklar|Sofy
+Clothes|Kleidung|Vestiti|Одежда|服装|服|옷|Giysiler|Ubrania
+Hair colour|Haarfarbe|Colore dei capelli|Цвет волос|发色|髪の色|머리 색|Saç rengi|Kolor włosów
+Hair and hats|Frisuren und Hüte|Capelli e cappelli|Причёски и шляпы|发型与帽子|髪型と帽子|머리와 모자|Saç ve şapka|Fryzury i kapelusze
+Decoration|Dekoration|Decorazioni|Декор|装饰|装飾|장식|Dekorasyon|Dekoracje
+The complete Industry Art|Industry Art komplett|Industry Art completo|Industry Art целиком|完整版 Industry Art|Industry Art 完全版|Industry Art 완전판|Industry Art'ın tamamı|Kompletne Industry Art
+Every item and season, ad-free, forever. One payment.|Alle Objekte und Staffeln, ohne Werbung, für immer. Eine Zahlung.|Tutti gli oggetti e le stagioni, senza pubblicità, per sempre. Un solo pagamento.|Все предметы и сезоны, без рекламы, навсегда. Один платёж.|所有物品与季，无广告，永久拥有。一次付费。|全アイテム、全シーズン、広告なし、ずっと。一度の支払い。|모든 아이템과 시즌, 광고 없이, 영원히. 한 번만 결제.|Tüm öğeler ve sezonlar, reklamsız, sonsuza dek. Tek ödeme.|Wszystkie przedmioty i sezony, bez reklam, na zawsze. Jedna płatność.
+Nothing is pay-only: everything in this shop can also be earned by playing.|Nichts gibt es nur gegen Geld: Alles hier lässt sich auch erspielen.|Niente è solo a pagamento: tutto si guadagna anche giocando.|Ничего только за деньги: всё в магазине можно заработать игрой.|没有任何付费专属：商店里的一切都能通过游玩获得。|課金限定はなし：すべて遊んで手に入ります。|유료 전용은 없습니다: 상점의 모든 것은 플레이로도 얻을 수 있어요.|Hiçbir şey yalnızca parayla değil: mağazadaki her şey oynayarak da kazanılır.|Nic nie jest tylko za pieniądze: wszystko można też zdobyć grając.
+Support the author|Den Autor unterstützen|Sostieni l'autore|Поддержать автора|支持作者|作者を応援する|제작자 후원|Yapımcıyı destekle|Wesprzyj autora
+A voluntary contribution. It gives no advantage: it just helps the game go on.|Ein freiwilliger Beitrag. Er bringt keinen Vorteil, er hält nur das Spiel am Leben.|Un contributo volontario. Non dà vantaggi: aiuta solo il gioco a continuare.|Добровольный взнос. Преимуществ не даёт, просто помогает игре жить.|自愿支持。不带来任何优势，只帮助游戏继续。|任意の応援です。有利にはなりませんが、開発の支えになります。|자발적인 후원입니다. 이점은 없고 게임이 계속되도록 도울 뿐이에요.|Gönüllü bir katkı. Avantaj sağlamaz, yalnızca oyunun sürmesine yardım eder.|Dobrowolne wsparcie. Nie daje przewagi, tylko pomaga grze trwać.
+Keep playing|Weiterspielen|Continua a giocare|Играть дальше|继续游戏|プレイを続ける|계속 플레이|Oynamaya devam|Graj dalej
+See how to support|So kannst du helfen|Come sostenerlo|Как поддержать|查看支持方式|応援方法を見る|후원 방법 보기|Nasıl desteklenir|Zobacz, jak wesprzeć
+soon|bald|presto|скоро|即将推出|近日公開|곧 출시|yakında|wkrótce
+Start|Start|Inizia|Начать|开始|スタート|시작|Başla|Start
+Next|Weiter|Avanti|Далее|下一步|次へ|다음|İleri|Dalej
+Year|Jahr|Anno|Год|年份|年|연도|Yıl|Rok
+Week|Woche|Settimana|Неделя|周|週|주|Hafta|Tydzień
+Month|Monat|Mese|Месяц|月|月|월|Ay|Miesiąc
+Release|Veröffentlichen|Pubblica|Выпустить|发行|公開する|출시|Yayınla|Wydaj
+My office|Mein Büro|Il mio ufficio|Мой офис|我的办公室|マイオフィス|내 사무실|Ofisim|Moje biuro
+Doors|Türen|Porte|Двери|门|ドア|문|Kapılar|Drzwi
+Building|Gebäude|Edificio|Здание|大楼|ビル|건물|Bina|Budynek
+Customize|Anpassen|Personalizza|Настроить|自定义|カスタマイズ|꾸미기|Özelleştir|Dostosuj
+Expand|Vergrößern|Ingrandisci|Развернуть|放大|拡大|확대|Büyüt|Powiększ
+Season #|Staffel #|Stagione #|Сезон #|第#季|シーズン#|시즌 #|Sezon #|Sezon #
+Page #|Seite #|Pagina #|Страница #|第#页|#ページ|#페이지|Sayfa #|Strona #
+Level #|Stufe #|Livello #|Уровень #|等级#|レベル#|레벨 #|Seviye #|Poziom #
+level #|Stufe #|livello #|уровень #|等级#|レベル#|레벨 #|seviye #|poziom #
+Level # of #|Stufe # von #|Livello # di #|Уровень # из #|等级 #/#|レベル #/#|레벨 #/#|Seviye #/#|Poziom # z #
+your story as a comic|deine Geschichte als Comic|la tua storia a fumetti|твоя история в комиксе|你的故事，画成漫画|あなたの物語がコミックに|만화로 보는 나의 이야기|çizgi romanla senin hikâyen|twoja historia w komiksie
+Ink|Tinte|Inchiostro|Клякса|小墨|インク|잉크|Mürekkep|Atrament
+Etching|Radierung|Acquaforte|Офорт|蚀刻|エッチング|에칭|Gravür|Akwaforta
+Cinema|Kino|Cinema|Кино|电影|映画|영화|Sinema|Kino
+Editorial|Verlag|Editoria|Издательство|出版|出版|출판|Yayıncılık|Wydawnictwo
+You don't have any works yet. Create one, choose a team and budget, and advance time.|Du hast noch keine Werke. Erschaffe eins, wähle Team und Budget und lass die Zeit laufen.|Non hai ancora opere. Creane una, scegli squadra e budget e fai avanzare il tempo.|У вас пока нет работ. Создайте первую, выберите команду и бюджет и двигайте время.|你还没有作品。创建一部，选好团队和预算，然后推进时间。|まだ作品がありません。作品を作り、チームと予算を選んで、時間を進めましょう。|아직 작품이 없어요. 하나 만들고 팀과 예산을 고른 뒤 시간을 진행하세요.|Henüz eserin yok. Bir tane oluştur, ekip ve bütçe seç, zamanı ilerlet.|Nie masz jeszcze dzieł. Stwórz jedno, wybierz zespół i budżet i ruszaj z czasem.
+wk #|Wo. #|sett. #|нед. #|第#周|第#週|#주|hf #|tydz. #
+Before everything there was a blank page.|Vor allem anderen war da eine leere Seite.|Prima di tutto c'era una pagina bianca.|Сначала была пустая страница.|一切之前，只有一张白纸。|すべての前に、白いページがあった。|모든 것 이전에 빈 종이 한 장이 있었다.|Her şeyden önce boş bir sayfa vardı.|
+And a drop of ink.|Und ein Tropfen Tinte.|E una goccia d'inchiostro.|И капля чернил.|还有一滴墨。|そして、インクがひとしずく。|그리고 잉크 한 방울.|Bir de mürekkep damlası.|
+You start out as whoever you want, in whatever era you want.|Du beginnst als wer du willst, in welcher Epoche du willst.|Cominci essendo chi vuoi, nell'epoca che vuoi.|Ты начинаешь кем хочешь и в какой эпохе хочешь.|你可以成为任何人，从任何时代开始。|なりたい誰かとして、好きな時代から始められる。|원하는 누구로든, 원하는 어느 시대에서든 시작한다.|İstediğin kişi olarak, istediğin çağda başlarsın.|
+The world will roll right over you: wars, plagues, inventions, fashions.|Die Welt wird über dich hinwegrollen: Kriege, Seuchen, Erfindungen, Moden.|Il mondo ti passerà addosso: guerre, pesti, invenzioni, mode.|Мир прокатится по тебе: войны, эпидемии, изобретения, моды.|世界会从你身上碾过：战争、瘟疫、发明、潮流。|世界はあなたの上を通り過ぎていく。戦争、疫病、発明、流行。|세상이 너를 밟고 지나갈 것이다. 전쟁, 역병, 발명, 유행.|Dünya üzerinden geçecek: savaşlar, salgınlar, icatlar, modalar.|
+What you make of it will be your story.|Was du daraus machst, wird deine Geschichte.|Quello che ne farai sarà la tua storia.|То, что ты из этого сделаешь, и станет твоей историей.|你用这一切做出什么，那就是你的故事。|そこから何を作るか。それがあなたの物語になる。|그것으로 무엇을 만드느냐가 너의 이야기가 된다.|Bundan ne yaparsan, hikâyen o olacak.|
+Six centuries. Six arts. One signature: yours.|Sechs Jahrhunderte. Sechs Künste. Eine Unterschrift: deine.|Sei secoli. Sei arti. Una firma: la tua.|Шесть веков. Шесть искусств. Одна подпись: твоя.|六个世纪。六种艺术。一个签名：你的。|六つの世紀。六つの芸術。一つのサイン。あなたの。|여섯 세기. 여섯 예술. 하나의 서명, 너의 것.|Altı yüzyıl. Altı sanat. Tek imza: seninki.|
+Design museum|Designmuseum|Museo del design|Музей дизайна|设计博物馆|デザイン博物館|디자인 박물관|Tasarım müzesi|
+Living design|Lebendiges Design|Design vivo|Живой дизайн|会变化的设计|変化するデザイン|살아 있는 디자인|Yaşayan tasarım|
+Cutscenes|Zwischensequenzen|Filmati|Кат-сцены|过场动画|ムービー|컷신|Ara sahneler|
+Skip|Überspringen|Salta|Пропустить|跳过|スキップ|건너뛰기|Geç|
+Opening|Auftakt|Apertura|Начало|开场|オープニング|오프닝|Açılış|
+Finale|Finale|Finale|Финал|终章|フィナーレ|피날레|Final|
+Previously|Zuvor|In precedenza|Ранее|前情|これまで|지난 이야기|Daha önce|
+The design changes|Das Design wechselt|Il design cambia|Дизайн меняется|设计换新|デザインが変わる|디자인이 바뀌다|Tasarım değişiyor|
+Main|Hauptdesign|Principale|Основной|主设计|メイン|기본|Ana|
+Always the same|Immer gleich|Sempre uguale|Всегда одинаковый|固定不变|いつも同じ|항상 같게|Hep aynı|
+Changes over time|Ändert sich mit der Zeit|Cambia nel tempo|Меняется со временем|随时间变化|時とともに変わる|시간에 따라 바뀜|Zamanla değişir|
+Baroque|Barock|Barocco|Барокко|巴洛克|バロック|바로크|Barok|
+Rococo|Rokoko|Rococò|Рококо|洛可可|ロココ|로코코|Rokoko|
+Edo Woodblock Print|Edo-Holzschnitt|Xilografia Edo|Гравюра эпохи Эдо|江户浮世绘|江戸の浮世絵|에도 목판화|Edo ahşap baskısı|
+Neoclassical|Klassizismus|Neoclassico|Неоклассицизм|新古典主义|新古典主義|신고전주의|Neoklasik|
+Lithography|Lithografie|Litografia|Литография|石版画|リトグラフ|석판화|Litografi|
+Romanticism|Romantik|Romanticismo|Романтизм|浪漫主义|ロマン主義|낭만주의|Romantizm|
+The Great Wave|Die große Welle|La grande onda|Большая волна|巨浪|大波|큰 파도|Büyük Dalga|
+Realism|Realismus|Realismo|Реализм|现实主义|写実主義|사실주의|Realizm|
+Arts and Crafts|Arts and Crafts|Arts and Crafts|Искусства и ремёсла|工艺美术运动|アーツ・アンド・クラフツ|미술공예운동|Arts and Crafts|
+Impressionism|Impressionismus|Impressionismo|Импрессионизм|印象派|印象派|인상주의|İzlenimcilik|
+Boulevard Poster|Boulevard-Plakat|Manifesto da boulevard|Афиша бульваров|林荫大道海报|大通りのポスター|대로의 포스터|Bulvar afişi|
+Art Nouveau|Jugendstil|Liberty|Ар-нуво|新艺术运动|アール・ヌーヴォー|아르누보|Art Nouveau|
+Printed Calavera|Gedruckte Calavera|Calavera stampata|Печатная калавера|版画骷髅|版画のカラベラ|인쇄된 칼라베라|Baskı Calavera|
+De Stijl|De Stijl|De Stijl|Де Стейл|风格派|デ・ステイル|데 스테일|De Stijl|
+Bauhaus|Bauhaus|Bauhaus|Баухаус|包豪斯|バウハウス|바우하우스|Bauhaus|
+Constructivism|Konstruktivismus|Costruttivismo|Конструктивизм|构成主义|構成主義|구성주의|Konstrüktivizm|
+Art Deco|Art déco|Art déco|Ар-деко|装饰艺术|アール・デコ|아르데코|Art Deco|
+Surrealism|Surrealismus|Surrealismo|Сюрреализм|超现实主义|シュルレアリスム|초현실주의|Sürrealizm|
+Streamline|Stromlinie|Aerodinamico|Стримлайн|流线型|流線型|유선형|Aerodinamik stil|
+Film Noir|Film noir|Film noir|Нуар|黑色电影|フィルム・ノワール|필름 누아르|Kara film|
+Atomic Age|Atomzeitalter|Era atomica|Атомный век|原子时代|原子の時代|원자 시대|Atom çağı|
+Swiss Style|Schweizer Stil|Stile svizzero|Швейцарский стиль|瑞士风格|スイス・スタイル|스위스 스타일|İsviçre stili|
+Pop Art|Pop-Art|Pop art|Поп-арт|波普艺术|ポップアート|팝 아트|Pop art|
+Op Art|Op-Art|Op art|Оп-арт|欧普艺术|オプ・アート|옵 아트|Op art|
+Psychedelia|Psychedelik|Psichedelia|Психоделия|迷幻风格|サイケデリック|사이키델릭|Psikedelik|
+Subway Tag|U-Bahn-Tag|Tag in metropolitana|Тег в метро|地铁签名涂鸦|地下鉄のタグ|지하철 태그|Metro imzası|
+Salsa Sleeve|Salsa-Plattencover|Copertina salsa|Обложка сальсы|萨尔萨唱片封套|サルサのジャケット|살사 음반 커버|Salsa plak kapağı|
+Punk Photocopy|Punk-Fotokopie|Fotocopia punk|Панк-ксерокопия|朋克复印件|パンクのコピー機|펑크 복사물|Punk fotokopisi|
+Memphis|Memphis|Memphis|Мемфис|孟菲斯|メンフィス|멤피스|Memphis|
+Chicha Poster|Chicha-Plakat|Manifesto chicha|Афиша чича|奇恰海报|チチャのポスター|치차 포스터|Chicha afişi|
+Rave Flyer|Rave-Flyer|Volantino rave|Рейв-флаер|锐舞传单|レイヴのフライヤー|레이브 전단|Rave el ilanı|
+Early Web|Frühes Web|Primo web|Ранний веб|早期网页|初期のウェブ|초기 웹|İlk web|
+Y2K Bubble|Y2K-Blase|Bolla Y2K|Пузырь Y2K|千禧泡泡|Y2Kバブル|Y2K 버블|Y2K balonu|
+Digital Leather and Wood|Digitales Leder und Holz|Cuoio e legno digitali|Цифровые кожа и дерево|数字皮革与木纹|デジタルの革と木目|디지털 가죽과 나무|Dijital deri ve ahşap|
+Flat Design|Flat Design|Design piatto|Плоский дизайн|扁平化设计|フラットデザイン|플랫 디자인|Düz tasarım|
+Generative Art|Generative Kunst|Arte generativa|Генеративное искусство|生成艺术|ジェネラティブアート|생성 예술|Üretken sanat|
+New Brutalism|Neuer Brutalismus|Nuovo brutalismo|Новый брутализм|新粗野主义|ニュー・ブルータリズム|뉴 브루탈리즘|Yeni brütalizm|
+New Codex|Neuer Kodex|Nuovo codice|Новый кодекс|新抄本|新しい絵文書|새 코덱스|Yeni kodeks|
+Biolumen|Biolumen|Biolumen|Биолюмен|生物光|バイオルーメン|바이오루멘|Biyolümen|
+Knot Writing|Knotenschrift|Scrittura a nodi|Узелковое письмо|结绳文字|結び目の文字|매듭 문자|Düğüm yazısı|
+Golden Crack|Goldener Riss|Crepa d'oro|Золотая трещина|金缮裂痕|金継ぎのひび|금빛 균열|Altın çatlak|
+Line from the Air|Linie aus der Luft|Linea dall'alto|Линия с высоты|空中之线|空から見る線|하늘에서 본 선|Havadan çizgi|
+Infinite Lattice|Unendliches Gitter|Traforo infinito|Бесконечная решётка|无尽花格|無限の格子|무한 격자|Sonsuz kafes|
+Golden Record|Goldene Schallplatte|Disco d'oro|Золотая пластинка|金唱片|ゴールデンレコード|골든 레코드|Altın plak|
+The First Signature|Die erste Unterschrift|La prima firma|Первая подпись|第一个签名|最初のサイン|최초의 서명|İlk imza|
+Edition #|Ausgabe #|Edizione #|Издание #|第#版|エディション#|에디션 #|Baskı #|

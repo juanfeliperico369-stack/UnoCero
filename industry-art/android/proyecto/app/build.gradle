@@ -1,0 +1,94 @@
+plugins {
+    id 'com.android.application'
+}
+
+// El juego es un solo archivo HTML. Cada edición lleva el suyo: -Pjuego=<normal.html> -PjuegoCompleto=<completo.html>
+['normal': 'juego', 'completo': 'juegoCompleto'].each { ed, prop ->
+    def f = project.findProperty(prop)
+    if (f) copy {
+        from file(f)
+        rename { 'index.html' }
+        into "$projectDir/src/$ed/assets"
+    }
+}
+
+// Identificadores de AdMob: los de prueba de Google mientras no exista publicidad.properties
+def pub = new Properties()
+def archivoPub = rootProject.file('publicidad.properties')
+if (archivoPub.exists()) archivoPub.withInputStream { pub.load(it) }
+
+def firma = new Properties()
+def archivoFirma = rootProject.file('keystore.properties')
+if (archivoFirma.exists()) {
+    archivoFirma.withInputStream { firma.load(it) }
+}
+
+android {
+    namespace 'com.onezero.industryart'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    buildFeatures { buildConfig true }
+    flavorDimensions 'edicion'
+    productFlavors {
+        normal {
+            dimension 'edicion'
+            buildConfigField 'boolean', 'COMPLETO', 'false'
+            manifestPlaceholders = [admob: pub.getProperty('app', 'ca-app-pub-3940256099942544~3347511713')]
+            resValue 'string', 'anuncio_nivel', pub.getProperty('nivel', 'ca-app-pub-3940256099942544/1033173712')
+        }
+        completo {
+            dimension 'edicion'
+            applicationIdSuffix '.completo'
+            buildConfigField 'boolean', 'COMPLETO', 'true'
+        }
+    }
+
+    defaultConfig {
+        applicationId 'com.onezero.industryart'
+        minSdk 24
+        targetSdk 36
+        versionCode 40
+        versionName '3.0'
+    }
+
+    signingConfigs {
+        release {
+            if (archivoFirma.exists()) {
+                storeFile rootProject.file(firma['storeFile'])
+                storePassword firma['storePassword']
+                keyAlias firma['keyAlias']
+                keyPassword firma['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'reglas.pro'
+            if (archivoFirma.exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    // El revisor de AGP 8.13 no lee los metadatos de Kotlin 2.4 que trae el SDK de anuncios
+    lint { checkReleaseBuilds false }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Una sola versión de Kotlin: sin esto, webkit y activity traen clases repetidas
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.core:core:1.13.1'
+    normalImplementation 'com.android.billingclient:billing:9.2.1'
+    normalImplementation 'com.google.android.gms:play-services-ads:25.6.0'
+    normalImplementation 'com.google.android.ump:user-messaging-platform:4.0.0'
+}

@@ -6,3 +6,9 @@ LEEME-CLAVE.txt
 *.pass
 .env
 *.pem
+__pycache__/
+*.pyc
+keystore.properties
+publicidad.properties
+local.properties
+node_modules/

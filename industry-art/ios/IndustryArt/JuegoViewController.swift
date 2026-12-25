@@ -7,6 +7,7 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
     static let inicio = URL(string: "industryart://juego/index.html")!
 
     private var web: WKWebView!
+    private var tienda: Tienda?
     private var barraClara = false
     private var probado = false
     private var descargas: [ObjectIdentifier: URL] = [:]
@@ -21,6 +22,10 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
         conf.mediaTypesRequiringUserActionForPlayback = []
         let uc = WKUserContentController()
         uc.add(PuenteDebil(self), name: "ia")
+        if Bundle.main.bundleIdentifier?.hasSuffix(".completo") != true {
+            tienda = Tienda { [weak self] js in self?.web?.evaluateJavaScript(js, completionHandler: nil) }
+            uc.add(tienda!, name: "iaTienda")
+        }
         uc.addUserScript(WKUserScript(source: Self.puenteJS, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         conf.userContentController = uc
 

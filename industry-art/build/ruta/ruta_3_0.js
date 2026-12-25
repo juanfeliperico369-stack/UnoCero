@@ -4,7 +4,7 @@
 //  - Un anuncio por nivel avanzado en la versión gratis. Desbloquear todo (o la versión de pago) los quita.
 //  - Cada jugador es dueño de su partida: el progreso vive en su dispositivo.
 const RTPLAN = window.IA_PLAN == "completo" ? "completo" : "normal";
-const RTENL = Object.assign({ play: "", ios: "", steam: "", epic: "", microsoft: "", amazon: "", donar: "" }, window.IA_ENLACES || {});
+const RTENL = Object.assign({ play: "", ios: "", steam: "", epic: "", microsoft: "", amazon: "", donar: "", win: "", mac: "", linux: "", apk: "" }, window.IA_ENLACES || {});
 const RTH = __HISTORIA__;
 const RTC = __CANON__;
 // Textos: en español, inglés, francés y portugués a mano; los demás idiomas parten del inglés
@@ -12,6 +12,10 @@ const rl = (e, n, f, p) => L4(e, n, f, p);
 const rtx = (T4) => (CFG.idx && typeof trX == "function" ? trX(T4[1]) : T4[rtL()] || T4[1]);
 const rtL = () => (CFG.idi == "en" ? 1 : CFG.idi == "fr" ? 2 : CFG.idi == "pt" ? 3 : 0);
 const rtLlena = (s) => String(s).replace(/\{est\}/g, S ? S.sn : rl("Tu estudio", "Your studio", "Ton studio", "Seu estúdio"));
+// En los idiomas beta estos bloques salen en inglés y el diccionario los traduce después
+function rtNo() {
+  return CFG.idx ? "yes" : "no";
+}
 const rtS = (n) => Math.min(9, Math.floor((Math.max(1, n) - 1) / 10));
 const rtPag = (n) => {
   const t = RTH[rtS(n)],
@@ -178,7 +182,7 @@ const rtEnUso = (o) => {
 function rtUsa(o) {
   if (!rtTiene(o)) return rtFicha(o.id);
   const on9 = rtEnUso(o);
-  if (o.t == "tema") CFG.tema = on9 ? "cambiante" : o.k;
+  if (o.t == "tema") CFG.tema = on9 ? "revista" : o.k;
   else if (o.t == "ac") CFG.acc = on9 ? 0 : o.k;
   else if (["marco", "tit", "mas", "est"].includes(o.t)) CFG[{ marco: "mar", tit: "tit", mas: "mas", est: "est" }[o.t]] = on9 ? "" : o.k;
   else {
@@ -213,7 +217,7 @@ function rtGana(n, que) {
   if (b > a) {
     toast(rl("¡Nivel ", "Level ", "Niveau ", "Nível ") + b + rl("! Tienes una página nueva", "! You have a new page", " ! Tu as une nouvelle page", "! Você tem uma página nova"));
     try {
-      if (CFG.snd && typeof snd == "function") snd("ok");
+      if (typeof muxPremio == "function") muxPremio(1);
     } catch (e) {}
   } else if (que) toast(que + " · +" + Math.round(n) + " XP");
 }
@@ -360,7 +364,7 @@ function rtCasa() {
   const d = document.createElement("div");
   d.className = "rt-casa";
   d.setAttribute("role", "dialog");
-  d.setAttribute("translate", "no");
+  d.setAttribute("translate", rtNo());
   d.innerHTML = `<div class="rt-casa9"><small>${rl("Un mensaje de Industry Art", "A message from Industry Art", "Un message d'Industry Art", "Uma mensagem de Industry Art")}</small>${vineta(["puerta", "multitud", "teatro", "imprenta"][RT.anu % 4], rtS(rtNivDe(RT.xp)), 900 + RT.anu)}<b>${rl("Este juego lo hace una sola persona", "This game is made by one person", "Ce jeu est fait par une seule personne", "Este jogo é feito por uma só pessoa")}</b><p>${rl("Si te gusta, puedes apoyarlo o desbloquearlo entero, sin anuncios y para siempre. Y si no, sigue jugando: todo se gana igual.", "If you like it, you can support it or unlock everything, ad-free, forever. And if not, keep playing: everything can be earned anyway.", "S'il te plaît, tu peux le soutenir ou tout débloquer, sans publicité et pour toujours. Sinon, continue à jouer : tout se gagne quand même.", "Se você gosta, pode apoiar ou desbloquear tudo, sem anúncios e para sempre. Se não, continue jogando: tudo se ganha do mesmo jeito.")}</p><div class="bts"><button class="b a" data-rt="sigue">${rl("Seguir jugando", "Keep playing", "Continuer", "Continuar jogando")}</button><button class="b" data-rt="ver">${rl("Ver cómo apoyar", "See how to support", "Voir comment soutenir", "Ver como apoiar")}</button></div></div>`;
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-rt]");
@@ -418,6 +422,16 @@ window.iaCompra = (j) => {
   if (o.nueva && n) toast(don ? rl("¡Gracias por apoyar el juego!", "Thank you for supporting the game!", "Merci de soutenir le jeu !", "Obrigado por apoiar o jogo!") : rl("Listo: ya es tuyo para siempre", "Done: it's yours forever", "C'est fait : c'est à toi pour toujours", "Pronto: é seu para sempre"));
   if (o.nueva && hojaAbierta()) ACT["rttienda"]("");
 };
+// Lo que cuenta la tienda: "sin" (no disponible), "espera" (pago pendiente) o "error"
+window.iaTiendaMsg = (k) =>
+  toast(
+    k == "espera"
+      ? rl("Tu pago está pendiente: llegará solo cuando se confirme", "Your payment is pending: it will arrive once confirmed", "Ton paiement est en attente : il arrivera une fois confirmé", "Seu pagamento está pendente: chegará quando for confirmado")
+      : rl("La tienda no está disponible ahora. No se cobró nada", "The store isn't available right now. You weren't charged", "La boutique n'est pas disponible. Rien n'a été débité", "A loja não está disponível agora. Nada foi cobrado"),
+  );
+setTimeout(() => {
+  if (window.AndroidBridge && AndroidBridge.precios) AndroidBridge.precios(JSON.stringify(["todo", ...[1, 3, 5, 10].map((n) => "apoyo_" + n), ...RTH.map((_, i) => "pack_" + i), ...RTCOL.map((o) => rtSku(o.id))]));
+}, 1500);
 window.iaPrecios = (j) => {
   try {
     const o = typeof j == "string" ? JSON.parse(j) : j;
@@ -435,7 +449,7 @@ const RTTI = [
 const rtUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || "") ? u : "");
 function rtDonde() {
   op(
-    `<div class="c rt" translate="no"><div class="k"><h2 style="margin:0">${rl("Dónde conseguirlo", "Where to get it", "Où l'obtenir", "Onde conseguir")}</h2><span class="bts">${btx()}</span></div><p>${rl("Las compras se hacen en las tiendas de cada dispositivo. Aquí puedes ganarlo todo jugando, sin pagar.", "Purchases are made in each device's store. Here you can earn everything by playing, without paying.", "Les achats se font dans la boutique de chaque appareil. Ici, tu peux tout gagner en jouant, sans payer.", "As compras são feitas na loja de cada aparelho. Aqui você pode ganhar tudo jogando, sem pagar.")}</p><div class="rt-ti">${RTTI.map((x) => (rtUrl(RTENL[x[0]]) ? `<a class="b" href="${esc(RTENL[x[0]])}" target="_blank" rel="noopener noreferrer">${x[1]}</a>` : `<span class="b off">${x[1]} · ${rl("pronto", "soon", "bientôt", "em breve")}</span>`)).join("")}</div>${rtUrl(RTENL.donar) ? `<a class="b a" href="${esc(RTENL.donar)}" target="_blank" rel="noopener noreferrer">${rl("Donar al proyecto", "Donate to the project", "Faire un don", "Doar ao projeto")}</a>` : ""}</div>`,
+    `<div class="c rt" translate="${rtNo()}"><div class="k"><h2 style="margin:0">${rl("Dónde conseguirlo", "Where to get it", "Où l'obtenir", "Onde conseguir")}</h2><span class="bts">${btx()}</span></div><p>${rl("Las compras se hacen en las tiendas de cada dispositivo. Aquí puedes ganarlo todo jugando, sin pagar.", "Purchases are made in each device's store. Here you can earn everything by playing, without paying.", "Les achats se font dans la boutique de chaque appareil. Ici, tu peux tout gagner en jouant, sans payer.", "As compras são feitas na loja de cada aparelho. Aqui você pode ganhar tudo jogando, sem pagar.")}</p><div class="rt-ti">${RTTI.map((x) => (rtUrl(RTENL[x[0]]) ? `<a class="b" href="${esc(RTENL[x[0]])}" target="_blank" rel="noopener noreferrer">${x[1]}</a>` : `<span class="b off">${x[1]} · ${rl("pronto", "soon", "bientôt", "em breve")}</span>`)).join("")}</div>${["win", "mac", "linux", "apk"].some((k) => rtUrl(RTENL[k])) ? `<h3>${rl("Descarga directa", "Direct download", "Téléchargement direct", "Download direto")}</h3><div class="rt-ti">${[["win", "Windows"], ["mac", "Mac"], ["linux", "Linux"], ["apk", "Android (APK)"]].filter((x) => rtUrl(RTENL[x[0]])).map((x) => `<a class="b" href="${esc(RTENL[x[0]])}" rel="noopener noreferrer">${x[1]}</a>`).join("")}</div>` : ""}${rtUrl(RTENL.donar) ? `<a class="b a" href="${esc(RTENL.donar)}" target="_blank" rel="noopener noreferrer">${rl("Donar al proyecto", "Donate to the project", "Faire un don", "Doar ao projeto")}</a>` : ""}</div>`,
   );
 }
 
@@ -466,8 +480,9 @@ ACT["rtpag"] = (v) => {
     L = RTCOL.filter((o) => o.niv == n),
     s = rtS(n),
     ult = n % 10 == 0;
+  if (nuevo && n % 10 == 1) muxTemporada(s);
   op(
-    `<div class="rt rt-hoja" translate="no">${n % 10 == 1 ? `<div class="rt-temp e${s}"><small>${rl("Temporada", "Season", "Saison", "Temporada")} ${s + 1}</small><b>${esc(rtx(RTH[s].n))}</b><i>${esc(rtx(RTH[s].l))}</i></div>` : ""}${rtPagN(n)}<div class="rt-prem"><b>${nuevo ? rl("Tu recompensa", "Your reward", "Ta récompense", "Sua recompensa") : rl("Recompensa de esta página", "This page's reward", "Récompense de cette page", "Recompensa desta página")}</b>${L.map((o) => `<div class="fila"><span>${rtTit(o)} <b>${esc(rtNom(o))}</b><small class="m">${rl(...RTT[o.t].slice(0, 4))}</small></span>${rtTiene(o) ? bt("rtusa", o.id, rtEnUso(o) ? rl("Quitar", "Remove", "Retirer", "Tirar") : rl("Usar", "Use", "Utiliser", "Usar")) : `<span class="m">${rl("Nivel", "Level", "Niveau", "Nível")} ${o.niv}</span>`}</div>`).join("")}</div>${ult ? `<p class="m">${rl("Fin de la temporada", "End of season", "Fin de la saison", "Fim da temporada")} ${s + 1}. ${n < 100 ? rl("La tinta cambia en la próxima página.", "The ink changes on the next page.", "L'encre change à la prochaine page.", "A tinta muda na próxima página.") : rl("La historia sigue mientras sigas creando.", "The story goes on for as long as you keep creating.", "L'histoire continue tant que tu crées.", "A história continua enquanto você criar.")}</p>` : ""}<div class="bts">${nuevo ? bt("rtsig", n, rl("Continuar", "Continue", "Continuer", "Continuar"), "a") : bt("ruta", "", rl("Volver a La Ruta", "Back to The Route", "Retour à La Route", "Voltar à Rota"), "a") + btx()}</div></div>`,
+    `<div class="rt rt-hoja" translate="${rtNo()}">${n % 10 == 1 ? `<div class="rt-temp e${s}"><small>${rl("Temporada", "Season", "Saison", "Temporada")} ${s + 1}</small><b>${esc(rtx(RTH[s].n))}</b><i>${esc(rtx(RTH[s].l))}</i></div>` : ""}${rtPagN(n)}<div class="rt-prem"><b>${nuevo ? rl("Tu recompensa", "Your reward", "Ta récompense", "Sua recompensa") : rl("Recompensa de esta página", "This page's reward", "Récompense de cette page", "Recompensa desta página")}</b>${L.map((o) => `<div class="fila"><span>${rtTit(o)} <b>${esc(rtNom(o))}</b><small class="m">${rl(...RTT[o.t].slice(0, 4))}</small></span>${rtTiene(o) ? bt("rtusa", o.id, rtEnUso(o) ? rl("Quitar", "Remove", "Retirer", "Tirar") : rl("Usar", "Use", "Utiliser", "Usar")) : `<span class="m">${rl("Nivel", "Level", "Niveau", "Nível")} ${o.niv}</span>`}</div>`).join("")}</div>${ult ? `<p class="m">${rl("Fin de la temporada", "End of season", "Fin de la saison", "Fim da temporada")} ${s + 1}. ${n < 100 ? rl("La tinta cambia en la próxima página.", "The ink changes on the next page.", "L'encre change à la prochaine page.", "A tinta muda na próxima página.") : rl("La historia sigue mientras sigas creando.", "The story goes on for as long as you keep creating.", "L'histoire continue tant que tu crées.", "A história continua enquanto você criar.")}</p>` : ""}<div class="bts">${nuevo ? bt("rtsig", n, rl("Continuar", "Continue", "Continuer", "Continuar"), "a") : bt("ruta", "", rl("Volver a La Ruta", "Back to The Route", "Retour à La Route", "Voltar à Rota"), "a") + btx()}</div></div>`,
     nuevo,
   );
 };
@@ -507,7 +522,7 @@ function rtCanon(i) {
   const C = RTC[i];
   if (!C) return;
   op(
-    `<div class="rt rt-hoja" translate="no">${rtPaginaH(C.k, rtTinta(C.y), 200 + i, String(C.y) + " · " + rl("Página canónica", "Canon page", "Page canonique", "Página canônica"), esc(rtx(C.n)), esc(rtLlena(rtx(C.x))))}<div class="rt-el">${[0, 1].map((q) => `<button class="b${q ? "" : " a"}" data-a="rtel" data-v="${i}|${q}"><span><b>${esc(rtx(C.o[q]))}</b><small>${RTEF[C.e[q]]()}</small></span></button>`).join("")}</div></div>`,
+    `<div class="rt rt-hoja" translate="${rtNo()}">${rtPaginaH(C.k, rtTinta(C.y), 200 + i, String(C.y) + " · " + rl("Página canónica", "Canon page", "Page canonique", "Página canônica"), esc(rtx(C.n)), esc(rtLlena(rtx(C.x))))}<div class="rt-el">${[0, 1].map((q) => `<button class="b${q ? "" : " a"}" data-a="rtel" data-v="${i}|${q}"><span><b>${esc(rtx(C.o[q]))}</b><small>${RTEF[C.e[q]]()}</small></span></button>`).join("")}</div></div>`,
     true,
   );
 }
@@ -551,9 +566,10 @@ ACT["ruta"] = (v) => {
   const s = RTSE,
     lee = (i) => i <= n || rtTodo() || !!RT.comp["pack:" + rtS(i)];
   op(
-    `<div class="c rt" translate="no"><div class="k"><h2 style="margin:0">${rl("La Ruta", "The Route", "La Route", "A Rota")}</h2><span class="bts">${btx()}</span></div><div class="rt-niv"><b class="rt-num">${n}</b><div><b>${esc(CFG.tit !== "" && CFG.tit != null && RTTIT[CFG.tit] ? rtx(RTTIT[CFG.tit]) : rl("Sin título todavía", "No title yet", "Pas encore de titre", "Ainda sem título"))}</b>${rtBarra()}</div></div>${S && !S.taller ? `<label class="m">${rl("Encargos de Tinta", "Ink's tasks", "Missions d'Encre", "Tarefas da Tinta")}</label>${rtEnH()}` : ""}
+    `<div class="c rt" translate="${rtNo()}"><div class="k"><h2 style="margin:0">${rl("La Ruta", "The Route", "La Route", "A Rota")}</h2><span class="bts">${btx()}</span></div><div class="rt-niv"><b class="rt-num">${n}</b><div><b>${esc(CFG.tit !== "" && CFG.tit != null && RTTIT[CFG.tit] ? rtx(RTTIT[CFG.tit]) : rl("Sin título todavía", "No title yet", "Pas encore de titre", "Ainda sem título"))}</b>${rtBarra()}</div></div>${S && !S.taller ? `<label class="m">${rl("Encargos de Tinta", "Ink's tasks", "Missions d'Encre", "Tarefas da Tinta")}</label>${rtEnH()}` : ""}
 <label class="m">${rl("Temporadas", "Seasons", "Saisons", "Temporadas")}</label><div class="rt-ses">${RTH.map((t, i) => `<button class="e${i}${i == s ? " on" : ""}" data-a="ruta" data-v="${i}" aria-pressed="${i == s}"><i>${i + 1}</i></button>`).join("")}</div>
 <div class="rt-temp e${s}">${vineta(RTH[s].p[9][0] == "firma" ? RTH[s].p[[7, 0, 0, 1, 0, 1, 6, 6, 6, 1][s]][0] : "mano", s, 500 + s)}<div><small>${rl("Temporada", "Season", "Saison", "Temporada")} ${s + 1} · ${esc(rtx(VTIN[s].n))}</small><b>${esc(rtx(RTH[s].n))}</b><i>${esc(rtx(RTH[s].l))}</i></div></div>
+${lee(s * 10 + 1) ? `<div class="bts">${bt("cine", "t|" + s, "▶ " + rl("Apertura", "Opening", "Ouverture", "Abertura"))}${lee(s * 10 + 10) ? bt("cine", "f|" + s, "▶ " + rl("Cierre", "Finale", "Final", "Encerramento")) : ""}${bt("vvmus", "", rl("Museo del diseño", "Design museum", "Musée du design", "Museu do design"))}</div>` : ""}
 <div class="rt-lis">${RTH[s].p.map((p, j) => {
       const i = s * 10 + j + 1,
         ok = lee(i),
@@ -589,7 +605,7 @@ ACT["rtcol"] = (v) => {
   if (v) RTCF = v;
   const L = RTCOL.filter((o) => o.t == RTCF).sort((a, b) => a.niv - b.niv),
     n = RTCOL.filter(rtTiene).length;
-  op(`<div class="c rt" translate="no"><div class="k"><h2 style="margin:0">${rl("Mi colección", "My collection", "Ma collection", "Minha coleção")}</h2><span class="bts">${btx()}</span></div><p class="m">${n} / ${RTCOL.length} · ${rl("Toca una pieza para usarla.", "Tap an item to use it.", "Touche un objet pour l'utiliser.", "Toque numa peça para usar.")}</p>${rtFam("rtcol")}<div class="rt-gr">${L.map(rtCarta).join("")}</div><div class="bts">${bt("ruta", "", rl("La Ruta", "The Route", "La Route", "A Rota"))}${bt("rttienda", "", rl("Tienda", "Shop", "Boutique", "Loja"))}</div></div>`);
+  op(`<div class="c rt" translate="${rtNo()}"><div class="k"><h2 style="margin:0">${rl("Mi colección", "My collection", "Ma collection", "Minha coleção")}</h2><span class="bts">${btx()}</span></div><p class="m">${n} / ${RTCOL.length} · ${rl("Toca una pieza para usarla.", "Tap an item to use it.", "Touche un objet pour l'utiliser.", "Toque numa peça para usar.")}</p>${rtFam("rtcol")}<div class="rt-gr">${L.map(rtCarta).join("")}</div><div class="bts">${bt("ruta", "", rl("La Ruta", "The Route", "La Route", "A Rota"))}${bt("rttienda", "", rl("Tienda", "Shop", "Boutique", "Loja"))}</div></div>`);
 };
 ACT["rtusa"] = (id) => {
   const o = RTX[id],
@@ -607,7 +623,7 @@ function rtFicha(id) {
   const o = RTX[id];
   if (!o) return;
   const s = rtS(o.niv);
-  op(`<div class="c rt" translate="no"><div class="k"><h2 style="margin:0">${rtTit(o)} ${esc(rtNom(o))}</h2><span class="bts">${btx()}</span></div><p>${rl(...RTT[o.t].slice(0, 4))} · ${rl("Temporada", "Season", "Saison", "Temporada")} ${s + 1}, «${esc(rtx(RTH[s].n))}»</p><p><b>${rl("Se gana jugando al llegar al nivel ", "Earned by playing: reach level ", "Se gagne en jouant : atteins le niveau ", "Ganha-se jogando: chegue ao nível ")}${o.niv}.</b> ${rl("Vas en el ", "You're at ", "Tu es au ", "Você está no ")}${rtNivDe(RT.xp)}.</p>${rtBarra()}<label class="m">${rl("O tenlo ya", "Or get it now", "Ou obtiens-le maintenant", "Ou tenha agora")}</label>${rtFilaC(o.id, esc(rtNom(o)))}${rtFilaC("pack:" + s, rl("Temporada", "Season", "Saison", "Temporada") + " " + (s + 1) + " · " + RTCOL.filter((x) => rtS(x.niv) == s).length + " " + rl("piezas y sus páginas", "items and its pages", "objets et ses pages", "peças e suas páginas"))}${rtFilaC("todo", rl("Todo el juego, sin anuncios", "The whole game, ad-free", "Tout le jeu, sans publicité", "O jogo inteiro, sem anúncios"), 1)}<div class="bts">${bt("ruta", s, rl("Ver La Ruta", "See The Route", "Voir La Route", "Ver a Rota"))}</div></div>`);
+  op(`<div class="c rt" translate="${rtNo()}"><div class="k"><h2 style="margin:0">${rtTit(o)} ${esc(rtNom(o))}</h2><span class="bts">${btx()}</span></div><p>${rl(...RTT[o.t].slice(0, 4))} · ${rl("Temporada", "Season", "Saison", "Temporada")} ${s + 1}, «${esc(rtx(RTH[s].n))}»</p><p><b>${rl("Se gana jugando al llegar al nivel ", "Earned by playing: reach level ", "Se gagne en jouant : atteins le niveau ", "Ganha-se jogando: chegue ao nível ")}${o.niv}.</b> ${rl("Vas en el ", "You're at ", "Tu es au ", "Você está no ")}${rtNivDe(RT.xp)}.</p>${rtBarra()}<label class="m">${rl("O tenlo ya", "Or get it now", "Ou obtiens-le maintenant", "Ou tenha agora")}</label>${rtFilaC(o.id, esc(rtNom(o)))}${rtFilaC("pack:" + s, rl("Temporada", "Season", "Saison", "Temporada") + " " + (s + 1) + " · " + RTCOL.filter((x) => rtS(x.niv) == s).length + " " + rl("piezas y sus páginas", "items and its pages", "objets et ses pages", "peças e suas páginas"))}${rtFilaC("todo", rl("Todo el juego, sin anuncios", "The whole game, ad-free", "Tout le jeu, sans publicité", "O jogo inteiro, sem anúncios"), 1)}<div class="bts">${bt("ruta", s, rl("Ver La Ruta", "See The Route", "Voir La Route", "Ver a Rota"))}</div></div>`);
 }
 ACT["rtver"] = (id) => rtFicha(id);
 const rtFilaC = (id, t, a) => `<div class="fila rt-fc"><span>${t}</span><button class="b${a ? " a" : ""}" data-a="rtcompra" data-v="${id}">${esc(rtPrecio(id))}</button></div>`;
@@ -615,7 +631,7 @@ ACT["rttienda"] = (v) => {
   if (v) RTCF = v;
   const L = RTCOL.filter((o) => o.t == RTCF && !rtTiene(o)).sort((a, b) => a.niv - b.niv);
   op(
-    `<div class="c rt" translate="no"><div class="k"><h2 style="margin:0">${rl("Tienda", "Shop", "Boutique", "Loja")}</h2><span class="bts">${btx()}</span></div>${
+    `<div class="c rt" translate="${rtNo()}"><div class="k"><h2 style="margin:0">${rl("Tienda", "Shop", "Boutique", "Loja")}</h2><span class="bts">${btx()}</span></div>${
       rtTodo()
         ? `<p><b>${rl("Lo tienes todo.", "You own everything.", "Tout est à toi.", "Você tem tudo.")}</b> ${rl("Sin anuncios y para siempre. Gracias.", "Ad-free, forever. Thank you.", "Sans publicité et pour toujours. Merci.", "Sem anúncios e para sempre. Obrigado.")}</p>`
         : `<div class="rt-of">${vineta("multitud", 9, 77)}<div><b>${rl("Industry Art completo", "The complete Industry Art", "Industry Art complet", "Industry Art completo")}</b><small>${rl("Todas las piezas y temporadas, sin anuncios, para siempre. Un solo pago.", "Every item and season, ad-free, forever. One payment.", "Tous les objets et saisons, sans publicité, pour toujours. Un seul paiement.", "Todas as peças e temporadas, sem anúncios, para sempre. Um só pagamento.")}</small><button class="b a" data-a="rtcompra" data-v="todo">${esc(rtPrecio("todo"))}</button></div></div><p class="m">${rl("Nada es solo de pago: todo lo de esta tienda también se gana jugando.", "Nothing is pay-only: everything in this shop can also be earned by playing.", "Rien n'est réservé aux payants : tout se gagne aussi en jouant.", "Nada é só pago: tudo desta loja também se ganha jogando.")}</p><label class="m">${rl("Temporadas", "Seasons", "Saisons", "Temporadas")}</label>${RTH.map((t, i) => (RT.comp["pack:" + i] ? "" : rtFilaC("pack:" + i, `${i + 1}. ${esc(rtx(t.n))}`))).join("")}<label class="m">${rl("Pieza por pieza", "Item by item", "À l'unité", "Peça por peça")}</label>${rtFam("rttienda")}${L.map((o) => rtFilaC(o.id, `${rtTit(o)} ${esc(rtNom(o))} <small class="m">${rl("o nivel", "or level", "ou niveau", "ou nível")} ${o.niv}</small>`)).join("") || `<p class="m">${rl("Ya tienes todo lo de esta familia.", "You already own this whole set.", "Tu as déjà toute cette famille.", "Você já tem tudo desta família.")}</p>`}`
@@ -649,7 +665,7 @@ function rtCandados() {
     const o = RTX[rtClave(b.dataset.a, b.dataset.v)];
     if (!o || rtTiene(o) || b.querySelector(".rt-l")) return;
     b.classList.add("rt-no");
-    b.insertAdjacentHTML("beforeend", `<small class="rt-l" translate="no">${rl("nv", "lv", "nv", "nv")} ${o.niv}</small>`);
+    b.insertAdjacentHTML("beforeend", `<small class="rt-l" translate="${rtNo()}">${rl("nv", "lv", "nv", "nv")} ${o.niv}</small>`);
   });
 }
 const op0rt = op;
@@ -667,7 +683,7 @@ ajM = function () {
     const c = (k, n, t) => `<button class="ch${CFG.tema == k ? " on" : ""}" data-a="cfgt" data-v="${k}">${t ? `<i class="rt-p" style="background:${t}"></i>` : ""}${n}</button>`;
     a.parentNode.insertAdjacentHTML(
       "beforebegin",
-      `<div class="rt-aj" translate="no"><label class="m">${rl("Novela gráfica", "Graphic novel", "Roman graphique", "Graphic novel")}</label><div class="chips">${c("cambiante", rl("Cambiante", "Ever-changing", "Changeant", "Mutante"))}${VTIN.map((E, i) => c("nov" + i, rtx(E.n), RTX["tema:nov" + i].c)).join("")}</div><div class="m">${rl("Cambiante: el juego se redibuja con la tinta de cada época.", "Ever-changing: the game redraws itself in the ink of each era.", "Changeant : le jeu se redessine avec l'encre de chaque époque.", "Mutante: o jogo se redesenha com a tinta de cada época.")}</div><label class="m">${rl("Páginas de historia", "Story pages", "Pages d'histoire", "Páginas de história")}</label><div class="chips"><button class="ch${CFG.pag !== 0 ? " on" : ""}" data-a="rtpv" data-v="1">${rl("Abrir al momento", "Open right away", "Ouvrir aussitôt", "Abrir na hora")}</button><button class="ch${CFG.pag === 0 ? " on" : ""}" data-a="rtpv" data-v="0">${rl("Dejarlas pendientes", "Keep them for later", "Garder pour plus tard", "Deixar para depois")}</button></div><div class="bts">${bt("ruta", "", rl("La Ruta", "The Route", "La Route", "A Rota"))}${bt("rtcol", "", rl("Mi colección", "My collection", "Ma collection", "Minha coleção"))}${bt("rttienda", "", rl("Tienda", "Shop", "Boutique", "Loja"))}</div></div>`,
+      `<div class="rt-aj" translate="${rtNo()}"><label class="m">${rl("Diseño vivo", "Living design", "Design vivant", "Design vivo")}</label><div class="chips"><button class="ch${vvOn() ? " on" : ""}" data-a="vvon" data-v="1">${rl("Cambia con el tiempo", "Changes over time", "Change avec le temps", "Muda com o tempo")}</button><button class="ch${vvOn() ? "" : " on"}" data-a="vvon" data-v="0">${rl("Siempre igual", "Always the same", "Toujours pareil", "Sempre igual")}</button><button class="ch" data-a="vvmus" data-v="">${rl("Museo del diseño", "Design museum", "Musée du design", "Museu do design")}</button></div><div class="m">${rl("El diseño principal se viste con la corriente artística del año, la estación, tu medio más fuerte y lo que le pasa a tu estudio.", "The main design takes on the art style of the year, the season, your strongest medium and whatever is happening to your studio.", "Le design principal prend le style de l'année, la saison, ton média le plus fort et ce qui arrive à ton studio.", "O design principal veste o estilo do ano, a estação, sua mídia mais forte e o que acontece com o seu estúdio.")}</div><label class="m">${rl("Cinemáticas", "Cutscenes", "Cinématiques", "Cinemáticas")}</label><div class="chips"><button class="ch${CFG.cine !== 0 ? " on" : ""}" data-a="cineon" data-v="1">${rl("Sí", "Yes", "Oui", "Sim")}</button><button class="ch${CFG.cine === 0 ? " on" : ""}" data-a="cineon" data-v="0">No</button><button class="ch" data-a="cine" data-v="i">${rl("Ver la del comienzo", "Watch the opening", "Voir l'ouverture", "Ver a de abertura")}</button></div><label class="m">${rl("Novela gráfica", "Graphic novel", "Roman graphique", "Graphic novel")}</label><div class="chips">${c("revista", rl("Principal", "Main", "Principal", "Principal")) + c("cambiante", rl("Cambiante", "Ever-changing", "Changeant", "Mutante"))}${VTIN.map((E, i) => c("nov" + i, rtx(E.n), RTX["tema:nov" + i].c)).join("")}</div><div class="m">${rl("Cambiante: el juego se redibuja con la tinta de cada época.", "Ever-changing: the game redraws itself in the ink of each era.", "Changeant : le jeu se redessine avec l'encre de chaque époque.", "Mutante: o jogo se redesenha com a tinta de cada época.")}</div><label class="m">${rl("Páginas de historia", "Story pages", "Pages d'histoire", "Páginas de história")}</label><div class="chips"><button class="ch${CFG.pag !== 0 ? " on" : ""}" data-a="rtpv" data-v="1">${rl("Abrir al momento", "Open right away", "Ouvrir aussitôt", "Abrir na hora")}</button><button class="ch${CFG.pag === 0 ? " on" : ""}" data-a="rtpv" data-v="0">${rl("Dejarlas pendientes", "Keep them for later", "Garder pour plus tard", "Deixar para depois")}</button></div><div class="bts">${bt("ruta", "", rl("La Ruta", "The Route", "La Route", "A Rota"))}${bt("rtcol", "", rl("Mi colección", "My collection", "Ma collection", "Minha coleção"))}${bt("rttienda", "", rl("Tienda", "Shop", "Boutique", "Loja"))}${polApp() ? bt("polads", "", rl("Privacidad de los anuncios", "Ad privacy", "Confidentialité des annonces", "Privacidade dos anúncios")) : ""}</div></div>`,
     );
     rtCandados();
   }
@@ -720,7 +736,7 @@ pg = function () {
     if (m)
       m.insertAdjacentHTML(
         "afterbegin",
-        `<button class="rt-tira" data-a="ruta" data-v="" translate="no"><b class="rt-num">${rtNivDe(RT.xp)}</b><span><b>${CFG.tit !== "" && CFG.tit != null && RTTIT[CFG.tit] ? esc(rtx(RTTIT[CFG.tit])) : rl("La Ruta", "The Route", "La Route", "A Rota")}</b>${rtBarra()}</span></button>`,
+        `<button class="rt-tira" data-a="ruta" data-v="" translate="${rtNo()}"><b class="rt-num">${rtNivDe(RT.xp)}</b><span><b>${CFG.tit !== "" && CFG.tit != null && RTTIT[CFG.tit] ? esc(rtx(RTTIT[CFG.tit])) : rl("La Ruta", "The Route", "La Route", "A Rota")}</b>${rtBarra()}</span></button>`,
       );
   }
   rtPildora();
@@ -735,7 +751,7 @@ function rtPortada() {
   if (S) return;
   const g = document.querySelector(".ini-g");
   if (g && !g.querySelector('[data-a="ruta"]')) {
-    const b = (a, i, t, s) => `<button class="b ini-b" data-a="${a}" data-v="" translate="no">${ic(i)}<span><b>${t}</b><small>${s}</small></span></button>`;
+    const b = (a, i, t, s) => `<button class="b ini-b" data-a="${a}" data-v="" translate="${rtNo()}">${ic(i)}<span><b>${t}</b><small>${s}</small></span></button>`;
     g.insertAdjacentHTML(
       "afterbegin",
       b("ruta", "libro", rl("La Ruta", "The Route", "La Route", "A Rota"), rl("Nivel ", "Level ", "Niveau ", "Nível ") + rtNivDe(RT.xp) + rl(" de 100 · tu historia en cómic", " of 100 · your story as a comic", " sur 100 · ton histoire en BD", " de 100 · sua história em quadrinhos")) +
@@ -744,12 +760,20 @@ function rtPortada() {
     );
   }
   const h = document.querySelector(".inicio .hero");
-  if (h && /^nov/.test(document.documentElement.dataset.tm || "") && !h.querySelector(".vnt")) {
-    const e = +document.documentElement.dataset.tm.slice(3),
-      K = ["escritorio", "imprenta", "teatro", "tormenta", "azotea", "radio", "concierto", "maquina", "espacio", "multitud"];
+  if (h && !h.querySelector(".vnt")) {
     h.classList.add("rt-hero");
-    h.insertAdjacentHTML("afterbegin", vineta(K[e], e, 300 + e));
+    rtHero(h);
   }
+}
+// La viñeta de la portada: una escena por época, en su tinta
+function rtHero(h) {
+  const tm = document.documentElement.dataset.tm || "",
+    vivo = !/^nov/.test(tm),
+    e = vivo ? rtTinta(VVC[VVP].y) : +tm.slice(3),
+    K = ["escritorio", "imprenta", "teatro", "tormenta", "azotea", "radio", "concierto", "maquina", "espacio", "multitud"],
+    v = h.querySelector(".vnt");
+  if (v) v.remove();
+  h.insertAdjacentHTML("afterbegin", vineta(vivo ? K[(VVP * 3) % 10] : K[e], e, 300 + (vivo ? VVP : e)));
 }
 const mn0rt = mn;
 mn = function () {
@@ -771,3 +795,37 @@ aplicarCfg = function () {
   d.dataset.mar = CFG.mar && RTMAR[CFG.mar] ? CFG.mar : "";
   return r;
 };
+
+// ---------- Privacidad ----------
+const polApp = () => !!(window.AndroidBridge && AndroidBridge.anuncio);
+function polDat() {
+  return polApp()
+    ? L4(
+        "Nosotros, ninguno: no pide cuenta ni registro y tus partidas nunca salen de tu dispositivo. En esta versión gratuita, Google sí puede recibir datos para mostrar anuncios y cobrar compras (mira el punto 6).",
+        "We collect none: no account or sign-up, and your saved games never leave your device. In this free version Google may receive data to show ads and process purchases (see section 6).",
+        "Nous, aucune : pas de compte ni d'inscription, et tes parties ne quittent jamais ton appareil. Dans cette version gratuite, Google peut recevoir des données pour afficher des annonces et traiter les achats (voir le point 6).",
+        "Nós, nenhum: não pede conta nem cadastro e suas partidas nunca saem do aparelho. Nesta versão gratuita, o Google pode receber dados para mostrar anúncios e processar compras (veja o ponto 6).",
+      )
+    : L4(
+        "Ninguno. El juego funciona sin conexión a internet, no pide cuenta ni registro y no recoge datos personales: ni tu nombre real, ni tu ubicación, ni tus contactos, ni identificadores de publicidad, ni datos de uso.",
+        "None. The game works offline, needs no account or sign-up and collects no personal data: not your real name, location, contacts, advertising identifiers or usage data.",
+        "Aucune. Le jeu fonctionne hors ligne, sans compte ni inscription, et ne recueille aucune donnée personnelle : ni ton vrai nom, ni ta position, ni tes contacts, ni identifiants publicitaires, ni données d'usage.",
+        "Nenhum. O jogo funciona offline, não pede conta nem cadastro e não coleta dados pessoais: nem seu nome real, nem localização, nem contatos, nem identificadores de publicidade, nem dados de uso.",
+      );
+}
+function polTer() {
+  return polApp()
+    ? L4(
+        "La versión gratuita de tienda muestra como máximo un anuncio por nivel, con Google AdMob, y cobra con Google Play. AdMob puede usar el identificador de publicidad, la dirección IP y datos del equipo; donde la ley lo exige, primero te pide permiso y puedes cambiarlo en Ajustes. Google Play procesa el pago: nosotros no vemos tu tarjeta. Si desbloqueas el juego completo, los anuncios desaparecen. No usamos analíticas.",
+        "The free store version shows at most one ad per level, through Google AdMob, and takes payments through Google Play. AdMob may use the advertising ID, IP address and device data; where the law requires it, it asks for your consent first and you can change it in Settings. Google Play processes the payment: we never see your card. If you unlock the full game, ads disappear. We use no analytics.",
+        "La version gratuite montre au maximum une annonce par niveau, via Google AdMob, et encaisse via Google Play. AdMob peut utiliser l'identifiant publicitaire, l'adresse IP et des données de l'appareil ; là où la loi l'exige, il demande d'abord ton accord, modifiable dans les Réglages. Google Play traite le paiement : nous ne voyons pas ta carte. Si tu débloques le jeu complet, les annonces disparaissent. Aucune analyse d'usage.",
+        "A versão gratuita mostra no máximo um anúncio por nível, com o Google AdMob, e cobra pelo Google Play. O AdMob pode usar o identificador de publicidade, o endereço IP e dados do aparelho; onde a lei exige, ele pede permissão antes e você pode mudar em Ajustes. O Google Play processa o pagamento: nós não vemos seu cartão. Se você desbloquear o jogo completo, os anúncios somem. Não usamos análises.",
+      )
+    : L4(
+        "Esta versión no tiene publicidad de terceros, analíticas ni compras dentro del juego, y no se conecta a ningún servidor. Los enlaces a tiendas y donaciones abren páginas externas, con sus propias políticas.",
+        "This version has no third-party ads, analytics or in-game purchases, and connects to no server. Links to stores and donations open external pages, which have their own policies.",
+        "Cette version n'a ni publicité de tiers, ni analyses, ni achats intégrés, et ne se connecte à aucun serveur. Les liens vers les boutiques et les dons ouvrent des pages externes, avec leurs propres règles.",
+        "Esta versão não tem publicidade de terceiros, análises nem compras no jogo, e não se conecta a nenhum servidor. Os links para lojas e doações abrem páginas externas, com suas próprias políticas.",
+      );
+}
+ACT["polads"] = () => polApp() && AndroidBridge.privacidadAnuncios && AndroidBridge.privacidadAnuncios();

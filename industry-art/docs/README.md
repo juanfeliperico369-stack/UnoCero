@@ -1,12 +1,14 @@
-# Documentación de INDUSTRY ART 1.0
+# Documentación de Industry Art 3.0
 
 | Documento | Para qué |
 |---|---|
-| [BIBLIA.md](BIBLIA.md) | Qué es el juego, cómo funciona y con qué reglas se diseña |
-| [RELEVO.md](RELEVO.md) | Cómo armar, probar y publicar; dónde está todo y qué falta |
-| [DERECHOS_DE_AUTOR.md](DERECHOS_DE_AUTOR.md) | Aviso, declaración de titularidad, registro paso a paso y huellas de cada entrega |
-| [RECLAMO_DE_DERECHOS.md](RECLAMO_DE_DERECHOS.md) | Cómo reclamar si alguien copia el juego: tiendas, plataformas y vía legal |
-| [PATENTES.md](PATENTES.md) | Qué se puede y qué no se puede patentar, y qué conviene proteger de otra forma |
-| [MERCADO_Y_FUTURO.md](MERCADO_Y_FUTURO.md) | Competencia, precios, plan de lanzamiento y simulación de escenarios |
-
-La biblia, los derechos de autor y el relevo están actualizados a la 1.0 definitiva (rama `ccr-01f9f92a-e2haoe`). Patentes, reclamo y mercado vienen de la rama alterna y valen igual para esta versión.
+| [PLAN.md](PLAN.md) | Pedidos y fases, con su estado |
+| [PREGUNTAS.md](PREGUNTAS.md) | Lo que falta que decida el autor |
+| [BIBLIA.md](BIBLIA.md) | Qué es el juego, cómo funciona y con qué reglas se diseña (la 3.0, en la sección 13) |
+| [HISTORIA.md](HISTORIA.md) | La historia para leer |
+| [NEGOCIO-LANZAMIENTO-COMUNIDAD.md](NEGOCIO-LANZAMIENTO-COMUNIDAD.md) | Modelo, ganancias, lanzamiento por fases y comunidad |
+| [RELEVO.md](RELEVO.md) | Cómo armar, probar y publicar, con el prompt para la siguiente IA |
+| [DERECHOS_DE_AUTOR.md](DERECHOS_DE_AUTOR.md) | Titularidad, registro, licencias de terceros y huellas |
+| [RECLAMO_DE_DERECHOS.md](RECLAMO_DE_DERECHOS.md) | Qué hacer si alguien copia el juego |
+| [PATENTES.md](PATENTES.md) | Qué se puede patentar y qué no |
+| [MERCADO_Y_FUTURO.md](MERCADO_Y_FUTURO.md) | Competencia y público (los precios y la simulación de ahí ya no valen) |

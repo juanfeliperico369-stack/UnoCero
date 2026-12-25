@@ -14,6 +14,19 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 | 17‑dic | Investigación de futuro, mercado y lanzamiento | `docs/MERCADO_Y_FUTURO.md` | Completado |
 | 17‑dic | Revisar las industrias (videojuegos y música primero, luego las demás) contra cómo funcionan hoy y cómo las adaptan otros juegos, sin quitar nada | Vida comercial traída (demo, beta, preventa, parches, DLC, temporadas, eSports, suscripción, sencillos, playlists, retos virales, vinilo, sincronización, giras…). Servicio en vivo de videojuegos (1.0.3): ingreso semanal que decae, costo fijo, balance en la ficha y cierre automático tras 12 semanas en pérdida. Acceso anticipado y streaming de música ya existían en el motor base (plan de salida «Acceso anticipado → versión final» y ventana «Catálogo por suscripción»); no se duplican | Completado (1.0.3) |
 | 17‑dic | Vida comercial de las obras (rama alterna) en la línea definitiva | `build/vida_1_0.js`: panel en la ficha de cada obra con las jugadas reales de cada industria | Completado (1.0.2) |
+| 25‑dic | Juego terminado (3.0): gratis con compras, todo se gana jugando, un anuncio por nivel, versión de Pago a USD 3 sin anuncios | La Ruta (100 niveles, 198 piezas), tienda, plan Normal y Completo, compras y anuncios en Android | Completado en código. En proceso: identificadores de AdMob y productos en las tiendas (solo el autor) |
+| 25‑dic | Estética de novela gráfica con vectores 2D | Diez tintas, viñetas vectoriales propias, 19 escenas | Completado |
+| 25‑dic | El diseño principal de la 1.0 queda por defecto y los diseños cambian solos con la época y otras variables | Diseño vivo (`build/ruta/vivo_3_0.js`): 46 corrientes, estación, ánimo del estudio y medio más fuerte. Museo del diseño | Completado |
+| 25‑dic | Cinemáticas para las historias | `build/ruta/cine_3_0.js`: comienzo, 10 aperturas, 10 cierres, 26 acontecimientos y créditos | Completado |
+| 25‑dic | Referencias culturales en los diseños, como los datos curiosos | Cada corriente trae un dato real en `build/ruta/corrientes.txt` | Completado |
+| 25‑dic | Más idiomas | 11: es, en, fr, pt y, en beta, de, it, ru, zh, ja, ko, tr | Completado. No completado: revisión por hablantes |
+| 25‑dic | Mejorar la música | 42 piezas con instrumentos por síntesis, sala y volumen parejo (`build/musica/`) | Completado. Falta oírla en teléfonos |
+| 25‑dic | Unir la propuesta de la Alternativa como algo opcional | Ambiente Archipiélago dentro de la oficina, a elección | Completado |
+| 25‑dic | Windows, Mac y Linux | `escritorio/` arma los tres paquetes | Completado sin firmar; probado en Linux. No completado: probar en Windows y Mac |
+| 25‑dic | iPhone | Compras con StoreKit 2 (`ios/IndustryArt/Tienda.swift`) | En proceso: hay que compilarlo en un Mac |
+| 25‑dic | Negocio, lanzamiento y comunidad | `NEGOCIO-LANZAMIENTO-COMUNIDAD.md` y su hoja de cálculo | Completado |
+| 25‑dic | La historia para leer | `HISTORIA.md` y PDF ilustrado (`herramientas/libro.js`) | Completado |
+| 25‑dic | Repositorios limpios y privados; público solo el juego | Todo listo en la rama, sin subir | En proceso: el autor cambia la visibilidad |
 | 25‑dic | Los archivos 1.0 del autor son los definitivos; entregar la versión nueva con todo lo pedido y una alternativa con la propuesta | 2.0 y Alternativa 2.0 sobre `definitiva-1.0/`, web, APK, AAB e IPA sin firmar | Completado (falta probar en teléfonos reales) |
 | 22‑dic | Seguir y entregar APK y link web | 1.0.4: mando (gamepad) en la oficina; web publicada en gh-pages | Completado |
 | 22‑dic | Continuar y estabilizar | 1.0.3: servicio en vivo, prueba de botones (500 acciones, 0 errores) y de la oficina, dos ediciones rearmadas | Completado |
@@ -25,5 +38,6 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 1. **Estabilizar (1.0.1)** — Completado: una sola línea de trabajo (`claude/eager-cerf-k4d4w0`, desde `ccr-01f9f92a-e2haoe`), armado con `build/pulido_1_0.py`, dos ediciones con su APK/AAB en `dist/`.
 2. **Industrias vivas** — Completado lo base (vida comercial 1.0.2 y servicio en vivo 1.0.3). Siguiente: regalías por reproducción visibles por obra y acceso anticipado con comunidad que vota, sin duplicar lo del motor: videojuegos (desarrollo por hitos, acceso anticipado, parches y contenido descargable, plataformas y tiendas, comunidad y streamers), música (sencillos, streaming por reproducciones, listas, giras, catálogo y regalías), y luego cine, series, teatro y libros; traer la vida comercial de la rama alterna.
 3. **Oficina y edificio** — En proceso: mando y teclado Completado (1.0.4, `build/oficina/ofi_mando.js`); faltan pisos del edificio que se recorren y más decoración por época.
-4. **Pulido y auditoría final** — No completado: prueba completa (HTML, APK, links, documentos) solo cuando el autor lo pida.
-5. **Publicación** — En proceso: web 2.0 en `gh-pages` (Completado); Play Store con la llave de la Original (No completado).
+4. **La 3.0** — Completado en código: La Ruta, tienda, diseño vivo, cinemáticas, música, idiomas, Android, computador.
+5. **Probar con personas** — No completado: tres teléfonos reales, 12 probadores en Google Play y corrección de idiomas.
+6. **Publicar** — No completado: por fases, según `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`.

@@ -1,0 +1,20 @@
+INDUSTRY ART 3.0
+
+Windows   Abre "Industry Art.exe". Si aparece SmartScreen: "Más información" > "Ejecutar de todas formas" (el programa aún no lleva firma de editor).
+Linux     Abre "industry-art". Si no arranca: chmod +x industry-art
+Mac       La app aún no está firmada por Apple. Mueve "Industry Art.app" a Aplicaciones y, en Terminal:
+          xattr -cr "/Applications/Industry Art.app"
+          Si aún dice que está dañada: codesign --force --deep -s - "/Applications/Industry Art.app"
+
+F11 o Alt+Enter: pantalla completa. Funciona sin internet y tu partida se queda en tu equipo.
+
+---
+Windows   Open "Industry Art.exe". If SmartScreen appears: "More info" > "Run anyway" (not publisher-signed yet).
+Linux     Open "industry-art". If it won't start: chmod +x industry-art
+Mac       Not signed by Apple yet. Move "Industry Art.app" to Applications, then in Terminal:
+          xattr -cr "/Applications/Industry Art.app"
+          If it still says damaged: codesign --force --deep -s - "/Applications/Industry Art.app"
+
+F11 or Alt+Enter: full screen. Works offline; your save stays on your computer.
+
+Electron (licencia MIT) y Chromium: ver LICENSE y LICENSES.chromium.html.

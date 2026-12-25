@@ -310,3 +310,28 @@ f353d278a651dd8a0d551a81b577d210f71e51e874846c4fb8825cb5517933be  dist/industry-
 ec640bc72c0604668ff6421d47226e931a82c02418aa9465c36c892a334d98a9  dist/industry-art-alternativa-2.0.html
 c75c7e09758cbcb50901ea98de4868bf103bc49a999a23ab3bf10180fdbeb522  dist/industry-art-alternativa-2.0.ipa
 ```
+
+## Obras de terceros en la 3.0
+
+| Qué | De quién | Licencia | Dónde se reconoce |
+|---|---|---|---|
+| Traducción automática al alemán y al turco | OPUS‑MT / Tatoeba, Helsinki‑NLP | CC BY 4.0 | Menú de idiomas del juego |
+| Traducción automática al italiano, ruso y chino | OPUS‑MT, Helsinki‑NLP | Apache 2.0 | Igual |
+| Traducción automática al japonés | FuguMT, Satoshi Takahashi | CC BY‑SA 4.0 | Igual |
+| Traducción automática al coreano | MADLAD‑400, Google | Apache 2.0 | Igual |
+| Electron (paquetes de computador) | OpenJS Foundation y colaboradores | MIT | `LICENSE` dentro de cada paquete |
+| Melodías clásicas (Bach, Beethoven, Strauss, Satie, Joplin…) | Dominio público | — | La instrumentación es propia |
+
+Los modelos de traducción no viajan en el juego: solo sus textos, filtrados y corregidos. La historia, los acontecimientos, las viñetas y los motivos de las 46 corrientes son originales. Los nombres de movimientos artísticos son históricos y no son marca de nadie; ninguna obra ajena se reproduce.
+
+## 3.0 (25‑dic‑2026) · huellas SHA‑256
+
+```
+9875bbe1250f0eb6a5891a8956d32c73691d2c1e14eec3808fcd0925fe4d8d4c  dist/industry-art-3.0-completo.aab
+979cfcd0e0df482f5526d20bd0341382a2b6b2d0899004eaa864592d1d7ba4a4  dist/industry-art-3.0-completo.apk
+1e7878bfe898b11e922946c402838acfe597f72f792fb6dffbd789df19f48f09  dist/industry-art-3.0-completo.html
+237dd91681288aee4d67d93801d5f5c609b570f507a8afbd6454d146417ff364  dist/industry-art-3.0-completo.ipa
+00ebd75ad238b1dd015c4dfe0880f284fc71a82421bc8dc8d7a5999fbd188e6c  dist/industry-art-3.0.aab
+d83827336da7d6ed535e25147fcced73056f234a82bdf9720ae79bbc3fa26dc9  dist/industry-art-3.0.apk
+fc32bc202aaeeacb238e7fd05822a363df6d322d839588e1e83f5c9bb8329fad  dist/industry-art-3.0.html
+```

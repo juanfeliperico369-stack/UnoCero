@@ -332,3 +332,34 @@ Además de lo descrito arriba, la 1.0 definitiva trae lo siguiente:
 - **Búsquedas sin tildes** en todas las listas por nombre.
 - **Web instalable** (`https://juanfeliperico369-stack.github.io/UnoCero/`): funciona sin conexión, se puede añadir a la pantalla de inicio del teléfono y pide almacenamiento persistente para las partidas.
 - **App de iPhone y iPad** (`industry-art/ios/`), compilada y probada en un simulador con GitHub Actions.
+
+## 13. Lo propio de la 3.0
+
+### 13.1 La Ruta
+- 100 niveles. Llegar al nivel *n* cuesta 40·n + 4·n² puntos en total: unos 44.000 para el 100.
+- Cada nivel abre una página de la historia: diez temporadas de diez páginas. La historia completa está en `HISTORIA.md`.
+- 198 piezas: diseños, oficinas, mascotas, marcos, pisos y más. Todas se ganan jugando; también se pueden comprar una por una, por temporada o todas.
+- 26 acontecimientos del mundo que pasan si juegas esos años, cada uno con una decisión.
+
+### 13.2 Diseño vivo
+El juego abre con la Revista, el diseño de la 1.0. Encima, la interfaz cambia sola:
+
+| Qué lo mueve | Qué cambia |
+|---|---|
+| El año | 46 corrientes, del Barroco a 2300: color, textura, letra de los títulos, forma de los botones y viñeta de la portada |
+| La estación y el país | La franja de arriba y unas pocas hojas, copos o gotas. En el sur va al revés y en el trópico hay lluvia o sol |
+| Cómo va el estudio | Gloria tras un premio, cinta de alerta si debes plata, luto en guerras y pestes |
+| Tu medio más fuerte | El motivo de la franja: cinta, líneas de pantalla, píxeles, telón, pentagrama o libros |
+
+- El color siempre cumple el contraste AA: el armado falla si una corriente no lo cumple.
+- Cada corriente trae un dato real. Desde 2040 los estilos son imaginados y así se dice, pero el dato sigue siendo real.
+- El **Museo del diseño** guarda las que viviste y deja fijar una. Se puede apagar en Ajustes.
+
+### 13.3 Cinemáticas
+Planos con cámara sobre viñetas vectoriales, con lluvia, polvo, chispas, papel o tinta. Hay una para empezar, una al abrir y al cerrar cada temporada y una por acontecimiento. La última trae los créditos con el nombre de tu estudio. Se avanza con un toque, se saltan con un botón y respetan «reducir movimiento».
+
+### 13.4 Negocio dentro del juego
+Un anuncio por nivel en la Normal, al cerrar la página. Ninguno en la de Pago. Ninguna compra da ventaja sobre lo que se consigue jugando. Ver `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`.
+
+### 13.5 Idiomas
+Español, inglés, francés y portugués, escritos a mano. Alemán, italiano, ruso, chino, japonés, coreano y turco en beta: la historia y el glosario a mano y el resto automático. Sin red: todo viaja dentro del archivo.
