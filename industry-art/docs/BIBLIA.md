@@ -371,11 +371,11 @@ El pedido del autor: que nada parezca hecho por una IA, detallando y sin rehacer
 |---|---|
 | Letra Inter, la más usada por las plantillas | Seis tipografías con historia: Londrina Solid (sacada de los letreros de São Paulo), Asap y Alegreya (fundidoras argentinas), Grenze Gotisch, Chivo Mono y Mansalva para los globos del cómic |
 | La misma tarjeta con la misma sombra en todas partes | La hechura cambia con la época: doble filete de grabado, cartel, imprenta corrida, pantalla y porvenir |
-| Números «01» en contorno y rayas onduladas | **Tinta** disfrazada en cada sección: casa, claqueta, boina, catalejo, bombín y copa. La raya es una pincelada |
+| Números «01» en contorno y rayas onduladas | Un objeto dibujado en cada sección: casa, claqueta, boina, catalejo, bombín y copa. La raya es una pincelada |
 | Todas las personas con la misma cara | Un elenco: tú, con bufanda, mechón y la mano manchada; Nina Cobre, con gafas de ácido y delantal; Baltasar Ocre, con bombín y narizón; Lázaro Neón, con cresta y audífonos; y Terca, la prensa, con ojos y dientes |
 | Mascotas como círculos de color | Cada pieza de la colección, dibujada |
-| Ícono con las letras «IA» y un destello | Tinta sobre la claqueta |
 
+- **El logo no cambia:** es el original, «IA» con el destello sobre la claqueta (el autor, 25‑dic). Tinta vive en la historia y en la colección, no en los logos.
 - **Regla:** el contorno se dibuja irregular y con un halo de papel, para que las figuras se lean sobre cualquier fondo.
 - **Dónde está:** `build/oficio/`, `build/fuentes/`, `hechura()` en `build/ruta/armar_ruta.py` y `vPersona()` en `build/ruta/vinetas_3_0.js`.
 - **Peso:** el armado quita comentarios y espacios (`build/ligero.js`). El juego pesa 9,2 MB y se lee menos por dentro.

@@ -1,16 +1,16 @@
-// ===== Oficio 3.1: Tinta en cada sección y piezas de la colección dibujadas una por una =====
+// ===== Oficio 3.1: un objeto por sección y piezas de la colección dibujadas una por una =====
 const OFCUE = "M-14 1.500Q-18 0 -16 -4Q-14.500 -7 -14 -12Q-12 -21 -3 -24Q3 -27 2 -35Q9 -30 10 -23Q16 -18 15.500 -9Q15.500 -5 17.500 -2Q18 1.500 13 2Q10 1 8 3Q5 5.500 1 2.500Q-3 1 -6 3Q-10 4.500 -14 1.500ZM-20 -1Q-18.500 1.500 -21 2.300Q-24.500 2 -23.500 -.5Q-22 -2.500 -20 -1Z";
 const ofOjos = (f, t) => `<ellipse cx="-4" cy="-8" rx="3.400" ry="4" fill="${f}"/><ellipse cx="5.400" cy="-8.600" rx="3.400" ry="4" fill="${f}"/><circle cx="-3" cy="-7.400" r="1.600" fill="${t}"/><circle cx="6.400" cy="-8" r="1.600" fill="${t}"/>`;
-// Lo que Tinta lleva puesto en Estudio, Obras, Talento, Mundo, Negocio y Salón
+// El objeto de cada sección: Estudio, Obras, Talento, Mundo, Negocio y Salón
 const OFSEC = [
-  '<path d="M-14 -20L0 -36L17 -21L13 -20V-15H-10V-19Z"/><path d="M-1 -20v-6h5v6" class="p"/><path d="M24 -2v-17m-5 4l5 -6l5 6" class="l"/>',
-  '<path d="M-15 -21H17V-34H-15Z"/><path d="M-16 -35L15 -43L16.500 -37.500L-14.500 -30Z" class="s"/><path d="M-8 -37.200l4 5M0 -39.300l4 5M8 -41.400l4 5" class="l"/><path d="M-10 -26H12" class="p"/>',
-  '<path d="M-15 -19Q-18 -31 0 -32Q19 -32 17 -21Q2 -26 -15 -19Z" class="s"/><path d="M0 -32l2 -5" class="l"/><path d="M20 -3L29 -23" class="l"/><path d="M27 -21l2 -9q4 5 1 10Z"/>',
-  '<path d="M17 -10L37 -21L34 -28L14 -17Z" class="s"/><path d="M37 -21L43 -23L39 -32L34 -28Z"/><path d="M21 -8L17 2M24 -10L31 2" class="l"/>',
-  '<path d="M-17 -19H19V-23H12V-39H-9V-23H-17Z"/><path d="M-9 -27H12" class="k"/><circle cx="27" cy="-5" r="7" class="s"/><path d="M27 -9v8M24.500 -7q2.500 -2 5 0" class="l"/>',
-  '<path d="M20 2H34M27 2V-6M20 -20H34Q34 -7 27 -6Q20 -7 20 -20ZM20 -17H15Q15 -11 21 -11M34 -17H39Q39 -11 33 -11" class="s t"/><path d="M-13 -20Q0 -30 14 -20L10 -25Q0 -32 -9 -25Z"/>',
+  '<path d="M9 29L32 7L57 28L52 31V53H14V31Z"/><path d="M43 17V8h6v14" class="s"/><path d="M28 53V39h10v14" class="q"/><path d="M19 34h5v5h-5zM43 34h5v5h-5z" class="q"/>',
+  '<path d="M9 27H57V53H9Z"/><path d="M7 25L54 11L56 18L9.500 32Z" class="s"/><path d="M17 22.500l7 5M29 19l7 5M41 15.500l7 5" class="l"/><path d="M15 38H50M15 45H38" class="p"/>',
+  '<path d="M7 36Q2 14 31 12Q60 13 55 32Q32 22 7 36Z" class="s"/><path d="M31 12l3 -7" class="l"/><path d="M7 36Q32 22 55 32L54 37Q32 28 9 41Z"/><path d="M21 53L47 41" class="l"/><path d="M45 38l11 -4q-1 8 -8 11Z"/>',
+  '<path d="M6 34L40 15L46 26L12 44Z" class="s"/><path d="M40 13L53 6L60 20L47 28Z"/><path d="M4 33L9 31L15 43L10 46Z"/><path d="M28 34L20 55M31 33L42 55" class="l"/>',
+  '<path d="M5 41Q14 37 14 35V21Q15 9 29 9Q43 9 44 21V35Q44 37 53 41Q42 47 29 47Q15 47 5 41Z"/><path d="M14 32Q29 37 44 32" class="k"/><circle cx="52" cy="46" r="8.500" class="s"/><path d="M52 41v10M49 43.500q3 -2.500 6 0" class="l"/>',
+  '<path d="M17 8H49Q50 32 33 36Q16 32 17 8Z" class="s"/><path d="M17 13H8Q8 26 20 27M49 13H58Q58 26 46 27M33 36V46" class="l"/><path d="M21 46H45V53H21Z"/><path d="M27 15q-1 7 3 11" class="l"/>',
 ];
-const ofSec = (i) => `<svg viewBox="-26 -44 70 50" fill="var(--bgt)"><style>.pd-n .s{fill:var(--sec);stroke:var(--bgt);stroke-width:1.600;stroke-linejoin:round}.pd-n .l{fill:none;stroke:var(--bgt);stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round}.pd-n .p{fill:none;stroke:var(--bg);stroke-width:2}.pd-n .k{stroke:var(--bg);stroke-width:3}</style><path d="${OFCUE}"/>${ofOjos("var(--bg)", "var(--bgt)")}${OFSEC[i] || ""}</svg>`;
+const ofSec = (i) => `<svg viewBox="0 0 66 58" fill="var(--bgt)"><style>.pd-n .s{fill:var(--sec);stroke:var(--bgt);stroke-width:2.200;stroke-linejoin:round}.pd-n .q{fill:var(--bg)}.pd-n .l{fill:none;stroke:var(--bgt);stroke-width:2.800;stroke-linecap:round;stroke-linejoin:round}.pd-n .p{fill:none;stroke:var(--bg);stroke-width:2.500}.pd-n .k{fill:none;stroke:var(--sec);stroke-width:4}</style>${OFSEC[i] || ""}</svg>`;
 // Mascotas, estelas, títulos, marcos, peinados y decoración: cada una con su dibujo
 const OFT = 'stroke="#15121d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"';
 const OFMAS = {

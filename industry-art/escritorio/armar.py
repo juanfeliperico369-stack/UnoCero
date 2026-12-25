@@ -4,9 +4,9 @@ import glob, json, os, re, shutil, stat, sys, zipfile
 AQ = os.path.dirname(os.path.abspath(__file__))
 zips, html, ico, sal = sys.argv[1:5]
 ed = sys.argv[5] if len(sys.argv) > 5 else ''
-V = '3.1'
+V = '3.1.1'
 os.makedirs(sal, exist_ok=True)
-APP = {'package.json': json.dumps({'name': 'industry-art' + ('-completo' if ed else ''), 'productName': 'Industry Art', 'version': '3.1.0', 'main': 'main.js', 'author': 'Industry Art'}).encode(),
+APP = {'package.json': json.dumps({'name': 'industry-art' + ('-completo' if ed else ''), 'productName': 'Industry Art', 'version': '3.1.1', 'main': 'main.js', 'author': 'Industry Art'}).encode(),
        'main.js': open(os.path.join(AQ, 'main.js'), 'rb').read(), 'index.html': open(html, 'rb').read(), 'icono.png': open(ico, 'rb').read()}
 # Idiomas del navegador interno que hacen falta; los demás solo pesan
 LOC = re.compile(r'locales/(es|es-419|en-US|fr|pt-BR|de|it|ru|zh-CN|ja|ko|tr)\.pak$')

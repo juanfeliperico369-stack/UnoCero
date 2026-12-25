@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.1";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.1.1";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -302,32 +302,7 @@ for viejo, nuevo in [('"Titulos","Arial Narrow",Impact', '"Titulos","Cuerpo",Imp
     E = E.replace(viejo, nuevo)
 h = h[:a] + E + h[b:]
 h = rep(h, '<span class="pd-n" aria-hidden="true">0${tab + 1}</span>', '<span class="pd-n" aria-hidden="true">${ofSec(tab)}</span>', 1, 'portadilla')
-# El logo del juego: Tinta sobre la claqueta (antes decía «IA», que hoy se lee como otra cosa)
-a = h.index('  const I = [[22, 36], [35, 36]', h.index('function logoIA(x, s, o)'))
-b = h.index('  x.restore();\n}', a)
-h = h[:a] + '''  const q = new Path2D("M-14 1.500Q-18 0 -16 -4Q-14.500 -7 -14 -12Q-12 -21 -3 -24Q3 -27 2 -35Q9 -30 10 -23Q16 -18 15.500 -9Q15.500 -5 17.500 -2Q18 1.500 13 2Q10 1 8 3Q5 5.500 1 2.500Q-3 1 -6 3Q-10 4.500 -14 1.500ZM-20 -1Q-18.500 1.500 -21 2.300Q-24.500 2 -23.500 -.5Q-22 -2.500 -20 -1Z"),
-    el = (cx, cy, rx, ry, c) => {
-      x.fillStyle = c;
-      x.beginPath();
-      x.ellipse(cx, cy, rx, ry, 0, 0, 7);
-      x.fill();
-    };
-  x.save();
-  x.translate(48.5 * k, 77 * k);
-  x.scale(1.34 * k, 1.34 * k);
-  x.lineJoin = "round";
-  x.lineWidth = 5;
-  x.strokeStyle = mono ? "#fff" : CREMA;
-  x.stroke(q);
-  x.fillStyle = mono ? TEAL : TINTA;
-  x.fill(q);
-  el(-4, -8, 3.8, 4.6, CREMA);
-  el(5.6, -8.6, 3.8, 4.6, CREMA);
-  el(-2.9, -7.4, 1.9, 2, TINTA);
-  el(6.7, -8, 1.9, 2, TINTA);
-  if (!mono) el(27, -30, 2.6, 3.2, ORO);
-  x.restore();
-''' + h[b:]
+# El logo del juego es el original, «IA» sobre la claqueta (decisión del autor, 25‑dic‑2026): no se toca.
 
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
@@ -464,7 +439,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.1-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.1.1-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

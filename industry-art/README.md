@@ -17,7 +17,9 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 
 ## Historial
 
-**3.1 (25‑dic‑2026) «Oficio»:** seis tipografías nuevas, elenco dibujado, Tinta en cada sección y en el ícono, hechura que cambia con la época, los 26 acontecimientos a mano en siete idiomas y 750 KB menos. APK `versionCode 41`.
+**3.1.1 (25‑dic‑2026):** vuelve el logo original «IA» en todas partes; cada sección lleva su objeto dibujado. APK `versionCode 42`.
+
+**3.1 (25‑dic‑2026) «Oficio»:** seis tipografías nuevas, elenco dibujado, hechura que cambia con la época, los 26 acontecimientos a mano en siete idiomas y 750 KB menos. APK `versionCode 41`.
 
 **3.0 (25‑dic‑2026):** La Ruta (100 niveles, 100 páginas, 198 piezas), diseño vivo con 46 corrientes, cinemáticas, música nueva, 11 idiomas, la oficina Archipiélago como opción, dos planes y apps para Android, iPhone y computador.
 

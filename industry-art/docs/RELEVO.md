@@ -3,9 +3,9 @@
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
 > **LO ÚLTIMO (25‑dic, 3.1) — manda sobre todo lo de abajo:**
-> - **3.1 «Oficio»:** tipografías en `build/fuentes/` (con sus licencias), dibujos y estilos en `build/oficio/`, personajes en `vPersona()` (`build/ruta/vinetas_3_0.js`) y hechura por época en `hechura()` (`build/ruta/armar_ruta.py`). No vuelvas a Inter, a la sombra dura en cada tarjeta, a los números en contorno ni a los destellos ✦.
+> - **3.1 «Oficio»:** tipografías en `build/fuentes/` (con sus licencias), dibujos y estilos en `build/oficio/`, personajes en `vPersona()` (`build/ruta/vinetas_3_0.js`) y hechura por época en `hechura()` (`build/ruta/armar_ruta.py`). No vuelvas a Inter, a la sombra dura en cada tarjeta, a los números en contorno ni a los destellos ✦ en la interfaz (el del logo sí se queda).
 > - **Aligerar:** `build/ligero.js` corre al final del armado y necesita `esbuild` en `NODE_PATH` (solo para armar). Sin él, el juego sale igual pero más pesado, y el armado lo avisa.
-> - **Íconos de las apps:** `node herramientas/iconos_app.js index.html`.
+> - **El logo es el original «IA» y no se cambia** (el autor, 25‑dic). Los íconos de Android y iPhone son los de siempre.
 > - **Acontecimientos a mano:** `build/idiomas/canon_<idioma>.txt`, una línea por acontecimiento.
 > - **Privacidad:** el autor pidió que lo único público sea el juego que se abre. No subas documentos, historia ni código a un repositorio público. Mira primero si UnoCero ya es privado.
 > - **Armar:** `python3 build/pulido_1_0.py <base 1.6.6> index.html web`; con `PLAN=completo` sale la versión de Pago. `SITIO` pone la dirección de la web.

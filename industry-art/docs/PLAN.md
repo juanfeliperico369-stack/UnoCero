@@ -26,7 +26,8 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 | 25‑dic | iPhone | Compras con StoreKit 2 (`ios/IndustryArt/Tienda.swift`) | En proceso: hay que compilarlo en un Mac |
 | 25‑dic | Negocio, lanzamiento y comunidad | `NEGOCIO-LANZAMIENTO-COMUNIDAD.md` y su hoja de cálculo | Completado |
 | 25‑dic | La historia para leer | `HISTORIA.md` y PDF ilustrado (`herramientas/libro.js`) | Completado |
-| 25‑dic | Que los diseños no parezcan hechos por una IA: tipografías nuevas y dibujos con más carácter, detallando y sin rehacer | 3.1 «Oficio»: seis tipografías libres, elenco propio, Tinta en cada sección, hechura por época, íconos nuevos | Completado |
+| 25‑dic | Que los diseños no parezcan hechos por una IA: tipografías nuevas y dibujos con más carácter, detallando y sin rehacer | 3.1 «Oficio»: seis tipografías libres, elenco propio, un objeto dibujado por sección y hechura por época | Completado |
+| 25‑dic | No cambiar los logos: se queda el original «IA», sin el fantasmita | 3.1.1: logo original en el juego, la web y todas las apps | Completado |
 | 25‑dic | Terminar lo que falte y optimizar | Los 26 acontecimientos a mano en los siete idiomas; código aligerado (750 KB menos) | Completado |
 | 25‑dic | Revisar los diez repositorios de un reel (JoltPhysics, Terrain3D, Effekseer, godot_voxel, recastnavigation, material-maker, ozz-animation, meshoptimizer, FastNoise2, The-Forge) | Ninguno sirve aquí: son para 3D nativo o Godot y este juego es 2D sin dependencias. Para Motor City 6, Run City y Turno Cero convienen meshoptimizer, recastnavigation y JoltPhysics, que tienen versión web | Completado |
 | 25‑dic | Repositorios limpios y privados; público solo el juego | Todo listo en la rama, sin subir | En proceso: el autor cambia la visibilidad |
