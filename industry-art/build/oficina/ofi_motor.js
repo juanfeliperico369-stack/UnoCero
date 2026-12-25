@@ -326,6 +326,8 @@ function oxPer(c, sx, sy, p, t) {
     R(f > 0 ? 3 : 3, hY - 1, 2, 1, p.gor || "#d84a3a");
   }
 }
+// La gente del juego usa solo la ropa original: así nadie cambia de aspecto cuando se añaden colores nuevos
+const OXRON = OXRO.length;
 // Aspecto estable de una persona del juego según su nombre
 function oxLook(n, ge, y) {
   const h = oxH32(String(n || "x")),
@@ -333,10 +335,10 @@ function oxLook(n, ge, y) {
   return {
     piel: OXPL[h % OXPL.length],
     pelo: OXPE[(h >>> 4) % 8],
-    ropa: OXRO[(h >>> 8) % OXRO.length],
+    ropa: OXRO[(h >>> 8) % OXRON],
     pant: ["#2b3346", "#3b3b3b", "#4a3a2a", "#23304f"][(h >>> 12) & 3],
     es: mu ? [1, 2, 1, 4][(h >>> 14) & 3] : y < 1935 && (h >>> 16) % 3 == 0 ? 5 : [0, 0, 3, 4][(h >>> 14) & 3],
-    gor: OXRO[(h >>> 18) % OXRO.length],
+    gor: OXRO[(h >>> 18) % OXRON],
   };
 }
 function oxYo() {
@@ -1648,8 +1650,8 @@ vE = function () {
 };
 const pg0ox = pg;
 pg = function () {
-  // Edición Estudio: la partida abre directamente en la oficina a pantalla completa
-  if (window.IA_ED == "estudio" && !OXS.edIni && S && !S.taller && tab == 0 && CFG.ofi !== 0) {
+  // Opcional (Personalizar): la partida abre directamente en la oficina a pantalla completa
+  if (CFG.ofiIni && !OXS.edIni && S && !S.taller && tab == 0 && CFG.ofi !== 0) {
     OXS.edIni = 1;
     oxFull(1);
   }

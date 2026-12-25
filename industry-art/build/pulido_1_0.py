@@ -62,7 +62,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "2.0";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.0";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -217,13 +217,17 @@ b = h.index('</script>', a)
 bloque = open(os.path.join(AQUI, 'pulido_1_0.js'), encoding='utf-8').read().strip('\n')
 # 13. Oficina: motor de la oficina (vista cenital, cuartos isométricos de los departamentos, edificio, personalizar)
 #     y el ambiente «Aventura» encima. Va antes del bloque de pulido para que este quede como envoltorio exterior de pg.
-#     ED=alternativa arma la edición alternativa: oficina «Arcade» con antesalas y guía, y arranque en la oficina.
-ALT = os.environ.get('ED', '') == 'alternativa'
-OFI = os.path.join(AQUI, 'oficina_alt' if ALT else 'oficina')
+#     Desde la 3.0 hay un solo juego: la oficina «Arcade» con antesalas (antes edición aparte) es un ambiente opcional.
+#     PLAN=completo arma la edición de pago (Steam, Epic, Microsoft, Amazon): todo desbloqueado y sin anuncios.
+PLAN = 'completo' if os.environ.get('PLAN', '') == 'completo' else 'normal'
+OFI = os.path.join(AQUI, 'oficina')
 lee = lambda *r: open(os.path.join(*r), encoding='utf-8').read().strip('\n')
-partes = ['ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_arcade.js' if ALT else 'ofi_bastion.js', 'ofi_mando.js']
+partes = ['ofi_motor.js', 'ofi_cenital.js', 'ofi_aventura.js', 'ofi_bastion.js', 'ofi_arcade.js', 'ofi_mando.js', 'ofi_vestuario.js']
 oficina = '\n'.join([lee(OFI, f) for f in partes] + [lee(AQUI, 'vida_1_0.js'), lee(AQUI, 'vida_2_0.js')])
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + h[b:]
+# 15. La Ruta 3.0: niveles, temporadas, historia en cómic, colección, tienda y apoyo (build/ruta/)
+sys.path.insert(0, os.path.join(AQUI, 'ruta'))
+import armar_ruta
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -233,11 +237,13 @@ INI = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
 if not h.startswith(INI):
     sys.exit('[csp] el documento no empieza como se esperaba')
 h = INI + '<meta http-equiv="Content-Security-Policy" content="' + CSP + '"><meta name="referrer" content="no-referrer">' + h[len(INI):]
-css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n')
+css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n') + '\n' + armar_ruta.css()
 h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></head><body><div id="app">', 1, 'css oficina')
 
-if ALT:
-    h = rep(h, '<script id="juego">', '<script id="juego">\nwindow.IA_ED = "estudio";', 1, 'edición')
+ENL = json.dumps(json.load(open(os.path.join(AQUI, 'enlaces.json'), encoding='utf-8')), ensure_ascii=False).replace('<', '\\u003c')
+h = rep(h, '<script id="juego">', f'<script id="juego">\nwindow.IA_PLAN = "{PLAN}";\nwindow.IA_ENLACES = {ENL};', 1, 'plan')
+h = rep(h, '{ tema: "revista", modo: "auto"', '{ tema: "cambiante", modo: "auto"', 1, 'tema inicial')
+h = rep(h, 'const temaActual = (y) => (CFG.tema == "epoca"', 'const temaActual = (y) => (CFG.tema == "cambiante" ? rtTema(y) : CFG.tema == "epoca"', 1, 'tema cambiante')
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 open(etapa_a, 'w', encoding='utf-8').write(h)
@@ -372,7 +378,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'2.0-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.0-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

@@ -98,6 +98,45 @@ function oxBaldosa(c, X, Y, i, j, P) {
     r(0, 0, T, 1, b);
     r(0, 0, 1, T, b);
     c.globalAlpha = 1;
+  } else if (pat == "trama") {
+    r(0, 0, T, T, a);
+    for (let q = 0; q < 16; q++) if (((q & 3) + (q >> 2)) % 2 == 0) r((q & 3) * 4 + 1, (q >> 2) * 4 + 1, 2, 2, b);
+  } else if (pat == "mancha") {
+    r(0, 0, T, T, oxSh(a, v));
+    if (h % 5 < 2) {
+      const x = 2 + ((h >>> 5) % 7),
+        y = 2 + ((h >>> 9) % 7);
+      r(x, y, 5, 4, b);
+      r(x + 1, y - 1, 3, 6, b);
+      r(x + 7, y + 3, 1, 1, b);
+      r(x - 1, y + 5, 1, 1, b);
+    }
+  } else if (pat == "pauta") {
+    r(0, 0, T, T, oxSh(a, v * 0.5));
+    for (let q = 2; q < 15; q += 3) r(0, q, T, 1, oxSh(a, -0.28));
+    if (h % 3 == 0) {
+      const y = 3 + ((h >>> 6) % 4) * 3;
+      r(6, y, 3, 2, b);
+      r(8, y - 5, 1, 6, b);
+    }
+  } else if (pat == "cinta") {
+    r(0, 0, T, T, a);
+    for (let q = 1; q < T; q += 4) {
+      r(q, 1, 2, 2, b);
+      r(q, 13, 2, 2, b);
+    }
+    r(1, 5, 14, 6, oxSh(a, 0.14 + v));
+  } else if (pat == "agua") {
+    r(0, 0, T, T, oxSh(a, v));
+    r((h >>> 3) % 9, 4, 6, 1, b);
+    r((h >>> 7) % 10, 11, 5, 1, oxSh(a, 0.18));
+  } else if (pat == "cielo") {
+    r(0, 0, T, T, oxSh(a, v));
+    for (let q = 0; q < 3; q++) r((h >>> (q * 5)) % T, (h >>> (q * 5 + 3)) % T, 1, 1, q ? b : "#ffffff");
+    if (h % 11 == 0) {
+      r(7, 5, 1, 5, b);
+      r(5, 7, 5, 1, b);
+    }
   } else {
     r(0, 0, T, T, oxSh(a, v * 0.6));
     for (let q = 0; q < 6; q++) r((h >>> (q * 5)) % T, (h >>> (q * 5 + 2)) % T, 1, 1, q & 1 ? b : oxSh(a, 0.07));
@@ -691,13 +730,16 @@ function oxPintaTD(cv, t, prev) {
     par = cv.parentElement,
     cw = Math.max(240, Math.floor(par.clientWidth)),
     ch = prev ? Math.round(cw * 0.62) : OXS.full ? Math.max(260, Math.floor(window.innerHeight - (par.querySelector(".pxbar") || { offsetHeight: 40 }).offsetHeight - (par.querySelector(".pxst") || { offsetHeight: 0 }).offsetHeight - 40)) : Math.min(Math.round(cw * 0.92), Math.round(window.innerHeight * 0.64)),
-    mx0 = -34,
-    mx1 = R.N * T + 34,
-    my0 = -WH - 40,
-    my1 = R.M * T + 34,
+    BB = typeof oxBordesTD == "function" ? oxBordesTD(R) : [-34, R.N * T + 34, -WH - 40, R.M * T + 34],
+    mx0 = BB[0],
+    mx1 = BB[1],
+    my0 = BB[2],
+    my1 = BB[3],
     wW = mx1 - mx0,
     wH = my1 - my0,
-    k = typeof oxZoomK == "function" ? oxZoomK(cw, ch, wW, wH, prev) : Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
+    k0 = Math.max(prev ? 1 : 2, Math.floor(Math.min(cw / wW, ch / wH))),
+    arc = typeof oxAR == "function" && oxAR(),
+    k = !arc && typeof oxZoomK == "function" ? oxZoomK(cw, ch, wW, wH, prev) : !prev && OXS.lejos ? Math.max(0.5, Math.min(Math.ceil(k0 / 2), cw / wW, ch / wH)) : k0,
     LW = Math.floor(cw / k),
     LH = Math.floor(ch / k);
   if (cv.width != Math.round(LW * k * dpr) || cv.height != Math.round(LH * k * dpr)) {
@@ -733,7 +775,7 @@ function oxPintaTD(cv, t, prev) {
     B.width = LW;
     B.height = LH;
   }
-  let c = B.getContext("2d"),
+  const c = B.getContext("2d"),
     y = yr(),
     ck = ["td", OXS.ver, OXS.rk, mesT(S.t) % 12, S.pj.filter((p) => p.st < 3).length, wk() % 12].join("|");
   if (!OXS.tdC || OXS.tdK != ck) {
@@ -804,14 +846,17 @@ function oxPintaTD(cv, t, prev) {
   (R.gente || []).forEach((g) => g && L.push({ y: g.y + 0.25, x: g.x, tp: 1, o: g }));
   if (OXS.gato) L.push({ y: OXS.gato.y + 0.2, x: OXS.gato.x, tp: 3, o: OXS.gato });
   L.push({ y: OXS.py + 0.25, x: OXS.px, tp: 4 });
+  if (!prev && typeof oxVesExtra == "function") oxVesExtra(R, t).forEach((e) => L.push({ y: e.y, x: e.x, tp: 5, o: e }));
+  if (typeof oxSKExtra == "function") oxSKExtra(R).forEach((e) => L.push({ y: e.y, x: e.x, tp: 5, o: e }));
   L.sort((a, b) => a.y - b.y || a.x - b.x);
   const yo = oxYo(),
-    mu = OXMU[ofx().mu % OXMU.length][1],
-    c0 = c;
-  // Capa de muebles y personas: con el ambiente de mazmorra se dibuja aparte para ponerle contorno
-  c = typeof oxCapaE == "function" ? oxCapaE(c0, LW, LH) : c0;
-  L.forEach((d) => {
-    if (d.tp == 0) {
+    mu = OXMU[ofx().mu % OXMU.length][1];
+  const pintaL = (c) => L.forEach((d) => {
+    if (d.tp == 5) {
+      const e = d.o;
+      e.pinta(c, CX, CY, t);
+      if (e.hit) hits.push({ st: e.hit, gente: /^tl:/.test(e.hit) ? 1 : 0, poly: e.poly(CX, CY) });
+    } else if (d.tp == 0) {
       const o = d.o,
         X = Math.round(o.x * T) - CX,
         Y = Math.round(o.y * T) - CY,
@@ -847,9 +892,11 @@ function oxPintaTD(cv, t, prev) {
       anc.yo = [OXS.px * T, OXS.py * T - 18];
     }
   });
-  if (c !== c0) {
-    oxCapaFin(c0, c);
-    c = c0;
+  // Con los ambientes de mazmorra, muebles y personas se dibujan en una capa aparte para ponerles contorno
+  if (!(typeof oxSKCapa == "function" && oxSKCapa(c, pintaL, LW, LH))) {
+    const c1 = typeof oxCapaE == "function" ? oxCapaE(c, LW, LH) : c;
+    pintaL(c1);
+    if (c1 !== c) oxCapaFin(c, c1);
   }
   // Destino al tocar el suelo
   if (OXS.ruta.length && !OXS.obj) {
@@ -890,7 +937,8 @@ function oxPintaTD(cv, t, prev) {
     pill(x, yy, n, "rgba(10,14,24,.82)", OXSA[d[0]][1], "c", 9.5);
   });
   // Panel del estudio (en pantalla completa; en la tarjeta ya está arriba)
-  if (OXS.full) {
+  if (typeof oxSKHud == "function" && oxSKHud(v, u, W2, H2)) {
+  } else if (OXS.full) {
   const pr = S.pj.filter((p) => p.st == 0 && p.pw),
     av = pr.length ? pr.reduce((s, p) => s + (1 - (p.pl || 0) / p.pw), 0) / pr.length : 0,
     fans = S.fans || 0,

@@ -363,5 +363,7 @@ oxCfgH = function () {
       "Aventure : ton bureau dans la pénombre avec des halos de lumière, comme une salle de donjon en pixels. Classique : le bureau éclairé de toujours.",
       "Aventura: seu escritório na penumbra com focos de luz, como uma sala de masmorra em pixels. Clássico: o escritório iluminado de sempre.",
     )}</div>`;
-  return h.replace('<canvas id="oxprev" class="oxprev"></canvas>', '<canvas id="oxprev" class="oxprev"></canvas>' + bloque);
+  const g = ofx().guia !== 0,
+    guia = `<label class="m">${t("Guía", "Guide", "Guide", "Guia")}</label><div class="chips"><button class="ch${g ? " on" : ""}" data-a="oxset" data-v="guia|1">${t("Mostrar el siguiente paso", "Show the next step", "Afficher l'étape suivante", "Mostrar o próximo passo")}</button><button class="ch${g ? "" : " on"}" data-a="oxset" data-v="guia|0">${t("Ocultar", "Hide", "Masquer", "Ocultar")}</button></div>`;
+  return h.replace('<canvas id="oxprev" class="oxprev"></canvas>', '<canvas id="oxprev" class="oxprev"></canvas>' + bloque + guia);
 };

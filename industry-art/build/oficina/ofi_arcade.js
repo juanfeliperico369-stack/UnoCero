@@ -1,15 +1,9 @@
-// ===== Ambiente «Arcade» (predeterminado): tu oficina como una cámara de un juego de acción en píxeles =====
+// ===== Ambiente «Arcade» (opcional): tu oficina como una cámara de un juego de acción en píxeles =====
 // Muros de bloque en los cuatro lados, contorno oscuro en muebles y personas, marcador enmarcado y, tras cada
 // puerta, un pasillo corto que llega a la antesala del departamento con su gente trabajando. Alejar la cámara
 // (botón de lupa) muestra la oficina entera con las cuatro antesalas. Los cuartos isométricos siguen detrás.
 OXAMB.push([["Arcade", "Arcade", "Arcade", "Arcade"], 0.34, null]);
 const OXAR = OXAMB.length - 1;
-const ofx0ar = ofx;
-ofx = function () {
-  const o = ofx0ar();
-  if (o.amb == null) o.amb = OXAR;
-  return o;
-};
 const oxAR = () => typeof S != "undefined" && S && oxAmb() == OXAR;
 const OXARC = "#15121d";
 

@@ -10,6 +10,8 @@ const OXZM = [
   [["Cerca", "Close", "Proche", "Perto"], 12],
   [["Muy cerca", "Very close", "Très proche", "Muito perto"], 9],
 ];
+// La sala Bastión y la Arcade no se dibujan a la vez
+const oxBT = () => oxSK() && !(typeof oxAR == "function" && oxAR());
 const oxZm = () => {
   const z = ofx().zm;
   return z == null ? 1 : (z | 0) % OXZM.length;
@@ -96,12 +98,12 @@ function oxBTFondo(c, R, ox, oy) {
 const oxFondoTD1 = oxFondoTD;
 oxFondoTD = function (c, R, ox, oy) {
   oxFondoTD1(c, R, ox, oy);
-  if (oxSK()) oxBTFondo(c, R, ox, oy);
+  if (oxBT()) oxBTFondo(c, R, ox, oy);
 };
 
 // ---------- Capa de muebles y personas con contorno ----------
 function oxCapaE(c0, LW, LH) {
-  if (!oxSK()) return c0;
+  if (!oxBT()) return c0;
   const E = OXS.capE || (OXS.capE = document.createElement("canvas"));
   if (E.width != LW || E.height != LH) {
     E.width = LW;
@@ -150,7 +152,7 @@ function oxRacha(g, t) {
   return (oxH32("racha" + (g.sem || 0) + "|" + Math.floor(t / 6500 + (g.sem || 0) * 0.37)) & 3) == 0;
 }
 function oxBTGente(c, sx, sy, g, t) {
-  if (!oxSK()) return;
+  if (!oxBT()) return;
   const b = OXS.capB;
   if (b) {
     b.globalAlpha = 0.35;
@@ -193,7 +195,7 @@ function oxBTUI(v, dpr, W2, H2, t, anc) {
     const nueva = OXS.btT != null;
     OXS.btT = S.t;
     const g = anc.gente || [];
-    if (nueva && g.length && oxEnProd() && oxSK()) {
+    if (nueva && g.length && oxEnProd() && oxBT()) {
       const n = Math.min(3, g.length);
       for (let i = 0; i < n; i++) {
         const a = g[Math.floor(Math.random() * g.length)],
