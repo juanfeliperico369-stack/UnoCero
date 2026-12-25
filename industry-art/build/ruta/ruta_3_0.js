@@ -454,7 +454,7 @@ function rtDonde() {
 }
 
 // ---------- Páginas de cómic ----------
-const rtTit = (o) => `<span class="rt-sw t-${o.t}" style="--c:${o.c || "var(--a)"}">${o.t == "tit" ? "★" : o.t == "marco" ? "▢" : o.t == "mas" ? "●" : o.t == "est" ? "✦" : o.t == "es" ? "◠" : o.t == "de" ? "✚" : ""}</span>`;
+const rtTit = (o) => `<span class="rt-sw t-${o.t}" style="--c:${o.c || "var(--a)"}">${ofPieza(o)}</span>`;
 // Dónde mira el segundo cuadro de cada escena: el detalle que cuenta la historia
 const RTFO = { mano: [132, 150], escritorio: [212, 112], puerta: [166, 104], hojas: [150, 92], multitud: [160, 110], duelo: [246, 60], ciudad: [170, 160], blanco: [226, 94], ojo: [160, 100], firma: [250, 84], imprenta: [160, 104], teatro: [160, 90], azotea: [138, 100], tormenta: [212, 90], tren: [170, 124], archivo: [172, 124], radio: [206, 96], concierto: [156, 80], mar: [220, 166], maquina: [232, 86], espacio: [128, 104] };
 function rtPaginaH(k, est, sem, cab, tit, txt) {

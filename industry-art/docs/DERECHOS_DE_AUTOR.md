@@ -320,7 +320,14 @@ c75c7e09758cbcb50901ea98de4868bf103bc49a999a23ab3bf10180fdbeb522  dist/industry-
 | Traducción automática al japonés | FuguMT, Satoshi Takahashi | CC BY‑SA 4.0 | Igual |
 | Traducción automática al coreano | MADLAD‑400, Google | Apache 2.0 | Igual |
 | Electron (paquetes de computador) | OpenJS Foundation y colaboradores | MIT | `LICENSE` dentro de cada paquete |
+| Londrina Solid (títulos) | Marcelo Magalhães | SIL OFL 1.1, con nombre reservado: el archivo va sin modificar | Dentro del HTML y en `build/fuentes/licencias/` |
+| Asap y Chivo Mono (texto y máquina) | Omnibus‑Type | SIL OFL 1.1 | Igual |
+| Alegreya (romana) | Juan Pablo del Peral, Huerta Tipográfica | SIL OFL 1.1 | Igual |
+| Grenze Gotisch (gótica) | Renata Polastri, Omnibus‑Type | SIL OFL 1.1 | Igual |
+| Mansalva (letra de cómic, recortada) | Carolina Short | SIL OFL 1.1 | Igual |
 | Melodías clásicas (Bach, Beethoven, Strauss, Satie, Joplin…) | Dominio público | — | La instrumentación es propia |
+
+Desde la 3.1 estas tipografías reemplazan a Inter. La OFL permite venderlas dentro del juego, pero no sueltas.
 
 Los modelos de traducción no viajan en el juego: solo sus textos, filtrados y corregidos. La historia, los acontecimientos, las viñetas y los motivos de las 46 corrientes son originales. Los nombres de movimientos artísticos son históricos y no son marca de nadie; ninguna obra ajena se reproduce.
 
@@ -334,4 +341,16 @@ Los modelos de traducción no viajan en el juego: solo sus textos, filtrados y c
 00ebd75ad238b1dd015c4dfe0880f284fc71a82421bc8dc8d7a5999fbd188e6c  dist/industry-art-3.0.aab
 d83827336da7d6ed535e25147fcced73056f234a82bdf9720ae79bbc3fa26dc9  dist/industry-art-3.0.apk
 fc32bc202aaeeacb238e7fd05822a363df6d322d839588e1e83f5c9bb8329fad  dist/industry-art-3.0.html
+```
+
+## 3.1 (25‑dic‑2026) · huellas SHA‑256
+
+```
+ee2d8e6213b2b58ff338b2cde5fa7227fc0451eb7bdee52fac60e2c39dbdbb90  dist/industry-art-3.1-completo.aab
+4d2889194064879ff143b6fdd2f931153551a1d8629a7ba37e8dba79d17cc1b3  dist/industry-art-3.1-completo.apk
+c1c0a56311c816a64e5839fb30d3eac81b7692931a91f5fe64a4e7969bbed8e6  dist/industry-art-3.1-completo.html
+8629471048fc7e6964433d2fd700afb578a27a4a6b612aeea6441e20080639c0  dist/industry-art-3.1-completo.ipa
+691b081101da567ac525f390910684cbf97f8f9375c72bdd0ccd43f27fa25b01  dist/industry-art-3.1.aab
+a38fc553b20b89407636ec903d68bee1a3d9b5dc4ccbf221805e1b0682ddbf55  dist/industry-art-3.1.apk
+0b0fdc56033b93e14efb4cccdcc655e16615820a209b79beef0c838f3a58f9ae  dist/industry-art-3.1.html
 ```

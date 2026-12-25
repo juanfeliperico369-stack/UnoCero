@@ -26,6 +26,9 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 | 25‑dic | iPhone | Compras con StoreKit 2 (`ios/IndustryArt/Tienda.swift`) | En proceso: hay que compilarlo en un Mac |
 | 25‑dic | Negocio, lanzamiento y comunidad | `NEGOCIO-LANZAMIENTO-COMUNIDAD.md` y su hoja de cálculo | Completado |
 | 25‑dic | La historia para leer | `HISTORIA.md` y PDF ilustrado (`herramientas/libro.js`) | Completado |
+| 25‑dic | Que los diseños no parezcan hechos por una IA: tipografías nuevas y dibujos con más carácter, detallando y sin rehacer | 3.1 «Oficio»: seis tipografías libres, elenco propio, Tinta en cada sección, hechura por época, íconos nuevos | Completado |
+| 25‑dic | Terminar lo que falte y optimizar | Los 26 acontecimientos a mano en los siete idiomas; código aligerado (750 KB menos) | Completado |
+| 25‑dic | Revisar los diez repositorios de un reel (JoltPhysics, Terrain3D, Effekseer, godot_voxel, recastnavigation, material-maker, ozz-animation, meshoptimizer, FastNoise2, The-Forge) | Ninguno sirve aquí: son para 3D nativo o Godot y este juego es 2D sin dependencias. Para Motor City 6, Run City y Turno Cero convienen meshoptimizer, recastnavigation y JoltPhysics, que tienen versión web | Completado |
 | 25‑dic | Repositorios limpios y privados; público solo el juego | Todo listo en la rama, sin subir | En proceso: el autor cambia la visibilidad |
 | 25‑dic | Los archivos 1.0 del autor son los definitivos; entregar la versión nueva con todo lo pedido y una alternativa con la propuesta | 2.0 y Alternativa 2.0 sobre `definitiva-1.0/`, web, APK, AAB e IPA sin firmar | Completado (falta probar en teléfonos reales) |
 | 22‑dic | Seguir y entregar APK y link web | 1.0.4: mando (gamepad) en la oficina; web publicada en gh-pages | Completado |
@@ -38,6 +41,6 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 1. **Estabilizar (1.0.1)** — Completado: una sola línea de trabajo (`claude/eager-cerf-k4d4w0`, desde `ccr-01f9f92a-e2haoe`), armado con `build/pulido_1_0.py`, dos ediciones con su APK/AAB en `dist/`.
 2. **Industrias vivas** — Completado lo base (vida comercial 1.0.2 y servicio en vivo 1.0.3). Siguiente: regalías por reproducción visibles por obra y acceso anticipado con comunidad que vota, sin duplicar lo del motor: videojuegos (desarrollo por hitos, acceso anticipado, parches y contenido descargable, plataformas y tiendas, comunidad y streamers), música (sencillos, streaming por reproducciones, listas, giras, catálogo y regalías), y luego cine, series, teatro y libros; traer la vida comercial de la rama alterna.
 3. **Oficina y edificio** — En proceso: mando y teclado Completado (1.0.4, `build/oficina/ofi_mando.js`); faltan pisos del edificio que se recorren y más decoración por época.
-4. **La 3.0** — Completado en código: La Ruta, tienda, diseño vivo, cinemáticas, música, idiomas, Android, computador.
+4. **La 3.0 y la 3.1** — Completado en código: La Ruta, tienda, diseño vivo, cinemáticas, música, idiomas, Android, computador y el oficio de la 3.1.
 5. **Probar con personas** — No completado: tres teléfonos reales, 12 probadores en Google Play y corrección de idiomas.
 6. **Publicar** — No completado: por fases, según `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`.

@@ -39,7 +39,9 @@ if __name__ == '__main__':
         solo |= {y.strip().lower() for y in x.split(' | ')[3::2]}
     solo |= {'industry art', 'onezero', 'infinite tree', 'motor city'}
     solo |= {f.strip().lower() for h in list(solo) for f in re.split(r'(?<=[.!?]) ', h)}
-    ks = [k for k in ks if k not in solo or k in g] + [h.lower() for h in H]
+    # Las páginas canónicas también están escritas a mano (canon_<idioma>.txt)
+    HC = [y.strip() for x in open(os.path.join(RT, 'canon.txt'), encoding='utf-8').read().strip().split('\n') for y in x.split(' | ')[3::2]]
+    ks = [k for k in ks if k not in solo or k in g] + [h.lower() for h in H + HC]
     T = {}
     for i, l in enumerate(L):
         p = os.path.join(mt, f'out_{l}.json')
@@ -53,6 +55,9 @@ if __name__ == '__main__':
             M = [y.strip() for x in open(ph, encoding='utf-8').read().strip().split('\n') for y in x.lstrip('#').split(' | ')]
             assert len(M) == len(H), (l, len(M), len(H))
             T[l].update({h.lower(): m for h, m in zip(H, M)})
+        M = [y.strip() for x in open(os.path.join(AQ, f'canon_{l}.txt'), encoding='utf-8').read().strip().split('\n') for y in x.split(' | ')]
+        assert len(M) == len(HC) == 104, (l, len(M), len(HC))
+        T[l].update({h.lower(): m for h, m in zip(HC, M) if h.lower() not in g})
         print(l, len(R), 'quedan', sum(1 for v in T[l].values() if v))
     ks = [k for k in dict.fromkeys(ks) if '\n' not in k and any(T[l].get(k) for l in L)]
     open(os.path.join(AQ, 'claves.txt'), 'w', encoding='utf-8').write('\n'.join(ks))

@@ -362,4 +362,20 @@ Planos con cámara sobre viñetas vectoriales, con lluvia, polvo, chispas, papel
 Un anuncio por nivel en la Normal, al cerrar la página. Ninguno en la de Pago. Ninguna compra da ventaja sobre lo que se consigue jugando. Ver `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`.
 
 ### 13.5 Idiomas
-Español, inglés, francés y portugués, escritos a mano. Alemán, italiano, ruso, chino, japonés, coreano y turco en beta: la historia y el glosario a mano y el resto automático. Sin red: todo viaja dentro del archivo.
+Español, inglés, francés y portugués, escritos a mano. Alemán, italiano, ruso, chino, japonés, coreano y turco en beta: la historia y el glosario a mano y el resto automático. Desde la 3.1 los 26 acontecimientos también están traducidos a mano en los siete. Sin red: todo viaja dentro del archivo.
+
+### 13.6 Oficio (3.1): que se note la mano
+El pedido del autor: que nada parezca hecho por una IA, detallando y sin rehacerlo todo.
+
+| Antes | Ahora |
+|---|---|
+| Letra Inter, la más usada por las plantillas | Seis tipografías con historia: Londrina Solid (sacada de los letreros de São Paulo), Asap y Alegreya (fundidoras argentinas), Grenze Gotisch, Chivo Mono y Mansalva para los globos del cómic |
+| La misma tarjeta con la misma sombra en todas partes | La hechura cambia con la época: doble filete de grabado, cartel, imprenta corrida, pantalla y porvenir |
+| Números «01» en contorno y rayas onduladas | **Tinta** disfrazada en cada sección: casa, claqueta, boina, catalejo, bombín y copa. La raya es una pincelada |
+| Todas las personas con la misma cara | Un elenco: tú, con bufanda, mechón y la mano manchada; Nina Cobre, con gafas de ácido y delantal; Baltasar Ocre, con bombín y narizón; Lázaro Neón, con cresta y audífonos; y Terca, la prensa, con ojos y dientes |
+| Mascotas como círculos de color | Cada pieza de la colección, dibujada |
+| Ícono con las letras «IA» y un destello | Tinta sobre la claqueta |
+
+- **Regla:** el contorno se dibuja irregular y con un halo de papel, para que las figuras se lean sobre cualquier fondo.
+- **Dónde está:** `build/oficio/`, `build/fuentes/`, `hechura()` en `build/ruta/armar_ruta.py` y `vPersona()` en `build/ruta/vinetas_3_0.js`.
+- **Peso:** el armado quita comentarios y espacios (`build/ligero.js`). El juego pesa 9,2 MB y se lee menos por dentro.

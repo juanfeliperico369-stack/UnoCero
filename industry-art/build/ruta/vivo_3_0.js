@@ -56,12 +56,13 @@ function vvAplica(fuerza) {
   if (k === VVW && !fuerza) return;
   VVW = k;
   if (!on) {
-    for (const a of ["co", "es", "an", "me"]) delete d.dataset[a];
+    for (const a of ["co", "es", "an", "me", "letra"]) delete d.dataset[a];
     return;
   }
   const antes = d.dataset.co,
     es0 = d.dataset.es;
   d.dataset.co = i;
+  d.dataset.letra = d.dataset.tm == "revista" ? VVC[i].fd : "";
   d.dataset.es = S && !S.taller ? vvEst(wk(), S.sede | 0) : "";
   d.dataset.an = vvAnimo();
   d.dataset.me = VVN[vvMedio()];

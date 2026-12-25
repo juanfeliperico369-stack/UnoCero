@@ -1,4 +1,4 @@
-# Industry Art · 3.0
+# Industry Art · 3.1
 
 Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y sin librerías. La base es la 1.0 definitiva del autor (`definitiva-1.0/`).
 
@@ -16,6 +16,8 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 - **Documentos:** `docs/README.md`. Las versiones anteriores están en el archivo privado del autor y en la historia de esta rama.
 
 ## Historial
+
+**3.1 (25‑dic‑2026) «Oficio»:** seis tipografías nuevas, elenco dibujado, Tinta en cada sección y en el ícono, hechura que cambia con la época, los 26 acontecimientos a mano en siete idiomas y 750 KB menos. APK `versionCode 41`.
 
 **3.0 (25‑dic‑2026):** La Ruta (100 niveles, 100 páginas, 198 piezas), diseño vivo con 46 corrientes, cinemáticas, música nueva, 11 idiomas, la oficina Archipiélago como opción, dos planes y apps para Android, iPhone y computador.
 

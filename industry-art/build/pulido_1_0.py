@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.0";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.1";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -273,6 +273,62 @@ IXT = ''.join(f'<script type="text/plain" id="ix-{i}">{gz(n)}</script>' for i, n
 h = rep(h, 'const MUX_FIJAS = MUXP.length;', lee(AQUI, 'musica', 'musica_3_0.js') + '\nconst MUX_FIJAS = MUXP.length;', 1, 'música 3.0')
 h = rep(h, '<script id="juego">', IXT + '<script id="juego">', 1, 'idiomas beta')
 h = rep(h, 'const temaActual = (y) => (CFG.tema == "epoca"', 'const temaActual = (y) => (CFG.tema == "cambiante" ? rtTema(y) : CFG.tema == "epoca"', 1, 'tema cambiante')
+# ------------------------------------------------------------------ 16. Oficio 3.1: tipografías propias, Tinta en las secciones y en el ícono
+def fuente(fam, arch, peso, rango=''):
+    d = base64.b64encode(open(os.path.join(AQUI, 'fuentes', arch + '.woff2'), 'rb').read()).decode()
+    return f'@font-face{{font-family:"{fam}";font-weight:{peso};font-style:normal;font-display:swap;src:url(data:font/woff2;base64,{d}) format("woff2"){";unicode-range:" + rango if rango else ""}}}'
+
+
+LAT = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD'
+EXT = 'U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0,U+2113'
+FUENTES = '\n'.join([
+    '/* Tipografías con licencia SIL Open Font License 1.1 (scripts.sil.org/OFL): Londrina Solid (The Londrina Solid Authors), Asap, Chivo Mono y Grenze Gotisch (Omnibus-Type), Alegreya (Huerta Tipográfica), Mansalva (Carolina Short). */',
+    fuente('Titulos', 'londrina-solid-latin-900-normal', '100 900', LAT),
+    fuente('Cuerpo', 'asap-latin-wght-normal', '400 700', LAT), fuente('Cuerpo', 'asap-latin-ext-wght-normal', '400 700', EXT),
+    fuente('Romana', 'alegreya-latin-700-normal', '100 900', LAT), fuente('Romana', 'alegreya-latin-ext-700-normal', '100 900', EXT),
+    fuente('Gotica', 'grenze-gotisch-latin-700-normal', '100 900', LAT), fuente('Maquina', 'chivo-mono-latin-wght-normal', '100 900', LAT),
+    fuente('Mano', 'mansalva-corta-400-normal', '100 900', LAT)])
+a = h.index('<style id="fuente">') + len('<style id="fuente">')
+b = h.index('</style>', a)
+assert h[a:b].count('@font-face') == h[a:b].count('}') == 3 or h[a:b].count('@font-face') >= 3
+h = h[:a] + FUENTES + h[b:]
+a = h.index('<style', b)
+b = h.index('</style></head>', a)
+E = h[a:b]
+E, n = re.subn(r'@font-face\{font-family:"Titulos"[^}]*\}', '', E)
+for viejo, nuevo in [('"Titulos","Arial Narrow",Impact', '"Titulos","Cuerpo",Impact'), ('Georgia,"Times New Roman",serif', '"Romana",Georgia,serif'), ("Georgia,'Times New Roman',serif", '"Romana",Georgia,serif'),
+                     ('"Courier New",ui-monospace', '"Maquina",ui-monospace'), ('ui-monospace,"SFMono-Regular"', '"Maquina",ui-monospace'), ('ui-monospace,Menlo', '"Maquina",ui-monospace,Menlo')]:
+    print('letra:', viejo[:34], E.count(viejo))
+    E = E.replace(viejo, nuevo)
+h = h[:a] + E + h[b:]
+h = rep(h, '<span class="pd-n" aria-hidden="true">0${tab + 1}</span>', '<span class="pd-n" aria-hidden="true">${ofSec(tab)}</span>', 1, 'portadilla')
+# El logo del juego: Tinta sobre la claqueta (antes decía «IA», que hoy se lee como otra cosa)
+a = h.index('  const I = [[22, 36], [35, 36]', h.index('function logoIA(x, s, o)'))
+b = h.index('  x.restore();\n}', a)
+h = h[:a] + '''  const q = new Path2D("M-14 1.500Q-18 0 -16 -4Q-14.500 -7 -14 -12Q-12 -21 -3 -24Q3 -27 2 -35Q9 -30 10 -23Q16 -18 15.500 -9Q15.500 -5 17.500 -2Q18 1.500 13 2Q10 1 8 3Q5 5.500 1 2.500Q-3 1 -6 3Q-10 4.500 -14 1.500ZM-20 -1Q-18.500 1.500 -21 2.300Q-24.500 2 -23.500 -.5Q-22 -2.500 -20 -1Z"),
+    el = (cx, cy, rx, ry, c) => {
+      x.fillStyle = c;
+      x.beginPath();
+      x.ellipse(cx, cy, rx, ry, 0, 0, 7);
+      x.fill();
+    };
+  x.save();
+  x.translate(48.5 * k, 77 * k);
+  x.scale(1.34 * k, 1.34 * k);
+  x.lineJoin = "round";
+  x.lineWidth = 5;
+  x.strokeStyle = mono ? "#fff" : CREMA;
+  x.stroke(q);
+  x.fillStyle = mono ? TEAL : TINTA;
+  x.fill(q);
+  el(-4, -8, 3.8, 4.6, CREMA);
+  el(5.6, -8.6, 3.8, 4.6, CREMA);
+  el(-2.9, -7.4, 1.9, 2, TINTA);
+  el(6.7, -8, 1.9, 2, TINTA);
+  if (!mono) el(27, -30, 2.6, 3.2, ORO);
+  x.restore();
+''' + h[b:]
+
 etapa_a = OUT + '.etapaA.html'
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 open(etapa_a, 'w', encoding='utf-8').write(h)
@@ -408,7 +464,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.0-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.1-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)
@@ -416,4 +472,9 @@ shutil.rmtree(ICON, ignore_errors=True)
 if os.environ.get('PULIDO_KEEP') is None:
     os.remove(etapa_a)
     os.remove(etapa_b0)
-print('escrito', OUT, len(h.encode('utf-8')), 'bytes')
+# ------------------------------------------------------------------ 17. aligerar (sin comentarios ni espacios; ver ligero.js)
+import subprocess
+for f in [OUT] + ([os.path.join(WEB, 'index.html')] if WEB else []):
+    r = subprocess.run(['node', os.path.join(AQUI, 'ligero.js'), f], capture_output=True, text=True)
+    print(r.stdout.strip() if r.returncode == 0 else 'SIN ALIGERAR (instala esbuild y pon NODE_PATH): ' + r.stderr.strip().split('\n')[-1])
+print('escrito', OUT, os.path.getsize(OUT), 'bytes')

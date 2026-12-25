@@ -2,7 +2,11 @@
 
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
-> **LO ÚLTIMO (25‑dic, 3.0) — manda sobre todo lo de abajo:**
+> **LO ÚLTIMO (25‑dic, 3.1) — manda sobre todo lo de abajo:**
+> - **3.1 «Oficio»:** tipografías en `build/fuentes/` (con sus licencias), dibujos y estilos en `build/oficio/`, personajes en `vPersona()` (`build/ruta/vinetas_3_0.js`) y hechura por época en `hechura()` (`build/ruta/armar_ruta.py`). No vuelvas a Inter, a la sombra dura en cada tarjeta, a los números en contorno ni a los destellos ✦.
+> - **Aligerar:** `build/ligero.js` corre al final del armado y necesita `esbuild` en `NODE_PATH` (solo para armar). Sin él, el juego sale igual pero más pesado, y el armado lo avisa.
+> - **Íconos de las apps:** `node herramientas/iconos_app.js index.html`.
+> - **Acontecimientos a mano:** `build/idiomas/canon_<idioma>.txt`, una línea por acontecimiento.
 > - **Privacidad:** el autor pidió que lo único público sea el juego que se abre. No subas documentos, historia ni código a un repositorio público. Mira primero si UnoCero ya es privado.
 > - **Armar:** `python3 build/pulido_1_0.py <base 1.6.6> index.html web`; con `PLAN=completo` sale la versión de Pago. `SITIO` pone la dirección de la web.
 > - **Piezas nuevas:** `build/ruta/` (La Ruta, viñetas, diseño vivo, cinemáticas), `build/idiomas/`, `build/musica/`, `android/proyecto/` (Gradle, con las variantes `normal` y `completo`), `escritorio/`, `herramientas/`.
@@ -11,7 +15,7 @@ Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 > - **Guardado aparte del de la partida:** `ia30.ruta`, `ia30.museo`, `ia30.intro`. Las partidas de la 1.0 y la 2.0 abren.
 > - **Pruebas:** `build/pruebas/` (`migra`, `fuzz_w`, `tofi`, `cine`, `musica`). Lo que falta del autor está en `PREGUNTAS.md`.
 >
-> **Prompt de relevo (3.0):** «Asume Industry Art 3.0 en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO, PREGUNTAS y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis y con la conexión de los archivos; pruebas largas solo si el autor las pide. No edites index.html a mano: se arma. Diseño propio, nunca copiado. Nada se vende que no se pueda ganar jugando. Nada privado va a un repositorio público. Al cerrar, deja PLAN con estados y este relevo al día.»
+> **Prompt de relevo (3.1):** «Asume Industry Art 3.1 en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO, PREGUNTAS y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis y con la conexión de los archivos; pruebas largas solo si el autor las pide. No edites index.html a mano: se arma. Diseño propio, nunca copiado, y que no parezca hecho por una IA (BIBLIA 13.6). Nada se vende que no se pueda ganar jugando. Nada privado va a un repositorio público. Al cerrar, deja PLAN con estados y este relevo al día.»
 >
 > **Antes (25‑dic, 2.0):**
 > - **La única base válida es la 1.0 definitiva del autor** (`definitiva-1.0/`, commit `b52bf0a`; se arma desde la 1.6.6 con `build/pulido_1_0.py`).

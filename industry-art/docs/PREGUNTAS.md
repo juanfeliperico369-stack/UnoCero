@@ -11,5 +11,7 @@ Cada una trae lo que se decidió mientras tanto. Todo se puede deshacer.
 | 5 | ¿Qué diseño abre el juego? | El principal de la 1.0 (Revista), con el diseño vivo encima | Ajustes › Diseño vivo |
 | 6 | ¿Las cinemáticas se ven siempre? | Sí, y se pueden saltar o apagar | Ajustes › Cinemáticas |
 | 7 | Polaco | Se quitó: la traducción automática salía vacía | Agregar un modelo o un traductor |
-| 8 | ¿Quién corrige los siete idiomas en beta? | La historia se tradujo a mano; el resto es automático, y los 26 acontecimientos siguen en inglés | `build/idiomas/glosario.txt` |
+| 8 | ¿Quién corrige los siete idiomas en beta? | La historia y los 26 acontecimientos se tradujeron a mano; el resto es automático | `build/idiomas/glosario.txt` |
 | 9 | Nombre que firma el juego | OneZero, como en la 1.0 | `CREADOR` en el armado |
+| 10 | ¿Cómo se llama el repositorio público que tendrá solo el juego? `industry-art` choca con el viejo `INDUSTRY-ART` | Se propone `industry-art-juego` | Al crearlo |
+| 11 | El repositorio viejo `INDUSTRY-ART` (V16 a V36) también es público y muestra código | No se tocó | El autor lo pone privado |

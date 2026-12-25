@@ -1,10 +1,10 @@
-# Documentación de Industry Art 3.0
+# Documentación de Industry Art 3.1
 
 | Documento | Para qué |
 |---|---|
 | [PLAN.md](PLAN.md) | Pedidos y fases, con su estado |
 | [PREGUNTAS.md](PREGUNTAS.md) | Lo que falta que decida el autor |
-| [BIBLIA.md](BIBLIA.md) | Qué es el juego, cómo funciona y con qué reglas se diseña (la 3.0, en la sección 13) |
+| [BIBLIA.md](BIBLIA.md) | Qué es el juego, cómo funciona y con qué reglas se diseña (la 3.0 y la 3.1, en la sección 13) |
 | [HISTORIA.md](HISTORIA.md) | La historia para leer |
 | [NEGOCIO-LANZAMIENTO-COMUNIDAD.md](NEGOCIO-LANZAMIENTO-COMUNIDAD.md) | Modelo, ganancias, lanzamiento por fases y comunidad |
 | [RELEVO.md](RELEVO.md) | Cómo armar, probar y publicar, con el prompt para la siguiente IA |

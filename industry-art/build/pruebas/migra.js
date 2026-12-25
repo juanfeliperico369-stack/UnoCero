@@ -18,7 +18,7 @@ const E = (ms) => new Promise((r) => setTimeout(r, ms));
   await p.evaluate(async () => { await BOT.correr({ y0: 2008, y1: 2010, est: 'normal', sd: 'MIG' }); S.bot = 0; await guardar('s1'); });
   const h1 = await huella(); o.conHtmlAntes = await menores(); await p.close();
   raiz = nueva; p = await c.newPage(); p.on('pageerror', (e) => errs.push(e.message)); p.on('console', (m) => /Content Security/.test(m.text()) && errs.push(m.text())); p.on('dialog', (d) => d.accept());
-  await p.goto(u); for (let i = 0; i < 60; i++) { await E(500); try { if ((await ver()) == '2.0') { o.seg = (i + 1) / 2; break; } } catch (e) {} }
+  await p.goto(u); for (let i = 0; i < 60; i++) { await E(500); try { if ((await ver()) != o.antes) { o.seg = (i + 1) / 2; break; } } catch (e) {} }
   await E(1500); o.primeraVisita = await ver();
   await p.evaluate(() => cargarSlot('s1').then(() => pg())); await E(500);
   const h2 = await huella(); o.conHtmlDespues = await menores(); o.partidaIgual = JSON.stringify(h1) == JSON.stringify(h2); o.t = h2.t; o.obras = h2.pj; if (!o.partidaIgual) o.dif = [h1, h2];

@@ -1,4 +1,4 @@
-# Industry Art 3.0 · Negocio, lanzamiento y comunidad
+# Industry Art 3.1 · Negocio, lanzamiento y comunidad
 
 Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 3 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
 

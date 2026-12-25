@@ -65,8 +65,8 @@ def js(ca=40, cb=4):
     j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
     r = open(os.path.join(AQ, 'ruta_3_0.js'), encoding='utf-8').read()
     r = r.replace('__HISTORIA__', j(historia())).replace('__CANON__', j(canon())).replace('__CA__', str(ca)).replace('__CB__', str(cb))
-    v = open(os.path.join(AQ, 'vivo_3_0.js'), encoding='utf-8').read().replace('__CORRIENTES__', j([{q: c[q] for q in 'ykand'} for c in corrientes()]))
-    return '\n'.join([open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read(), r, v, open(os.path.join(AQ, 'cine_3_0.js'), encoding='utf-8').read()])
+    v = open(os.path.join(AQ, 'vivo_3_0.js'), encoding='utf-8').read().replace('__CORRIENTES__', j([{q: c[q] for q in ('y', 'k', 'a', 'n', 'd', 'fd')} for c in corrientes()]))
+    return '\n'.join([open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read(), open(os.path.join(AQ, '..', 'oficio', 'oficio.js'), encoding='utf-8').read(), r, v, open(os.path.join(AQ, 'cine_3_0.js'), encoding='utf-8').read()])
 
 
 # ---------- Estilos ----------
@@ -99,11 +99,13 @@ def legible(c, fondos, meta=4.6):
     return mez(c, hacia, min(1, t))
 
 
-SERIF = 'Didot,"Bodoni MT","Playfair Display",Georgia,"Times New Roman",serif'
-GEO = 'Georgia,"Times New Roman",serif'
-IMP = 'Impact,"Haettenschweiler","Arial Narrow Bold","Titulos","Arial Narrow",sans-serif'
-MAQ = '"Courier New",Courier,ui-monospace,monospace'
-SAN = '"Helvetica Neue",Helvetica,Arial,sans-serif'
+# Tipografías propias del juego (build/fuentes, licencia OFL): de Brasil, Argentina y la romana Alegreya
+SERIF = '"Romana",Georgia,serif'
+GEO = SERIF
+IMP = '"Titulos","Cuerpo",Impact,sans-serif'
+MAQ = '"Maquina","Cuerpo",monospace'
+SAN = '"Cuerpo",Arial,sans-serif'
+GOT = '"Gotica","Romana",serif'
 # papel, tarjeta, tinta, acento, segundo, tercero, línea, borde, sombra, radio, fuente de títulos, textura (con # para el color)
 TX = {
     'raya': 'repeating-linear-gradient(52deg,# 0 1px,transparent 1px 6px)',
@@ -146,7 +148,20 @@ MOT = {
     'grieta': (70, 40, 'M0 12L14 16L22 8L34 20L48 14L70 24M34 20L30 40M48 14L54 0', 1.6), 'nasca': (64, 40, 'M4 34L20 14L18 6L24 12L40 10L60 4L44 16L60 20L42 20L48 34L36 22L24 20Z', 1.4), 'celosia': (28, 28, 'M14 0L18 10L28 14L18 18L14 28L10 18L0 14L10 10ZM0 0L10 10M28 0L18 10M28 28L18 18M0 28L10 18', 1.5),
     'orbita': (46, 30, 'M4 15A19 8 0 1 0 42 15A19 8 0 1 0 4 15M23 11A4 4 0 1 0 23.100 11M40 10h.1', 1.8), 'mano': (34, 38, 'M10 34Q6 24 5 14Q7 11 9 14L11 20V6Q13 3 15 6V18V3Q17 0 19 3V18L20 6Q22 3 24 6V22L28 17Q31 16 31 19L24 34Z', 0),
 }
-LET = {'d': SERIF, 't': '"Titulos","Arial Narrow",Impact,sans-serif', 's': SAN, 'm': MAQ}
+LET = {'d': SERIF, 't': IMP, 's': SAN, 'm': MAQ, 'g': GOT}
+
+
+def hechura(y):
+    """Cómo se corta y se monta el papel en cada época: sombra de tarjeta, de botón, canto y radios."""
+    if y < 1889:  # grabado: filete doble, sin sombra
+        return '--hc:inset 0 0 0 3px var(--p),inset 0 0 0 4px color-mix(in srgb,var(--ink) 45%,transparent);--hb:none;--bb:calc(var(--bw) + 1.5px)'
+    if y < 1950:  # cartel: papel cortado a tijera, montado sobre otra hoja
+        return '--hc:4px 4px 0 -1.5px var(--p2),4px 4px 0 0 var(--ink);--hb:none;--bb:4px;--rc:3px 11px 4px 14px/12px 4px 15px 3px;--rb:2px 7px 3px 8px/7px 3px 8px 2px'
+    if y < 1991:  # imprenta: segunda tinta fuera de registro
+        return '--hc:5px 3px 0 color-mix(in srgb,var(--a) 62%,var(--bg));--hb:none;--bb:4px'
+    if y < 2100:  # pantalla: plano, apenas el canto
+        return '--hc:none;--hb:none;--bb:calc(var(--bw) + 1px)'
+    return '--hc:none;--hb:none;--bb:var(--bw);--rc:2px 20px 2px 20px;--rb:2px 12px 2px 12px'  # porvenir: esquinas en diagonal
 
 
 def baldosa(k, color, op=1):
@@ -162,6 +177,7 @@ def vivo():
         bw, off, rad = c['f']
         bw, rad = min(float(bw), 2.5 if c['fd'] != 'm' else 2), min(int(rad), 14)  # más grueso o más redondo parte los botones de arriba en el teléfono
         base = f'html.vivo[data-co="{i}"]'
+        o.append(base + '.t-revista{' + hechura(c['y']) + '}')
         # La forma y la textura visten cualquier diseño del juego; el color, solo el principal
         o.append(base + f'{{--mo:{baldosa(c["k"], "#ffffff")};--co:{c["a"]}}}')
         for osc in (0, 1):
@@ -206,9 +222,10 @@ def css():
                 f'--lab:{P}', f'--labt:{T_}', f'--navbg:{nav}', f'--navt:{navt}', f'--hoja:{B}', f'--fd:{fd}', f'--s0:{aa}', f'--s1:{bb}', f'--s2:{cc}', f'--s3:{aa}', f'--s4:{bb}', f'--s5:{cc}',
                 f"--sect:{'#ffffff' if min(con(x, '#ffffff') for x in (aa, bb, cc)) >= 4.5 else '#0c0a10'}", f"--tex:{TX[tx].replace('#', tc)}", f"--grita:{a if not osc else aa}",
             ]) + '}')
+    o += [f'html.t-nov{i}{{{hechura(y)}}}' for i, y in enumerate((1700, 1798, 1900, 1930, 1941, 1962, 1977, 2000, 2040, 2150))]
     # Rasgos propios de cada tinta
     o.append(open(os.path.join(AQ, 'ruta.css'), encoding='utf-8').read().strip('\n'))
-    return '\n'.join(o + [vivo(), open(os.path.join(AQ, 'vivo.css'), encoding='utf-8').read().strip('\n')])
+    return '\n'.join(o + [vivo(), open(os.path.join(AQ, 'vivo.css'), encoding='utf-8').read().strip('\n'), open(os.path.join(AQ, '..', 'oficio', 'oficio.css'), encoding='utf-8').read().strip('\n')])
 
 
 if __name__ == '__main__':
