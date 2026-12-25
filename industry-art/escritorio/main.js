@@ -9,7 +9,7 @@ app.on("second-instance", () => {
   if (v.isMinimized()) v.restore();
   v.focus();
 });
-const TIENDAS = /^https:\/\/([a-z0-9-]+\.)*(google\.com|apple\.com|steampowered\.com|epicgames\.com|microsoft\.com|amazon\.com|github\.io|ko-fi\.com|paypal\.com|paypal\.me)\//;
+const TIENDAS = /^https:\/\/([a-z0-9-]+\.)*(google\.com|forms\.gle|discord\.gg|discord\.com|whatsapp\.com|instagram\.com|apple\.com|steampowered\.com|epicgames\.com|microsoft\.com|amazon\.com|github\.io|ko-fi\.com|paypal\.com|paypal\.me)\//;
 app.whenReady().then(() => {
   // El juego es local: se corta cualquier petición a internet y cualquier permiso del sistema
   session.defaultSession.webRequest.onBeforeRequest((d, r) => r({ cancel: /^(https?|wss?|ftp):/.test(d.url) }));

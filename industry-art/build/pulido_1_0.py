@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.1.1";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.2";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -414,6 +414,38 @@ cab = (f'<link rel="icon" type="image/png" sizes="32x32" href="{dataurl("icono-3
        + '<meta name="twitter:card" content="summary_large_image">' + REGISTRO)
 h = rep(h, '<style id="fuente">', cab + '<style id="fuente">', 1, 'cabecera')
 
+# ------------------------------------------------------------------ 18. Pantalla 3.2: aplicación y no página (build/pantalla/)
+PTA = os.path.join(AQUI, 'pantalla')
+h, n = re.subn(r'window\.scrollTo\(', 'ptaA(', h)
+h, n2 = re.subn(r'window\.scrollBy\(', 'ptaPor(', h)
+h, n3 = re.subn(r'window\.scrollY\b', 'ptaY()', h)
+assert (n, n2, n3) == (10, 3, 5), ('desplazamiento', n, n2, n3)
+h, n = re.subn(r'\(window\.matchMedia && matchMedia\("\(prefers-reduced-motion: reduce\)"\)\.matches\)', 'ptaRM()', h)
+assert n == 3, ('movimiento', n)
+# La oficina se pinta a 15 cuadros por segundo y baja sola el ritmo si el teléfono no alcanza
+h = rep(h, 'if (t - OXS.ult < (lento && !OXS.ruta.length && !OXS.joy ? 500 : 66)) return;', 'if (t - OXS.ult < (lento && !OXS.ruta.length && !OXS.joy ? 500 : Math.min(160, Math.max(66, (OXS.cst || 0) * 5)))) return;', 1, 'ritmo oficina')
+h = rep(h, """  try {
+    oxPinta(cv, t);
+  } catch (e) {""", """  try {
+    const t9 = performance.now();
+    oxPinta(cv, t);
+    OXS.cst = (OXS.cst || 0) * 0.8 + (performance.now() - t9) * 0.2;
+  } catch (e) {""", 1, 'costo oficina')
+h = rep(h, 'cw = Math.max(240, Math.floor(par.clientWidth)),', 'cw = OXS.full && !prev ? ptaOx(par) : Math.max(240, Math.floor(par.clientWidth)),', 2, 'ancho oficina')
+h = rep(h, 'OXS.full ? Math.max(260, Math.floor(window.innerHeight - (par.querySelector(".pxbar") || { offsetHeight: 40 }).offsetHeight - (par.querySelector(".pxst") || { offsetHeight: 0 }).offsetHeight - 40))', 'OXS.full ? ptaOx(par, 1)', 2, 'alto oficina')
+# Sin lienzos animados a la vista no se pide un cuadro por refresco: ahorra batería
+h = rep(h, '    LPC = LPC * 0.9 + (performance.now() - t0) * 0.1;\n  }\n  requestAnimationFrame(lp);', '    LPC = LPC * 0.9 + (performance.now() - t0) * 0.1;\n  }\n  if (CFG.anim && !hojaAbierta() && (document.getElementById("hc") || document.getElementById("ed"))) requestAnimationFrame(lp);\n  else setTimeout(() => requestAnimationFrame(lp), 250);', 1, 'bucle en reposo')
+h = rep(h, '<label class="m">Accesibilidad y sonido</label>', '${ptaCompletaH()}<label class="m">Accesibilidad y sonido</label>', 1, 'ajuste pantalla')
+h = re.sub(r'env\(safe-area-inset-(top|right|bottom|left)\)', lambda m: 'var(--s' + m[1][0] + ')', h)
+ini = h.index('</style><script type="application/json"')
+h = h[:ini] + '\n' + lee(PTA, 'pantalla.css') + '\n' + h[ini:]
+z = h.rindex('</script></body>')
+h = h[:z] + '\n' + lee(PTA, 'pantalla.js') + '\n' + h[z:]
+# La portada de carga va primero en <body>, antes de los diccionarios, para que se vea de inmediato
+dic = re.search(r'(?:<script type="application/json" id="dic-[a-z]+">.*?</script>)+(?=</head><body>)', h, re.S)
+carga = lee(PTA, 'carga.html').replace('@LOGO@', dataurl('icono-192.png'))
+h = h[:dic.start()] + '</head><body>' + carga + dic[0].replace('<script type="application/json"', '<script translate="no" type="application/json"') + h[dic.end() + len('</head><body>'):]
+
 open(OUT, 'w', encoding='utf-8').write(h)
 
 # ------------------------------------------------------------------ 11. carpeta web
@@ -429,7 +461,7 @@ if WEB:
         shutil.copyfile(os.path.join(ICON, n), os.path.join(WEB, n))
     man = {
         'name': 'INDUSTRY ART', 'short_name': 'Industry Art', 'description': desc, 'lang': 'es',
-        'start_url': './', 'scope': './', 'display': 'standalone',
+        'start_url': './', 'scope': './', 'id': './', 'display': 'standalone', 'orientation': 'any',
         'background_color': '#efe9d6', 'theme_color': '#efe9d6', 'categories': ['games', 'simulation'],
         'icons': [
             {'src': 'icono-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
@@ -439,7 +471,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.1.1-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.2-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

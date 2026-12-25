@@ -66,7 +66,7 @@ def js(ca=40, cb=4):
     r = open(os.path.join(AQ, 'ruta_3_0.js'), encoding='utf-8').read()
     r = r.replace('__HISTORIA__', j(historia())).replace('__CANON__', j(canon())).replace('__CA__', str(ca)).replace('__CB__', str(cb))
     v = open(os.path.join(AQ, 'vivo_3_0.js'), encoding='utf-8').read().replace('__CORRIENTES__', j([{q: c[q] for q in ('y', 'k', 'a', 'n', 'd', 'fd')} for c in corrientes()]))
-    return '\n'.join([open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read(), open(os.path.join(AQ, '..', 'oficio', 'oficio.js'), encoding='utf-8').read(), r, v, open(os.path.join(AQ, 'cine_3_0.js'), encoding='utf-8').read()])
+    return '\n'.join([open(os.path.join(AQ, 'vinetas_3_0.js'), encoding='utf-8').read(), open(os.path.join(AQ, '..', 'oficio', 'oficio.js'), encoding='utf-8').read(), r, v, open(os.path.join(AQ, 'cine_3_0.js'), encoding='utf-8').read(), open(os.path.join(AQ, 'diario_3_2.js'), encoding='utf-8').read()])
 
 
 # ---------- Estilos ----------

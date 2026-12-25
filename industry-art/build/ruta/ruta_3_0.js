@@ -4,7 +4,7 @@
 //  - Un anuncio por nivel avanzado en la versión gratis. Desbloquear todo (o la versión de pago) los quita.
 //  - Cada jugador es dueño de su partida: el progreso vive en su dispositivo.
 const RTPLAN = window.IA_PLAN == "completo" ? "completo" : "normal";
-const RTENL = Object.assign({ play: "", ios: "", steam: "", epic: "", microsoft: "", amazon: "", donar: "", win: "", mac: "", linux: "", apk: "" }, window.IA_ENLACES || {});
+const RTENL = Object.assign({ play: "", ios: "", steam: "", epic: "", microsoft: "", amazon: "", donar: "", comunidad: "", opinion: "", win: "", mac: "", linux: "", apk: "" }, window.IA_ENLACES || {});
 const RTH = __HISTORIA__;
 const RTC = __CANON__;
 // Textos: en español, inglés, francés y portugués a mano; los demás idiomas parten del inglés

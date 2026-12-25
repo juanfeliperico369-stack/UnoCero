@@ -15,3 +15,5 @@ Cada una trae lo que se decidió mientras tanto. Todo se puede deshacer.
 | 9 | Nombre que firma el juego | OneZero, como en la 1.0 | `CREADOR` en el armado |
 | 10 | ¿Cómo se llama el repositorio público que tendrá solo el juego? `industry-art` choca con el viejo `INDUSTRY-ART` | Se propone `industry-art-juego` | Al crearlo |
 | 11 | El repositorio viejo `INDUSTRY-ART` (V16 a V36) también es público y muestra código | No se tocó | El autor lo pone privado |
+| 12 | Enlace del grupo de la comunidad y del formulario de opiniones | Los botones no aparecen hasta que haya enlace | `build/enlaces.json`, campos `comunidad` y `opinion` |
+| 13 | ¿Dominio propio? | La privacidad vive en la dirección de GitHub; cambia si el juego se muda de repositorio | Un dominio, y poner ahí `app-ads.txt` |

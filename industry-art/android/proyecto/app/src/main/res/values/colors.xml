@@ -2,4 +2,5 @@
 <resources>
     <color name="fondo">#13607A</color>
     <color name="icono_fondo">#13607A</color>
+    <color name="portada">#EFE9D6</color>
 </resources>

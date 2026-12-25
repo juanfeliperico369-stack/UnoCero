@@ -36,6 +36,9 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
         web.allowsBackForwardNavigationGestures = false
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.scrollView.bounces = false
+        web.scrollView.isScrollEnabled = false
+        web.scrollView.showsVerticalScrollIndicator = false
+        web.scrollView.pinchGestureRecognizer?.isEnabled = false
         let fondo = UIColor(named: "Fondo") ?? .systemBackground
         web.isOpaque = false
         web.backgroundColor = fondo
@@ -60,21 +63,9 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
         ios: true,
         guardar: function (n, t, txt) { post({ op: "guardar", n: String(n), t: String(t || ""), txt: String(txt) }); },
         guardarB64: function (n, t, b64) { post({ op: "guardarB64", n: String(n), t: String(t || ""), b64: String(b64) }); },
-        imprimir: function (n, html) { post({ op: "imprimir", n: String(n), html: String(html) }); }
+        imprimir: function (n, html) { post({ op: "imprimir", n: String(n), html: String(html) }); },
+        barra: function (claro, fondo, arriba) { post({ op: "barra", c: String(arriba) }); }
       };
-      var ult = "";
-      var fondo = function () {
-        var e = document.elementFromPoint ? document.elementFromPoint(Math.max(1, window.innerWidth / 2), 2) : null;
-        while (e) {
-          var c = getComputedStyle(e).backgroundColor;
-          if (c && c !== "transparent" && !/^rgba\(\s*0,\s*0,\s*0,\s*0\s*\)$/.test(c)) return c;
-          e = e.parentElement;
-        }
-        return document.documentElement ? getComputedStyle(document.documentElement).backgroundColor : "";
-      };
-      setInterval(function () {
-        try { var c = fondo(); if (c && c !== ult) { ult = c; post({ op: "barra", c: c }); } } catch (e) {}
-      }, 600);
       window.addEventListener("load", function () {
         if (typeof errInforme9 == "function") {
           var f = errInforme9;

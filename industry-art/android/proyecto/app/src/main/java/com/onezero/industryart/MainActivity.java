@@ -5,10 +5,16 @@ import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.graphics.Color;
+import android.graphics.Rect;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.util.Base64;
+import android.view.View;
+import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -35,6 +41,9 @@ import org.json.JSONObject;
 
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.Locale;
 
 /** Hosts the game (a single HTML file in the app assets) and connects it to Android. */
 public class MainActivity extends ComponentActivity {
@@ -43,6 +52,11 @@ public class MainActivity extends ComponentActivity {
     private static final String INICIO = "https://" + ORIGEN + "/assets/index.html";
 
     private WebView web;
+    private FrameLayout raiz;
+    private Insets bordes;
+    private String navega = "";
+    private boolean conTeclado;
+    private boolean completa;
     private byte[] porGuardar;
     private ValueCallback<Uri[]> alElegir;
     private ActivityResultLauncher<Intent> crearArchivo;
@@ -56,17 +70,40 @@ public class MainActivity extends ComponentActivity {
         super.onCreate(estado);
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
 
-        FrameLayout raiz = new FrameLayout(this);
-        raiz.setBackgroundColor(0xFF13607A);
+        SharedPreferences prefs = getSharedPreferences("industryart", MODE_PRIVATE);
+        raiz = new FrameLayout(this);
+        raiz.setBackgroundColor(prefs.getInt("fondo", 0xFFEFE9D6));
         web = new WebView(this);
+        // Es un juego, no una página: sin rebote, sin barras de desplazamiento y sin menú de tecla larga
+        web.setOverScrollMode(View.OVER_SCROLL_NEVER);
+        web.setVerticalScrollBarEnabled(false);
+        web.setHorizontalScrollBarEnabled(false);
+        web.setHapticFeedbackEnabled(false);
+        web.setBackgroundColor(Color.TRANSPARENT);
         raiz.addView(web, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         setContentView(raiz);
 
-        new WindowInsetsControllerCompat(getWindow(), raiz).setAppearanceLightStatusBars(false);
+        barrasClaras(prefs.getBoolean("claro", true));
+        if (Build.VERSION.SDK_INT >= 28) {
+            WindowManager.LayoutParams p = getWindow().getAttributes();
+            p.layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+            getWindow().setAttributes(p);
+        }
+        // El juego ocupa toda la pantalla y recibe la medida de las barras; solo el teclado achica la vista.
         ViewCompat.setOnApplyWindowInsetsListener(raiz, (v, insets) -> {
             Insets barras = insets.getInsets(WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
             Insets teclado = insets.getInsets(WindowInsetsCompat.Type.ime());
-            v.setPadding(barras.left, barras.top, barras.right, Math.max(barras.bottom, teclado.bottom));
+            Insets tocable = insets.getInsets(WindowInsetsCompat.Type.tappableElement());
+            Insets navegacion = insets.getInsetsIgnoringVisibility(WindowInsetsCompat.Type.navigationBars());
+            conTeclado = teclado.bottom > barras.bottom;
+            v.setPadding(0, 0, 0, conTeclado ? teclado.bottom : 0);
+            bordes = barras;
+            // Con gestos, la franja de abajo no recibe toques; con dos o tres botones, sí
+            boolean botones = tocable.bottom > 0 || tocable.left > 0 || tocable.right > 0;
+            boolean hayBarra = navegacion.bottom > 0 || navegacion.left > 0 || navegacion.right > 0;
+            if (botones) navega = "botones";
+            else if (hayBarra && !completa) navega = "gestos";
+            avisarBordes();
             return WindowInsetsCompat.CONSUMED;
         });
 
@@ -89,6 +126,26 @@ public class MainActivity extends ComponentActivity {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView vista, WebResourceRequest pedido) {
                 return cargador.shouldInterceptRequest(pedido.getUrl());
+            }
+
+            @Override
+            public void onPageCommitVisible(WebView vista, String url) {
+                avisarBordes();
+            }
+
+            @Override
+            public void onPageFinished(WebView vista, String url) {
+                avisarBordes();
+            }
+
+            // Si el sistema cierra el motor web por falta de memoria, el juego se vuelve a abrir en el último guardado
+            @Override
+            public boolean onRenderProcessGone(WebView vista, RenderProcessGoneDetail detalle) {
+                raiz.removeAllViews();
+                vista.destroy();
+                getIntent().putExtra("limpio", true);
+                recreate();
+                return true;
             }
 
             @Override
@@ -144,8 +201,46 @@ public class MainActivity extends ComponentActivity {
             versionNueva = false;
         }
 
-        if (estado != null && !versionNueva) web.restoreState(estado);
+        if (Build.VERSION.SDK_INT >= 26) web.setRendererPriorityPolicy(WebView.RENDERER_PRIORITY_IMPORTANT, true);
+
+        boolean limpio = getIntent().getBooleanExtra("limpio", false);
+        getIntent().removeExtra("limpio");
+        if (estado != null && !versionNueva && !limpio) web.restoreState(estado);
         else web.loadUrl(INICIO);
+    }
+
+    private void avisarBordes() {
+        if (web == null || bordes == null) return;
+        float d = getResources().getDisplayMetrics().density;
+        String js = String.format(Locale.US, "window.ptaBordes&&(ptaBordes(%.1f,%.1f,%.1f,%.1f,'%s'),ptaTeclado(%b))",
+                bordes.top / d, bordes.right / d, conTeclado ? 0f : bordes.bottom / d, bordes.left / d, navega, conTeclado);
+        web.evaluateJavascript(js, null);
+    }
+
+    /** Fondo claro: la hora y la batería se ven oscuras; fondo oscuro: se ven claras. */
+    private void barrasClaras(boolean claras) {
+        WindowInsetsControllerCompat c = new WindowInsetsControllerCompat(getWindow(), raiz);
+        c.setAppearanceLightStatusBars(claras);
+    }
+
+    private void pantallaCompleta(boolean si) {
+        completa = si;
+        WindowInsetsControllerCompat c = new WindowInsetsControllerCompat(getWindow(), raiz);
+        c.setSystemBarsBehavior(WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+        if (si) c.hide(WindowInsetsCompat.Type.systemBars());
+        else c.show(WindowInsetsCompat.Type.systemBars());
+    }
+
+    /** En la oficina en grande, los 200 dp de abajo de cada lado son para la palanca y no para el gesto de «atrás». */
+    private void bordesParaJugar(boolean si) {
+        if (Build.VERSION.SDK_INT < 29) return;
+        if (!si) {
+            web.setSystemGestureExclusionRects(Collections.emptyList());
+            return;
+        }
+        float d = getResources().getDisplayMetrics().density;
+        int w = web.getWidth(), h = web.getHeight(), alto = Math.round(200 * d), ancho = Math.round(40 * d);
+        web.setSystemGestureExclusionRects(Arrays.asList(new Rect(0, h - alto, ancho, h), new Rect(w - ancho, h - alto, w, h)));
     }
 
     @Override
@@ -240,6 +335,39 @@ public class MainActivity extends ComponentActivity {
                 return;
             }
             runOnUiThread(() -> pedirArchivo(nombre, tipo, datos));
+        }
+
+        /** Colores de arriba y de fondo del diseño actual, para las barras del sistema y el próximo arranque. */
+        @JavascriptInterface
+        public void barra(int claro, String fondo, String arriba) {
+            int color;
+            try {
+                color = Color.parseColor(fondo);
+            } catch (IllegalArgumentException | NullPointerException e) {
+                return;
+            }
+            getSharedPreferences("industryart", MODE_PRIVATE).edit().putInt("fondo", color).putBoolean("claro", claro == 1).apply();
+            runOnUiThread(() -> {
+                raiz.setBackgroundColor(color);
+                barrasClaras(claro == 1);
+            });
+        }
+
+        @JavascriptInterface
+        public void completa(boolean si) {
+            runOnUiThread(() -> pantallaCompleta(si));
+        }
+
+        @JavascriptInterface
+        public void bordesLibres(boolean si) {
+            runOnUiThread(() -> bordesParaJugar(si));
+        }
+
+        /** Abre el menú de compartir del teléfono con el texto que escribió el jugador. */
+        @JavascriptInterface
+        public void compartir(String texto) {
+            Intent intent = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, texto);
+            runOnUiThread(() -> startActivity(Intent.createChooser(intent, null)));
         }
 
         @JavascriptInterface

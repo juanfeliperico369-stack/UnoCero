@@ -354,3 +354,15 @@ f69cf0db805528c54ea747ceeed0ff477009b7371031346758c35fd496310d60  dist/industry-
 99ef99a02b75dde05729c344d1d564ef3aa5904bf91cf753f1039d8692bd17b7  dist/industry-art-3.1.1.apk
 f2a4f31867a4713f6dbdb5a7732454b331141ba81aa8af9056b1ea35a1c40b59  dist/industry-art-3.1.1.html
 ```
+
+## 3.2 (25‑dic‑2026) · huellas SHA‑256
+
+```
+7b784022591a138eaad6c5eaf7e25e7c628bbb7ca54caaf5269a5f54231fa447  dist/industry-art-3.2-completo.aab
+04bc7c78b59e5151a6820a5bff6817416012fcd49d78d76010fdad4f2986b37e  dist/industry-art-3.2-completo.apk
+5f0012048f6c25f95e7692fd143fa4df79a3beb307638955a168d5d04982b2a4  dist/industry-art-3.2-completo.html
+302204f16794f826472b59c6f8d404ec72aa42f7a783a7b2e0d9e83f45e30758  dist/industry-art-3.2-completo.ipa
+67ab6a99dbd1220fc0439cfba9015402a4fe5679ddbfa4a4dea72e703d733e24  dist/industry-art-3.2.aab
+8b1a1637540484352841b9ab990decc71efa0097526bf5bafab85a62a6ee32f2  dist/industry-art-3.2.apk
+6833af5de75b8b3f510197002f815b2a7510ff7a0c9851d567818f4d921780e9  dist/industry-art-3.2.html
+```

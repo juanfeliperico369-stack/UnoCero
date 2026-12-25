@@ -1,4 +1,4 @@
-# Industry Art · 3.1
+# Industry Art · 3.2
 
 Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y sin librerías. La base es la 1.0 definitiva del autor (`definitiva-1.0/`).
 
@@ -16,6 +16,8 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 - **Documentos:** `docs/README.md`. Las versiones anteriores están en el archivo privado del autor y en la historia de esta rama.
 
 ## Historial
+
+**3.2 (25‑dic‑2026) «Pantalla»:** se comporta como aplicación en cualquier pantalla y con botones o gestos, primera imagen en 0,2 s, un 25 % menos de trabajo en la oficina, El diario de hoy, Tu opinión y página de privacidad. APK `versionCode 43`.
 
 **3.1.1 (25‑dic‑2026):** vuelve el logo original «IA» en todas partes; cada sección lleva su objeto dibujado. APK `versionCode 42`.
 

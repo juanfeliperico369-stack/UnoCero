@@ -379,3 +379,13 @@ El pedido del autor: que nada parezca hecho por una IA, detallando y sin rehacer
 - **Regla:** el contorno se dibuja irregular y con un halo de papel, para que las figuras se lean sobre cualquier fondo.
 - **Dónde está:** `build/oficio/`, `build/fuentes/`, `hechura()` en `build/ruta/armar_ruta.py` y `vPersona()` en `build/ruta/vinetas_3_0.js`.
 - **Peso:** el armado quita comentarios y espacios (`build/ligero.js`). El juego pesa 9,2 MB y se lee menos por dentro.
+
+### 13.7 Pantalla (3.2): una aplicación, no una página
+
+- **Bordes:** el juego sabe si el teléfono usa botones o gestos, dónde está la cámara y cuánto mide cada barra. Android se lo pasa por `ptaBordes()`; en iPhone y la web lo da el navegador.
+- **Movimiento:** la página está fija y solo se desplaza el contenido. No hay rebote, zoom ni menú de tecla larga. Atrás cierra la hoja, vuelve al Estudio y pregunta antes de salir.
+- **Tamaños:** probado de 280 a 3440 px de ancho, vertical y horizontal. En horizontal la oficina se reparte en tres columnas.
+- **Rendimiento, con un procesador 4 veces más lento, 3.1.1 → 3.2:** primera imagen de 1,5 s a 0,2 s; oficina, un 25 % menos de trabajo; sección quieta, de 20–25 a 3–6 ms por segundo.
+- **El diario de hoy:** un dato real y un sello por día. Son 14 y los que faltan no se pierden: premia volver, no castiga faltar.
+- **Tu opinión:** arma un texto que el jugador comparte a mano. El juego no envía nada solo.
+- **Dónde está:** `build/pantalla/`, `build/ruta/diario_3_2.js`, `MainActivity.java`. Pruebas: `build/pruebas/pantallas.js` y `aplicacion.js`.

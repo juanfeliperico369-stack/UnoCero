@@ -1,4 +1,4 @@
-# Industry Art 3.1 · Negocio, lanzamiento y comunidad
+# Industry Art 3.2 · Negocio, lanzamiento y comunidad
 
 Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 3 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
 
@@ -59,7 +59,7 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 | Fase | Fechas | Qué se hace | Se pasa a la siguiente cuando… | Estado |
 |-------|------|-----------------|-----------|-------|
 | 0 · Preparar | 26 dic – 31 ene | Cuentas de Google y Apple, AdMob, productos de compra, registro en la DNDA, prueba en 3 teléfonos | El juego corre en los 3 y una compra de prueba funciona | No completado |
-| 1 · Prueba cerrada | 1 feb – 28 feb | 12 personas durante 14 días seguidos en Google Play. Corregir lo que digan | Google habilita la producción | No completado |
+| 1 · Prueba cerrada | 1 feb – 28 feb | 25 personas inscritas para que 12 completen 14 días seguidos. Día a día en `COMUNIDAD-DESDE-CERO.md` | Google habilita la producción | No completado |
 | 2 · Página de Steam | 1 feb – 25 abr | Ficha, tráiler con las cinemáticas, lista de deseados. Inscribirse en el Next Fest de junio | 1.000 deseados o llega la fecha | No completado |
 | 3 · Android en Colombia y Latinoamérica | 1 mar – 30 abr | Salida suave: medir retención, niveles y anuncios | 20 % vuelve al día siguiente y menos de 1 % de cierres | No completado |
 | 4 · iPhone y mundo | may – jun | App Store, los demás países, demo en Steam Next Fest (14 al 21 de junio) | Fin del festival | No completado |
@@ -68,11 +68,34 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 
 **Poco conocido:**
 
-- Una cuenta personal nueva de Google Play no puede publicar de una vez. Primero necesita 12 probadores inscritos 14 días **seguidos**. Conviene conseguir 20, porque si uno se sale se puede caer la cuenta.
+- Una cuenta personal nueva de Google Play no puede publicar de una vez. Primero necesita 12 probadores inscritos 14 días **seguidos**. Conviene conseguir 25, porque quien se sale empieza de cero.
 - En Steam solo se participa **una vez** por juego en el Next Fest. No se gasta con una ficha sin tráiler.
 - Si iPhone y Android salen el mismo día, los errores llegan el doble de rápido. Por eso van separados.
 
+### Publicar en Google Play, paso a paso
+
+1. Abre la cuenta en [play.google.com/console](https://play.google.com/console) (USD 25, una sola vez) y verifica tu identidad y un teléfono Android.
+2. Crea la app: nombre «Industry Art», tipo juego, gratis. **Gratis no se puede cambiar a paga después**; el juego completo se vende adentro.
+3. Activa la firma de Google Play y sube `industry-art-3.2.aab` a **Prueba interna**. Instálala en tu teléfono.
+4. Llena la ficha con el kit: ícono, gráfico de 1024 × 500, seis capturas y los textos.
+5. Llena «Contenido de la app»:
+   - privacidad: <https://juanfeliperico369-stack.github.io/UnoCero/privacidad.html>;
+   - anuncios: sí;
+   - edad: 13 años o más;
+   - clasificación: declara el **casino simulado sin dinero real**;
+   - seguridad de los datos: identificador de publicidad y datos del equipo, por AdMob.
+6. En AdMob crea la app y un anuncio intersticial. **Bloquea la categoría de apuestas:** Google no permite anuncios de apuestas en apps con casino simulado ([regla](https://support.google.com/googleplay/android-developer/answer/9877032)).
+7. Haz la prueba cerrada con el archivo entregado, que trae anuncios de prueba. Pasa los dos identificadores de AdMob para la versión que irá a producción. **Nadie debe tocar anuncios reales «para ayudarte»:** Google lo toma como fraude y puede cerrar la cuenta.
+8. Crea los productos de `productos-para-las-tiendas.csv`. Alcanza con los 15 marcados «obligatorio».
+9. Completa los 14 días y pide el acceso a producción. La revisión suele tardar hasta 7 días.
+10. Publica primero solo en Colombia. Desde la segunda versión sube cada actualización al 20 % de la gente y, si va bien dos días, al 100 %.
+
+AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desarrollador ([ayuda](https://support.google.com/admob/answer/9363762)). La dirección actual de GitHub no deja ponerlo ahí sin un repositorio aparte; un dominio propio lo resuelve y también evita que cambien los enlaces.
+
 ## 4. Plan de comunidad
+
+**Primero, la prueba de Google con gente nueva:** `COMUNIDAD-DESDE-CERO.md`. Lo de aquí es lo que sigue después.
+
 
 **A quién le hablamos primero.** A quienes juegan simuladores de gestión en el celular, y a estudiantes de cine, música, diseño y teatro de Latinoamérica. Los segundos casi nadie los busca, y este juego habla de su oficio.
 
@@ -98,6 +121,7 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 
 | Riesgo | Qué hacer |
 |---|---|
+| La cuenta de Google rechaza la producción por poca participación | Misiones diarias, dos opiniones por persona y registro de cambios (`COMUNIDAD-DESDE-CERO.md`) |
 | Nadie lo encuentra | Empezar la comunidad en la fase 1, no en el lanzamiento |
 | La gente se va el primer día | Medir en qué nivel se van y acortar ese tramo |
 | La traducción automática molesta | Dice «beta» en el menú; se corrige por orden de uso |
@@ -110,4 +134,6 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 2. Crear en AdMob el bloque de anuncio y pasar los dos identificadores. Mientras tanto salen anuncios de prueba de Google, que no pagan.
 3. Crear los productos de compra con los nombres que trae `android/proyecto/`.
 4. Elegir por dónde recibir donaciones en la página y pasar el enlace.
-5. Conseguir 12 a 20 probadores con Android.
+5. Conseguir 25 probadores con Android, para que terminen 12.
+6. Probar en 3 teléfonos reales y abrir una vez la versión de Windows y la de Mac.
+7. Compilar la de iPhone en un Mac (`ios/`).
