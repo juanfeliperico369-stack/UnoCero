@@ -1,24 +1,29 @@
 // Industry Art · service worker de la versión web.
-// Sirve el juego desde la caché (abre al instante y sin conexión) y la actualiza en segundo plano:
-// una versión nueva subida al servidor se usa a partir de la siguiente vez que se abre.
-const CACHE = "industry-art-1.0-dbf09a1470";
+// Con conexión muestra siempre la versión publicada (red primero); sin conexión, o si la red tarda más de
+// 6 segundos, abre la copia guardada. Cada edición (carpeta) usa su propia copia y no toca la de la otra.
+const EDICION = "ia2:" + new URL(self.registration.scope).pathname + ":";
+const CACHE = EDICION + "2.0-25d3678064";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icono-192.png", "icono-512.png", "icono-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches
       .open(CACHE)
-      .then((c) => c.addAll(BASE))
+      .then((c) => c.addAll(BASE.map((u) => new Request(u, { cache: "reload" }))))
       .then(() => self.skipWaiting()),
   );
 });
 
 self.addEventListener("activate", (e) => {
   e.waitUntil(
-    caches
-      .keys()
-      .then((ks) => Promise.all(ks.filter((k) => k.startsWith("industry-art-") && k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+    (async () => {
+      const ks = await caches.keys(),
+        antes = ks.filter((k) => k.startsWith("industry-art-")); // copias de la 1.x, que se mostraban antes que la nueva
+      await Promise.all(ks.filter((k) => antes.includes(k) || (k.startsWith(EDICION) && k !== CACHE)).map((k) => caches.delete(k)));
+      await self.clients.claim();
+      // Solo al pasar de una 1.x: recarga la pestaña abierta, que todavía muestra la versión vieja
+      if (antes.length) for (const v of await self.clients.matchAll({ type: "window" })) if (v.url.startsWith(self.registration.scope)) v.navigate(v.url).catch(() => {});
+    })(),
   );
 });
 
@@ -26,19 +31,16 @@ self.addEventListener("fetch", (e) => {
   const r = e.request;
   if (r.method !== "GET" || new URL(r.url).origin !== self.location.origin) return;
   e.respondWith(
-    caches.open(CACHE).then(async (c) => {
-      const guardado = await c.match(r, { ignoreSearch: true });
-      const red = fetch(r)
-        .then((res) => {
+    (async () => {
+      const c = await caches.open(CACHE),
+        red = fetch(r, r.mode === "navigate" ? { cache: "no-cache" } : undefined).then((res) => {
           if (res && res.ok && res.type === "basic") c.put(r, res.clone());
           return res;
-        })
-        .catch(() => null);
-      if (guardado) {
-        e.waitUntil(red);
-        return guardado;
-      }
-      return (await red) || (r.mode === "navigate" && (await c.match("index.html"))) || Response.error();
-    }),
+        }),
+        guardado = await c.match(r, { ignoreSearch: true });
+      if (!guardado) return red;
+      e.waitUntil(red.catch(() => null));
+      return Promise.race([red.catch(() => guardado), new Promise((ok) => setTimeout(() => ok(guardado), 6000))]);
+    })(),
   );
 });
