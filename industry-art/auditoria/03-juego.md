@@ -27,7 +27,7 @@ Sirven para detectar roturas, no para saber si divierte. Sin errores de página 
 | Un solo medio | cine 13.920 M; videojuegos (1990) 6.850 M; teatro 1.231 M; editorial 44 M; música 6 M; series (1990) fin de partida en 2023 (partiendo de 750–1.132 M) |
 | Barato / caro | barato: 78 % de películas pierden, caja 8 M; caro: 23.050 M. **Gastar más siempre gana** |
 | Sin hacer nada, 100 años | nunca quiebra, ni en dificultad 4 |
-| Dificultad 4 jugando | quiebra en 1930–1932 y 1808 en 3 de 5 jugando desde 1925/1800; una con 2 M de capital sobrevive sin ganar |
+| Dificultad 4 jugando | con capital normal quiebran 4 de 5 (1808 y 1930–1932); una con solo 2 M de capital sobrevive sin ganar |
 
 **La Ruta** (años de juego): nivel 1 en 0,1–0,8; nivel 10 en ~1–3 jugando (~12 sin hacer nada); nivel 50 en 15–56; nivel 100 en 48–74. Hay progreso incluso sin hacer nada.
 
