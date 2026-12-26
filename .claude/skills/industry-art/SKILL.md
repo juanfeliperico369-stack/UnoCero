@@ -3,6 +3,7 @@ name: industry-art
 description: Trabajar en Industry Art (simulador de estudio creativo 1700–2300, repositorio UnoCero) - armado con pulido_1_0.py, oficina en píxeles, La Ruta, diseño vivo, cinemáticas, idiomas, planes Normal y Completo, APK y reglas del autor.
 ---
 
+> **3.2.2 (26‑dic‑2026):** se arma con `build/armar.sh` y se prueba con `build/comprobar.sh` (incluye `compras.js`). La auditoría externa deja sus notas en `auditoria/`.
 > **3.2 (25‑dic‑2026):** solo se desplaza `#app` (`build/pantalla/`, BIBLIA 13.7); la base es la 1.0 definitiva del autor (`industry-art/definitiva-1.0/`). Dos planes: Normal y `PLAN=completo`. Android con `android/proyecto/` (Gradle). El diseño por defecto es la Revista con el diseño vivo encima: no lo cambies. Nada de aspecto genérico de IA (BIBLIA 13.6). No uses la línea `src/` de otras ramas. Nada privado va a un repositorio público. Detalle: `industry-art/docs/RELEVO.md`.
 
 # Industry Art

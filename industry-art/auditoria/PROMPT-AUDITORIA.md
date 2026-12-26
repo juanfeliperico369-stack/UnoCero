@@ -18,7 +18,9 @@ Eres quien audita **Industry Art 3.2.2**, un simulador de estudio creativo (cine
 6. **Crítica cruda, sin crueldad ni halagos.** Nada de «excelente trabajo, solo faltaría…». Si algo es mediocre, di que es mediocre y por qué. Si algo es bueno, dilo también con prueba. No repartas elogios para equilibrar.
 7. **Nunca escribas llaves ni contraseñas.** Si encuentras una, di dónde está sin copiarla.
 8. Escribe en **español de Colombia, claro y para alguien que no programa**. El detalle técnico va aparte. El autor disfruta saber qué es lo que se sabe comúnmente de un tema y qué es lo poco conocido: úsalo.
-9. Si se te acaba el espacio o el tiempo, guarda lo que llevas y deja escrito en `BITACORA.md` dónde quedaste.
+9. **Se evalúa todo: nada de muestras ni de «y así sucesivamente».** Cada archivo, cada pantalla, cada mecánica, cada texto y cada idioma. No tiene que caber en una sola sesión: trabaja por partes, guarda y sube al cerrar cada una.
+10. **Lleva la cuenta en `COBERTURA.csv`** (`qué, tipo, estado, fecha, nota`), con estado *revisado*, *por encima* o *pendiente*. Créala al empezar con la lista completa: `git ls-files industry-art`, las pantallas y pestañas, los botones, las cinemáticas, las 100 páginas, los 26 acontecimientos, las 46 corrientes, las piezas de música y los 11 idiomas. **La auditoría termina cuando no quede nada pendiente.** Lo que de verdad no puedas revisar se queda ahí, con la razón.
+11. Si se te acaba el espacio, deja en `BITACORA.md` dónde quedaste y qué sigue. Quien retome, tú u otra IA, empieza por esos dos archivos y no repite lo hecho.
 
 ## Antes de opinar
 
@@ -34,7 +36,7 @@ node herramientas/textos.js index.html /tmp/ia/textos      # textos en 11 idioma
 ```
 
 3. **Juega antes de leer más código.** Como persona nueva, sin ayuda, mínimo 30 minutos o su equivalente automatizado con capturas (Playwright, 412×860, táctil). Anota minuto a minuto qué entendiste, qué no, dónde te aburriste y dónde quisiste seguir. Esa primera impresión no se repite: escríbela enseguida en `01-primera-impresion.md`.
-4. Lee el código así: `legible.html` por secciones (es el resultado completo) y `build/` por módulos (de dónde sale cada parte). El juego base es `base/industry-art-1.6.6.html` y `build/pulido_1_0.py` lo modifica. Lleva en `BITACORA.md` la lista de qué leíste entero, qué por encima y qué no.
+4. Lee el código así: `legible.html` por secciones (es el resultado completo) y `build/` por módulos (de dónde sale cada parte). El juego base es `base/industry-art-1.6.6.html` y `build/pulido_1_0.py` lo modifica. Anota cada parte en `COBERTURA.csv`.
 
 ## Qué auditar
 
@@ -60,7 +62,7 @@ Con el procesador limitado (×4 y ×6): tiempo a la primera imagen y a poder jug
 
 ### D. Textos e idiomas
 - **Español, inglés, francés y portugués:** revisión completa de ortografía, gramática, tildes, concordancia, tono y consistencia de términos. Español neutro de Colombia, para todo público.
-- **Alemán, italiano, ruso, chino, japonés, coreano y turco (beta):** todos los textos de menús, tutorial, tienda y privacidad, más una muestra al azar de 300 por idioma. Calcula el porcentaje de errores y di si cada idioma se puede publicar, publicar como beta o hay que esconderlo.
+- **Alemán, italiano, ruso, chino, japonés, coreano y turco (beta):** todos los textos, por tandas. Empieza por menús, tutorial, tienda y privacidad; sigue con la historia y los acontecimientos, y termina con el resto de la tabla. Calcula el porcentaje de errores y di si cada idioma se puede publicar, publicar como beta o hay que esconderlo.
 - Busca textos sin traducir, mezclas de idiomas, frases cortadas o que se salen, variables sin reemplazar y traducciones que cambian el sentido.
 - Entrega las correcciones en una tabla: idioma, texto actual, corrección, dónde está y gravedad.
 - Si no dominas un idioma, dilo.
@@ -87,7 +89,8 @@ Valora como lo harían un director de arte, una diseñadora de juegos y un ingen
 | `07-tiendas-derechos-mercado.md` | Parte F |
 | `08-destino.md` | La reflexión final |
 | `09-negocio.md` y `09-simulacion.csv` | Plan de negocio y simulación |
-| `BITACORA.md` | Qué revisaste, qué no, con qué método y qué te hizo dudar |
+| `COBERTURA.csv` | La lista completa de lo que se evalúa y su estado |
+| `BITACORA.md` | Qué hiciste en cada sesión, con qué método, qué te hizo dudar y qué sigue |
 
 **Cada hallazgo:**
 
@@ -132,4 +135,4 @@ Escríbela al final, cuando ya sepas todo. Con calma y sin fórmulas motivaciona
 
 ## Antes de entregar
 
-Relee tu trabajo como si quisieras desmentirlo. Repite los 5 hallazgos más graves desde cero. Quita lo que no puedas sostener. Revisa que el resumen diga lo mismo que los detalles. Guarda, sube tu rama y termina con un mensaje de 15 líneas como máximo: el veredicto, lo más grave, lo más valioso, qué hacer mañana y qué no pudiste comprobar.
+Relee tu trabajo como si quisieras desmentirlo. Repite los 5 hallazgos más graves desde cero. Quita lo que no puedas sostener. Revisa que el resumen diga lo mismo que los detalles y que `COBERTURA.csv` no tenga pendientes sin explicar. Guarda, sube tu rama y termina con un mensaje de 15 líneas como máximo: el veredicto, lo más grave, lo más valioso, qué hacer mañana y qué no pudiste comprobar.

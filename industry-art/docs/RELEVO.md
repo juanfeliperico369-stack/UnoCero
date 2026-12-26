@@ -2,7 +2,7 @@
 
 Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 
-> **LO ÚLTIMO (25‑dic, 3.2) — manda sobre todo lo de abajo:**
+> **LO ÚLTIMO (26‑dic, 3.2.2) — manda sobre todo lo de abajo:**
 > - **3.2 «Pantalla»:** `build/pantalla/` (bordes, desplazamiento, atrás, portada de carga) y `build/ruta/diario_3_2.js`. El único que se desplaza es `#app`: usa `ptaC()`, `ptaY()` y `ptaA()`, nunca `window.scrollTo`. Lo explica la BIBLIA 13.7.
 > - **Kit:** `herramientas/kit.js` (capturas, publicaciones y videos) y `herramientas/privacidad.js` (página de privacidad y productos). Vuelve a correrlos si cambia la interfaz o la política.
 > - **3.2.2:** se arma con `build/armar.sh` (la base está en `base/`) y se prueba con `build/comprobar.sh`. GitHub Actions compila la app de iPhone y abre el juego en Windows, Mac y Linux en cada subida: **lee el registro `PRUEBA_IA`**, ahí se vio el error de compras que las pruebas de navegador no veían.
