@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.2";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.2.1";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -471,7 +471,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.2-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.2.1-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)
@@ -481,7 +481,7 @@ if os.environ.get('PULIDO_KEEP') is None:
     os.remove(etapa_b0)
 # ------------------------------------------------------------------ 17. aligerar (sin comentarios ni espacios; ver ligero.js)
 import subprocess
-for f in [OUT] + ([os.path.join(WEB, 'index.html')] if WEB else []):
+for f in [] if os.environ.get('IA_LEGIBLE') else [OUT] + ([os.path.join(WEB, 'index.html')] if WEB else []):
     r = subprocess.run(['node', os.path.join(AQUI, 'ligero.js'), f], capture_output=True, text=True)
     print(r.stdout.strip() if r.returncode == 0 else 'SIN ALIGERAR (instala esbuild y pon NODE_PATH): ' + r.stderr.strip().split('\n')[-1])
 print('escrito', OUT, os.path.getsize(OUT), 'bytes')

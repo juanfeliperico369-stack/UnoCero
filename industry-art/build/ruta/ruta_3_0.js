@@ -798,6 +798,7 @@ aplicarCfg = function () {
 
 // ---------- Privacidad ----------
 const polApp = () => !!(window.AndroidBridge && AndroidBridge.anuncio);
+const polIos = () => !!(window.AndroidBridge && AndroidBridge.ios && window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.iaTienda);
 function polDat() {
   return polApp()
     ? L4(
@@ -820,6 +821,13 @@ function polTer() {
         "The free store version shows at most one ad per level, through Google AdMob, and takes payments through Google Play. AdMob may use the advertising ID, IP address and device data; where the law requires it, it asks for your consent first and you can change it in Settings. Google Play processes the payment: we never see your card. If you unlock the full game, ads disappear. We use no analytics.",
         "La version gratuite montre au maximum une annonce par niveau, via Google AdMob, et encaisse via Google Play. AdMob peut utiliser l'identifiant publicitaire, l'adresse IP et des données de l'appareil ; là où la loi l'exige, il demande d'abord ton accord, modifiable dans les Réglages. Google Play traite le paiement : nous ne voyons pas ta carte. Si tu débloques le jeu complet, les annonces disparaissent. Aucune analyse d'usage.",
         "A versão gratuita mostra no máximo um anúncio por nível, com o Google AdMob, e cobra pelo Google Play. O AdMob pode usar o identificador de publicidade, o endereço IP e dados do aparelho; onde a lei exige, ele pede permissão antes e você pode mudar em Ajustes. O Google Play processa o pagamento: nós não vemos seu cartão. Se você desbloquear o jogo completo, os anúncios somem. Não usamos análises.",
+      )
+    : polIos()
+    ? L4(
+        "La versión para iPhone y iPad no tiene anuncios ni analíticas. Las compras son opcionales y las cobra Apple con la App Store: nosotros no vemos tu tarjeta. Los enlaces a tiendas y donaciones abren páginas externas, con sus propias políticas.",
+        "The iPhone and iPad version has no ads or analytics. Purchases are optional and are charged by Apple through the App Store: we never see your card. Links to stores and donations open external pages, which have their own policies.",
+        "La version iPhone et iPad n'a ni annonces ni analyses. Les achats sont facultatifs et encaissés par Apple via l'App Store : nous ne voyons pas ta carte. Les liens vers les boutiques et les dons ouvrent des pages externes, avec leurs propres règles.",
+        "A versão para iPhone e iPad não tem anúncios nem análises. As compras são opcionais e cobradas pela Apple na App Store: nós não vemos seu cartão. Os links para lojas e doações abrem páginas externas, com suas próprias políticas.",
       )
     : L4(
         "Esta versión no tiene publicidad de terceros, analíticas ni compras dentro del juego, y no se conecta a ningún servidor. Los enlaces a tiendas y donaciones abren páginas externas, con sus propias políticas.",

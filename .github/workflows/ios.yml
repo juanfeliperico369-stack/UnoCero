@@ -34,7 +34,7 @@ jobs:
             -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tail -40
           mkdir -p "$GITHUB_WORKSPACE/salida/Payload"
           cp -R build/Build/Products/Release-iphoneos/IndustryArt.app "$GITHUB_WORKSPACE/salida/Payload/"
-          cd "$GITHUB_WORKSPACE/salida" && zip -qry industry-art-1.0.ipa Payload && rm -rf Payload
+          cd "$GITHUB_WORKSPACE/salida" && zip -qry industry-art-3.2.1.ipa Payload && rm -rf Payload
           ls -la "$GITHUB_WORKSPACE/salida"
 
       - name: Probar en el simulador
@@ -77,6 +77,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: industry-art-1.0-ios
+          name: industry-art-3.2.1-ios
           path: salida/
           if-no-files-found: warn

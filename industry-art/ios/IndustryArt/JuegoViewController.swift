@@ -64,6 +64,7 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
         guardar: function (n, t, txt) { post({ op: "guardar", n: String(n), t: String(t || ""), txt: String(txt) }); },
         guardarB64: function (n, t, b64) { post({ op: "guardarB64", n: String(n), t: String(t || ""), b64: String(b64) }); },
         imprimir: function (n, html) { post({ op: "imprimir", n: String(n), html: String(html) }); },
+        compartir: function (t) { post({ op: "compartir", txt: String(t) }); },
         barra: function (claro, fondo, arriba) { post({ op: "barra", c: String(arriba) }); }
       };
       window.addEventListener("load", function () {
@@ -85,6 +86,8 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
             if let b = d["b64"] as? String, let datos = Data(base64Encoded: b, options: .ignoreUnknownCharacters) {
                 compartir(nombre: nombre, datos: datos)
             }
+        case "compartir":
+            compartir([(d["txt"] as? String) ?? ""])
         case "imprimir":
             imprimir(nombre: nombre, html: (d["html"] as? String) ?? "")
         case "barra":
@@ -117,8 +120,11 @@ final class JuegoViewController: UIViewController, WKNavigationDelegate, WKUIDel
         compartir(archivo: u)
     }
 
-    private func compartir(archivo u: URL) {
-        let a = UIActivityViewController(activityItems: [u], applicationActivities: nil)
+    private func compartir(archivo u: URL) { compartir([u]) }
+
+    /// Abre el menú de compartir del iPhone con un archivo o con el texto que escribió el jugador.
+    private func compartir(_ cosas: [Any]) {
+        let a = UIActivityViewController(activityItems: cosas, applicationActivities: nil)
         if let p = a.popoverPresentationController {
             p.sourceView = view
             p.sourceRect = CGRect(x: view.bounds.midX, y: view.bounds.maxY - 80, width: 1, height: 1)

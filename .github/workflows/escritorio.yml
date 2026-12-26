@@ -1,0 +1,48 @@
+# Industry Art para computador: arma los paquetes, abre el juego de verdad en Windows, Mac y Linux, juega 12 semanas, guarda y vuelve a cargar.
+name: Escritorio
+
+on:
+  push:
+    paths:
+      - "industry-art/escritorio/**"
+      - ".github/workflows/escritorio.yml"
+  workflow_dispatch:
+
+jobs:
+  abrir:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { so: windows-latest, zip: win32-x64 }
+          - { so: macos-latest, zip: darwin-arm64 }
+          - { so: ubuntu-latest, zip: linux-x64 }
+    runs-on: ${{ matrix.so }}
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Armar
+        run: |
+          mkdir -p zips paquete salida
+          curl -fsSL --retry 3 -o "zips/electron-v45.8.2-${{ matrix.zip }}.zip" "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-${{ matrix.zip }}.zip"
+          PY=$(command -v python3 || command -v python)
+          "$PY" industry-art/escritorio/armar.py zips industry-art/index.html industry-art/web/icono-512.png paquete
+      - name: Abrir y jugar
+        run: |
+          mkdir app && cd app
+          case "$RUNNER_OS" in
+            Windows) powershell -NoProfile -Command "Expand-Archive -Path (Get-ChildItem ../paquete/*.zip).FullName -DestinationPath ."; E="./Industry Art/Industry Art.exe"; S=$(cygpath -w "$GITHUB_WORKSPACE/salida");;
+            macOS) ditto -x -k ../paquete/*.zip .; codesign --verify --deep "Industry Art/Industry Art.app" || echo "sin sello válido: se sella aquí igual que dice LEEME"; codesign --force --deep -s - "Industry Art/Industry Art.app"; E="./Industry Art/Industry Art.app/Contents/MacOS/Electron"; S="$GITHUB_WORKSPACE/salida";;
+            Linux) unzip -q ../paquete/*.zip; E="xvfb-run -a ./Industry Art/industry-art"; S="$GITHUB_WORKSPACE/salida";;
+          esac
+          if [ "$RUNNER_OS" = Linux ]; then xvfb-run -a "./Industry Art/industry-art" --no-sandbox "--prueba=$S"; else "$E" "--prueba=$S"; fi
+          cat "$GITHUB_WORKSPACE/salida/resultado.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: escritorio-${{ matrix.zip }}
+          path: salida/
+          retention-days: 5

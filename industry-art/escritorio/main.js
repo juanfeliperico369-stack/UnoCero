@@ -27,6 +27,9 @@ app.whenReady().then(() => {
     webPreferences: { nodeIntegration: false, contextIsolation: true, sandbox: true, webviewTag: false, devTools: false },
   });
   v.once("ready-to-show", () => v.show());
+  // Prueba automática (solo con --prueba=<carpeta>; la usa la integración continua)
+  const pr = process.argv.find((a) => a.startsWith("--prueba="));
+  if (pr) v.webContents.once("did-finish-load", () => prueba(v, pr.slice(9)));
   v.webContents.on("will-navigate", (e, u) => {
     if (!u.startsWith("file:") && !u.startsWith("blob:")) e.preventDefault();
   });
@@ -49,3 +52,23 @@ app.whenReady().then(() => {
   v.loadFile(path.join(__dirname, "index.html"));
 });
 app.on("window-all-closed", () => app.quit());
+async function prueba(v, d) {
+  const fs = require("fs"), foto = async (n) => fs.writeFileSync(path.join(d, n), (await v.webContents.capturePage()).toPNG()), ya = (ms) => new Promise((r) => setTimeout(r, ms));
+  let r;
+  try {
+    await ya(4000);
+    await foto("portada.png");
+    r = await v.webContents.executeJavaScript(`(async () => {
+      const r = { version: VERN, so: navigator.userAgent.match(/\\(([^)]*)/)[1] };
+      act("rapida"); await new Promise((x) => setTimeout(x, 1500)); r.partida = !!S; try { cx(); } catch (e) {}
+      const t = performance.now(); for (let i = 0; i < 12; i++) { act("adv", 1); try { cx(); } catch (e) {} } r.msSemana = Math.round((performance.now() - t) / 12);
+      const s = SLOTS[SLOTS.length - 1], a = S.t; r.bytes = await guardar(s); r.recarga = (await cargarSlot(s)).t === a;
+      irA(0, 0); r.errores = errLee9().map((e) => e.m); return r; })()`);
+    await ya(1500);
+    await foto("partida.png");
+  } catch (e) {
+    r = { error: String(e) };
+  }
+  fs.writeFileSync(path.join(d, "resultado.json"), JSON.stringify(r, null, 1));
+  app.exit(r.partida && r.recarga && !r.errores.length ? 0 : 1);
+}
