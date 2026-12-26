@@ -11,8 +11,10 @@
 4. Sin tensión: casi nunca se quiebra, salvo en dificultad máxima, donde no hacer nada es más seguro que jugar (H-005).
 5. El modo inglés aún muestra español (H-006).
 
+Además (sesión 2): el repositorio sigue público aunque el relevo pide lo contrario (H-017).
+
 ## Lo más valioso
-La Ruta y sus cinemáticas · la identidad visual · seis siglos y siete medios en un solo archivo sin red · guardado que aguanta basura y disco lleno · sin llaves en el historial.
+La Ruta y sus cinemáticas · la identidad visual · seis siglos y seis medios en un solo archivo sin red · guardado que aguanta basura y disco lleno · sin llaves en el historial · las partidas de la 1.0 y la 1.6.6 abren bien.
 
 ## Notas (0–10; 5 = juego normal de tienda)
 | Criterio | Nota | Por qué · para subir 2 |

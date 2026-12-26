@@ -40,4 +40,8 @@ No es asesoría legal.
 | Music Tycoon (móvil) | gratis | ~3 mil instalaciones, 3,1★ | [AppGoblin](https://appgoblin.info/apps/com.musictycoon.app) |
 | Quiet On Set (móvil) | — | 1.700+ instalaciones al mes de salir, 86 valoraciones, 3,8★ | [AppGoblin](https://appgoblin.info/apps/com.quietonsetbuild.game) |
 
-**Lectura:** hay público para «monta tu estudio», pero los éxitos son sencillos de entender. Nadie encontrado abarca siete medios y seis siglos: es tu diferencia y también tu problema de explicación.
+**Lectura:** hay público para «monta tu estudio», pero los éxitos son sencillos de entender. Nadie encontrado abarca seis medios y seis siglos: es tu diferencia y también tu problema de explicación.
+
+## Sesión 2
+- Edad y casino: ver H-018.
+- Google exige a toda app la sección de seguridad de datos y un enlace a la política de privacidad, en la consola y dentro de la app ([Google](https://support.google.com/googleplay/android-developer/answer/10144311?hl=he)).

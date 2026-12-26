@@ -20,7 +20,7 @@ El juego funciona y casi no se rompe, pero está construido **por capas**: en ve
 | 320×568 y 860×412 | sin desbordes |
 | Datos imposibles con suma correcta | H-011 |
 
-No probado: cierre a media escritura, sin sonido, importar guardados de versiones viejas y paquetes `.iapack`.
+No probado: cierre a media escritura, sin sonido, paquetes `.iapack`.
 
 ## Seguridad
 - CSP estricta (`default-src 'none'`), sin red.
@@ -50,3 +50,6 @@ El README dice «primera imagen en 0,2 s»: compatible; jugable tarda 2–3 s en
 | 150 | 159/683 | 296/1479 | 160 | 36 | 89 MB | 1,5 s | 3,4 MB |
 
 Semanas sin frenar el procesador, partida larga: 1910: 2,8 ms · 1950: 7,5 · 2000: 20 · 2050: 45 · 2100: 58 · 2130: 70. **El tiempo se va en recorrer una historia que nunca se poda.** No medido: memoria tras una hora real, batería.
+
+## Sesión 2
+Partidas de la 1.0 y la 1.6.6 abren iguales en la 3.2.2 (`build/pruebas/migra.js`; para la 1.6.6 quité la espera del service worker, que esa versión no tiene).

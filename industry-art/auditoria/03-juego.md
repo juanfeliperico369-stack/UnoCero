@@ -11,7 +11,7 @@
 | Crear obra (idea, equipo, plan) | autoría | sí | poco: demasiado | es el corazón; recortar campos |
 | Crítica y público | respuesta a tus decisiones | sí, pero frases fuera de época | sí | suma |
 | La Ruta (100 páginas) | progreso entre partidas | sí | sí | suma mucho |
-| Siete medios | una industria entera | sí; desequilibrados | medio | suma, si cada uno rinde |
+| Seis medios | una industria entera | sí; desequilibrados | medio | suma, si cada uno rinde |
 | Negocios, inversiones, TV, streaming, editorial | imperio | no auditados uno a uno | poco | candidatas a esconder |
 | Casino simulado | respiro | no probado | — | **quitar**: sube la clasificación por edad y no aporta al tema |
 | Sala LAN | competir en casa | no probada entre dos equipos | — | **sobra** para el lanzamiento: permisos, riesgo y soporte |
@@ -36,3 +36,9 @@ Los 26 acontecimientos (19 reales, 7 de ficción futura) y las 46 corrientes se 
 
 ## No comprobado
 Estados imposibles de personas (trabajar antes de nacer o después de morir), fechas de cada medio, diversión a largo plazo.
+
+## Sesión 2
+- **Protección de menores (promesa de la biblia):** probé el validador de obra nueva con un personaje de 12 años: lo bloquea tanto con género erótico como con contenido sexual alto, y no molesta en una obra normal. No recorrí secuelas, encargos ni modo rápido.
+- **59 pantallas** de las seis pestañas, partida de 2012: sin errores de consola, sin «NaN» ni «undefined», sin desbordes a lo ancho (412 px). Solo miré la parte visible de cada una.
+- **Partidas viejas:** una guardada en la 1.0 y otra en la 1.6.6 abren iguales en la 3.2.2, siguen 52 semanas y vuelven a guardar. **Aprobado.**
+- **Datos:** el submarino Turtle y los hongos luminosos está bien ([Marina de EE. UU.](https://history.navy.mil/research/histories/ship-histories/danfs/t/turtle-i.html)); la Alhambra, bien planteado porque la discusión sigue abierta ([Grünbaum](https://digital.lib.washington.edu/researchworks/items/555c0e30-9061-472c-8a52-085d16a24aff)); ver H-020.

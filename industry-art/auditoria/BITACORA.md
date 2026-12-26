@@ -14,3 +14,9 @@ Límites: jugó una IA, no una persona; teléfono simulado; no escuché audio; a
 6. Código por módulos; guardados de versiones viejas, `.iapack`, sala LAN entre dos equipos.
 7. Normas completas de privacidad, anuncios, edad y casino (Google, Apple, Steam).
 8. Teléfono real: compras, anuncios, batería, TalkBack.
+
+## Sesión 2 (26-12-2026)
+Hecho: PLAN, PREGUNTAS, README, RELEVO, ESTADO y BIBLIA leídos; 59 pantallas capturadas; guardados de 1.0 y 1.6.6; validador de edades; algunos datos con fuentes; reglas de edad de Apple.
+No se subió a GitHub: el repositorio es público y el relevo pide no subir documentos allí (H-017). Falta la decisión del autor.
+Corrección a la sesión 1: son seis medios, no siete.
+Falta: los puntos 2, 4 (cinemáticas, música, ventanas internas), 5, 6 (.iapack, LAN), 7 (Google y Steam: azar y anuncios) y 8 de la lista anterior; los documentos restantes; las 100 páginas; la mayoría de los datos con fuente.

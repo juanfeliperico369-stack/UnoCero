@@ -1,5 +1,5 @@
 qué,tipo,estado,fecha,nota
-README.md,archivo,revisado,2026-12-26,
+README.md,archivo,revisado,2026-12-26,Sesión 2
 android/ParcheManifiesto.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -135,7 +135,7 @@ build/pruebas/botrun.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pruebas/cine.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pruebas/compras.js,archivo,por encima,2026-12-26,
 build/pruebas/fuzz_w.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/pruebas/migra.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/migra.js,archivo,revisado,2026-12-26,Sesión 2
 build/pruebas/musica.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pruebas/pantallas.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pruebas/qa_bot_r.js,archivo,por encima,2026-12-26,
@@ -174,19 +174,19 @@ dist/industry-art-3.2.2.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
 dist/industry-art-3.2.2.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
 dist/industry-art-3.2.2.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
 dist/industry-art-3.2.2.ipa,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/BIBLIA.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/BIBLIA.md,archivo,revisado,2026-12-26,Sesión 2
 docs/COMUNIDAD-DESDE-CERO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
 docs/DERECHOS_DE_AUTOR.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/ESTADO-Y-VALORACION-2026-12-22.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/ESTADO-Y-VALORACION-2026-12-22.md,archivo,revisado,2026-12-26,Sesión 2
 docs/HISTORIA.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
 docs/MERCADO_Y_FUTURO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
 docs/NEGOCIO-LANZAMIENTO-COMUNIDAD.md,archivo,por encima,2026-12-26,
 docs/PATENTES.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/PLAN.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/PREGUNTAS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/PLAN.md,archivo,revisado,2026-12-26,Sesión 2
+docs/PREGUNTAS.md,archivo,revisado,2026-12-26,Sesión 2
 docs/README.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
 docs/RECLAMO_DE_DERECHOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/RELEVO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/RELEVO.md,archivo,revisado,2026-12-26,Sesión 2
 docs/TEXTOS-LISTOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
 escritorio/LEEME.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 escritorio/armar.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -242,7 +242,7 @@ Acontecimiento: 2155 | concierto,acontecimiento,por encima,2026-12-26,Leído; si
 Acontecimiento: 2204 | mar,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Acontecimiento: 2250 | ojo,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Acontecimiento: 2300 | firma,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
-Corriente: 1700 Barroco,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1700 Barroco,corriente,revisado,2026-12-26,Contrastado con fuente
 Corriente: 1730 Rococó,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1765 Estampa de Edo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1785 Neoclásico,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
@@ -254,7 +254,7 @@ Corriente: 1861 Artes y Oficios,corriente,por encima,2026-12-26,Leído; sin fuen
 Corriente: 1874 Impresionismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1889 Cartel de bulevar,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1900 Art Nouveau,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
-Corriente: 1910 Calavera de imprenta,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1910 Calavera de imprenta,corriente,revisado,2026-12-26,Contrastado con fuente
 Corriente: 1917 De Stijl,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1920 Bauhaus,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 1923 Constructivismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
@@ -281,13 +281,13 @@ Corriente: 2013 Diseño plano,corriente,por encima,2026-12-26,Leído; sin fuente
 Corriente: 2018 Arte generativo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 2024 Nuevo brutalismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 2040 Códice nuevo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
-Corriente: 2065 Biolumen,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2065 Biolumen,corriente,revisado,2026-12-26,Contrastado con fuente
 Corriente: 2095 Escritura de nudos,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 2120 Grieta de oro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 2155 Trazo desde el aire,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
-Corriente: 2190 Celosía infinita,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2190 Celosía infinita,corriente,revisado,2026-12-26,Contrastado con fuente
 Corriente: 2235 Disco de oro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
-Corriente: 2275 La primera firma,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2275 La primera firma,corriente,revisado,2026-12-26,Contrastado con fuente
 Página de La Ruta 1,página,pendiente,,Falta: sesión 1 sin tiempo
 Página de La Ruta 2,página,pendiente,,Falta: sesión 1 sin tiempo
 Página de La Ruta 3,página,pendiente,,Falta: sesión 1 sin tiempo
@@ -402,13 +402,13 @@ Idioma tr,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 
 Pantalla: Portada,pantalla,por encima,2026-12-26,
 Pantalla: Nueva partida (5 pasos),pantalla,por encima,2026-12-26,
 Pantalla: Tutorial,pantalla,por encima,2026-12-26,
-"Pantalla: Estudio (Inicio, Metas, Editor)",pantalla,por encima,2026-12-26,
+"Pantalla: Estudio (Inicio, Metas, Editor)",pantalla,por encima,2026-12-26,"Capturada cada subpestaña; solo lo visible, sin probar cada botón"
 Pantalla: Obras: nueva obra,pantalla,pendiente,,Falta: sesión 1 sin tiempo
 Pantalla: Obras: producción y estreno,pantalla,pendiente,,Falta: sesión 1 sin tiempo
-Pantalla: Talento,pantalla,por encima,2026-12-26,
-Pantalla: Mundo,pantalla,pendiente,,Falta: sesión 1 sin tiempo
-Pantalla: Negocio,pantalla,pendiente,,Falta: sesión 1 sin tiempo
-Pantalla: Salón,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Talento,pantalla,por encima,2026-12-26,"Capturada cada subpestaña; solo lo visible, sin probar cada botón"
+Pantalla: Mundo,pantalla,por encima,2026-12-26,"Capturada cada subpestaña; solo lo visible, sin probar cada botón"
+Pantalla: Negocio,pantalla,por encima,2026-12-26,"Capturada cada subpestaña; solo lo visible, sin probar cada botón"
+Pantalla: Salón,pantalla,por encima,2026-12-26,"Capturada cada subpestaña; solo lo visible, sin probar cada botón"
 Pantalla: La Ruta,pantalla,pendiente,,Falta: sesión 1 sin tiempo
 Pantalla: Ajustes,pantalla,pendiente,,Falta: sesión 1 sin tiempo
 Pantalla: Tienda y compras,pantalla,pendiente,,Falta: sesión 1 sin tiempo

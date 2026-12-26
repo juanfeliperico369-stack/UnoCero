@@ -144,3 +144,53 @@ Certeza: comprobado
 Dónde: `build/ruta/corrientes.txt`, ficha 13
 Qué pasa y qué debería pasar: Posada grabó la «Calavera Garbancera» (c. 1912); el nombre «Catrina» es posterior ([PBS](https://www.pbs.org/newshour/arts/how-la-catrina-became-the-iconic-symbol-for-the-day-of-the-dead)).
 Cómo lo arreglarías y cuánto trabajo pide: minutos.
+
+---
+
+## Añadidos en la sesión 2 (26-12-2026)
+
+Por gravedad van así: H-017 (grave) junto a H-002; H-018 (media) junto a H-007; H-019 a H-021 (leves) al final.
+
+### H-017 · El repositorio sigue público, contra lo que pide el propio relevo
+Gravedad: grave
+Tipo: derechos
+Certeza: comprobado (API de GitHub, 26-12)
+Dónde: repositorio UnoCero; `docs/RELEVO.md` y `docs/PLAN.md` («Mudar todo a un repositorio privado», en proceso)
+Cómo repetirlo: abrir el repositorio sin iniciar sesión.
+Qué pasa y qué debería pasar: código, plan de negocio, documentos de derechos y la sesión 1 de esta auditoría se pueden leer. El relevo dice que lo único público debe ser el juego.
+A quién afecta y cuánto: al autor: copia del trabajo y exposición de H-008 y H-015.
+Cómo lo arreglarías y cuánto trabajo pide: poner UnoCero en privado y publicar el juego desde otro repositorio público (ojo: GitHub Pages desde un repositorio privado exige plan de pago). Una hora. Las copias que alguien haya hecho no se pueden recuperar.
+
+### H-018 · El casino puede subir la edad hasta 18+
+Gravedad: media
+Tipo: tienda
+Certeza: probable (reglas leídas; la nota final la da el cuestionario)
+Dónde: Negocio › Casino; la privacidad declara 13+
+Qué pasa y qué debería pasar: en Apple, el juego de azar simulado infrecuente cabe en 13+ y el frecuente va a 18+ ([Apple](https://developer.apple.com/help/app-store-connect/reference/age-ratings)); en Australia cualquier azar simulado se muestra como R 18+ ([App Store AU](https://apps.apple.com/au/ipad/story/id1825160725)). No leí la regla equivalente de Google para azar simulado.
+A quién afecta y cuánto: alcance en tiendas.
+Cómo lo arreglarías y cuánto trabajo pide: quitar el casino del móvil. 1 día.
+
+### H-019 · El aviso de «Página» tapa botones en todas las pantallas
+Gravedad: leve
+Tipo: arte
+Certeza: comprobado (59 capturas)
+Dónde: `rtPildora()`, botón flotante `#rtpil`
+Qué pasa y qué debería pasar: mientras haya una página sin abrir, flota sobre el contenido y tapa botones. Debería ir en la cabecera o apartarse al desplazar.
+Cómo lo arreglarías y cuánto trabajo pide: horas.
+
+### H-020 · Dos datos de «corrientes» quedaron cortos
+Gravedad: leve
+Tipo: texto
+Certeza: comprobado con fuentes
+Dónde: `build/ruta/corrientes.txt`, 1700 y 2275
+Qué pasa y qué debería pasar: 1700 da por cierto que «Barroco» viene de la perla portuguesa; hay otra teoría, la del silogismo *baroco* ([Wikipedia](https://en.wikipedia.org/wiki/Baroque)). 2275 dice manos de «más de 39.000 años»; en enero de 2026 se publicó una de al menos 67.800 ([National Geographic](https://www.nationalgeographic.com/history/article/worlds-oldest-rock-art-indonesia-hand-stencil)). No es falso, pero está viejo.
+Cómo lo arreglarías y cuánto trabajo pide: minutos.
+
+### H-021 · La biblia y el relevo describen otro juego
+Gravedad: leve
+Tipo: texto
+Certeza: comprobado
+Dónde: `docs/BIBLIA.md` §2 y §8, `docs/RELEVO.md` §1
+Qué pasa y qué debería pasar: la biblia dice «sin anuncios, sin compras», cuatro idiomas, ocho estudios rivales y que respeta la letra del sistema (hoy: anuncios y compras, 11 idiomas, 20 rivales y `setTextZoom(100)`). El relevo manda a una rama vieja más abajo del aviso nuevo.
+A quién afecta y cuánto: a quien continúe el trabajo, persona o IA.
+Cómo lo arreglarías y cuánto trabajo pide: 1 día.
