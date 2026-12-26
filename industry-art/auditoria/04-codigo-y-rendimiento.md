@@ -53,3 +53,10 @@ Semanas sin frenar el procesador, partida larga: 1910: 2,8 ms · 1950: 7,5 · 20
 
 ## Sesión 2
 Partidas de la 1.0 y la 1.6.6 abren iguales en la 3.2.2 (`build/pruebas/migra.js`; para la 1.6.6 quité la espera del service worker, que esa versión no tiene).
+
+## Sesión 3
+- `build/comprobar.sh` sobre una copia: todo pasa (492 acciones sin errores, compras, partidas es/en/fr/pt, 13 tamaños de pantalla). La prueba de cine avisa de una capa que sigue 700 ms después en tres escenas; repetidas a mano, las tres se cierran.
+- El juego dentro del APK y del IPA es idéntico al HTML publicado. No hay archivos de llaves dentro de los paquetes.
+- APK normal: pide ID de publicidad, facturación e internet; el completo, solo internet y difusión local. Firmados, no depurables, con copia de seguridad activada. Identificadores de anuncios: de prueba (H-024).
+- **Corrige la sesión 1:** «nombres maliciosos en partidas: no se ejecutaron» sigue siendo cierto, pero en paquetes y sala LAN sí hay ejecución (H-022).
+- Música: 41 mediciones, sin errores ni piezas mudas; volumen medio entre −22,6 y −19,9 dB; picos (H-031).

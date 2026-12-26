@@ -42,3 +42,7 @@ Estados imposibles de personas (trabajar antes de nacer o después de morir), fe
 - **59 pantallas** de las seis pestañas, partida de 2012: sin errores de consola, sin «NaN» ni «undefined», sin desbordes a lo ancho (412 px). Solo miré la parte visible de cada una.
 - **Partidas viejas:** una guardada en la 1.0 y otra en la 1.6.6 abren iguales en la 3.2.2, siguen 52 semanas y vuelven a guardar. **Aprobado.**
 - **Datos:** el submarino Turtle y los hongos luminosos está bien ([Marina de EE. UU.](https://history.navy.mil/research/histories/ship-histories/danfs/t/turtle-i.html)); la Alhambra, bien planteado porque la discusión sigue abierta ([Grünbaum](https://digital.lib.washington.edu/researchworks/items/555c0e30-9061-472c-8a52-085d16a24aff)); ver H-020.
+
+## Sesión 3
+- Leídas las 100 páginas de La Ruta: buena calidad literaria (opinión). No verifiqué dato por dato. Las páginas 75–76 tratan la IA mientras el juego usa traducción automática: conviene declararlo (opinión).
+- Sala LAN probada entre dos equipos simulados: PIN malo se rechaza y avisa; PIN bueno conecta; mensajes cifrados; al salir desaparece. El aviso del invitado se queda en «Conectando…» ya conectado. Problemas: H-022 y H-028.

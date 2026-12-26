@@ -40,3 +40,6 @@ No incluye tus horas. Todos los volúmenes y conversiones son **suposiciones mí
 | 4 | Lanzar en Android e itch.io, en español | 0 | 1.000 instalaciones y 20 % de retorno al día 1 en 2 meses | <300 instalaciones tras 3 meses de difundir |
 | 5 | Steam | 100 | 2.000 en lista de deseados antes de salir | <500: no salgas aún |
 | 6 | iPhone | 99/año + Mac | Android cubre el costo | si no, no lo hagas |
+
+## Sesión 3
+`docs/MERCADO_Y_FUTURO.md` (USD 14,99; 4.839 / 37.502 / 249.614 a 36 meses) quedó superado por `docs/NEGOCIO-LANZAMIENTO-COMUNIDAD.md`. Conviene borrar o marcar el viejo. `docs/PATENTES.md` no recomienda patentar. La prueba de `herramientas/simulacion.py` corre si se le da un archivo de salida.

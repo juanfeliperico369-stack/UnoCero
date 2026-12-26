@@ -20,3 +20,14 @@ Hecho: PLAN, PREGUNTAS, README, RELEVO, ESTADO y BIBLIA leídos; 59 pantallas ca
 No se subió a GitHub: el repositorio es público y el relevo pide no subir documentos allí (H-017). Falta la decisión del autor.
 Corrección a la sesión 1: son seis medios, no siete.
 Falta: los puntos 2, 4 (cinemáticas, música, ventanas internas), 5, 6 (.iapack, LAN), 7 (Google y Steam: azar y anuncios) y 8 de la lista anterior; los documentos restantes; las 100 páginas; la mayoría de los datos con fuente.
+
+## Sesión 3 (26-12-2026)
+Hecho: documentos de derechos, patentes, mercado, comunidad (en parte), textos de tienda y las 100 páginas; pruebas del proyecto; APK e iconos; huellas y firmas; sala LAN entre dos equipos simulados; paquetes `.iapack`; recuento de traducciones; medición de música; investigación de tiendas. H-022 a H-031.
+
+## Lo que falta de verdad
+- Leer a fondo el código fuente del armado (`build/`: pulido, vida, temas, oficina, ruta, música) y los archivos de Android, iOS y escritorio que siguen «pendiente».
+- Idiomas cadena por cadena con hablantes.
+- Cinemáticas una por una; oír la música.
+- Estados imposibles de personas y fechas; verificar cada acontecimiento, corriente y página con fuente.
+- Teléfono real Android e iPhone: compras, anuncios, batería, TalkBack.
+- Reglas sin verificar (ver 07) y búsqueda de la marca «Industry Art».

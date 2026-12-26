@@ -45,3 +45,25 @@ No es asesoría legal.
 ## Sesión 2
 - Edad y casino: ver H-018.
 - Google exige a toda app la sección de seguridad de datos y un enlace a la política de privacidad, en la consola y dentro de la app ([Google](https://support.google.com/googleplay/android-developer/answer/10144311?hl=he)).
+
+## Sesión 3: investigación ampliada
+Corrige lo que las sesiones 1 y 2 dejaron sin leer sobre casino.
+
+| Tema | Regla | Fuente |
+|---|---|---|
+| Europa (PEGI) | un juego nuevo que simula juegos de casino queda en 18 | [PEGI](https://www.pegi.info/what-do-the-labels-mean) |
+| Australia | azar simulado interactivo: mínimo R18+; la ambientación sin interacción no cuenta | [Gobierno](https://minister.infrastructure.gov.au/rowland/media-release/new-mandatory-minimum-classifications-gambling-games-content) |
+| Corea | azar simulado: mayores de 19 y certificado GRAC | [Google](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) |
+| Verificación de desarrollador Android | rige desde el 30-9-2026 en Brasil, Indonesia, Singapur y Tailandia; global en 2027 | [Android](https://developer.android.com/developer-verification) |
+| Apple | compilar con SDK de iOS 26 (tu IPA cumple) | [Apple](https://developer.apple.com/news/upcoming-requirements/?id=02032026a) |
+| Apple en la UE | declararse comerciante; se publican tus datos de contacto | [Apple](https://developer.apple.com/news/upcoming-requirements/?id=02172025a) |
+| Steam | precio base mínimo USD 0,99 | [Steam](https://partner.steamgames.com/doc/store/pricing) |
+| Steam | no admite publicidad | [Steam](https://partner.steamgames.com/doc/marketing/advertising) |
+| Steam, Alemania | sin encuesta de contenido no se muestra | [Steam](https://partner.steamgames.com/doc/gettingstarted/contentsurvey/germany) |
+| Steam, IA | la traducción automática probablemente se debe declarar (fuentes de terceros) | — |
+
+**Decisión:** dejar el casino como ambientación sin apuestas, o aceptar 18+ en varios países. Recomiendo lo primero. Con la prueba cerrada de Google (12 personas, 14 días), planea al menos 3 semanas.
+
+**Sin verificar:** texto vigente de Google sobre seguridad de datos, publicidad y pagos para aportes; guías 3.1.1 y 4.2 de Apple; reglas de China; precios y conversión de 2026. Lo de licencias CC BY-SA sobre textos traducidos es análisis sin fuente: riesgo bajo, consultar.
+
+**Datos históricos** (además de H-016 y H-020): la [mano de Sulawesi](https://www.nature.com/articles/s41586-025-09968-y) es de al menos 67.800 años; la audiencia lunar de 600 millones es una estimación (EE. UU. calculó [650](https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d29)); el dato del Turtle está bien.

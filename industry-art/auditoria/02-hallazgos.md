@@ -194,3 +194,102 @@ Dónde: `docs/BIBLIA.md` §2 y §8, `docs/RELEVO.md` §1
 Qué pasa y qué debería pasar: la biblia dice «sin anuncios, sin compras», cuatro idiomas, ocho estudios rivales y que respeta la letra del sistema (hoy: anuncios y compras, 11 idiomas, 20 rivales y `setTextZoom(100)`). El relevo manda a una rama vieja más abajo del aviso nuevo.
 A quién afecta y cuánto: a quien continúe el trabajo, persona o IA.
 Cómo lo arreglarías y cuánto trabajo pide: 1 día.
+
+---
+
+## Añadidos en la sesión 3 (26-12-2026)
+
+Por gravedad, **H-022 y H-023 van de primeros en toda la auditoría**.
+
+### H-022 · Un archivo o un jugador de la sala puede meter código en el juego
+Gravedad: grave
+Tipo: seguridad
+Certeza: comprobado (con código de prueba inofensivo, en una copia; LAN con dos equipos simulados)
+Dónde: importación de paquetes `.iapack` y tarjetas de la sala LAN
+Qué pasa y qué debería pasar: un dato ajeno se pinta en pantalla sin limpiar. Con un paquete preparado, o con un participante que tenga el PIN de la sala, se ejecuta código en el equipo de la víctima, que puede leer y cambiar las partidas y, en Android, llamar las funciones nativas del juego. Nunca debería ejecutarse.
+A quién afecta y cuánto: a quien importe paquetes de desconocidos o abra una sala y comparta el PIN.
+Cómo lo arreglarías y cuánto trabajo pide: pasar esos datos por la misma función de limpieza que ya usan los demás y validar los tipos al importar. Horas. Como el repositorio es público, **el campo exacto y la receta no se publican aquí**; se entregan al autor en privado.
+
+### H-023 · Los documentos dicen que la llave con la que se firma todo se perdió
+Gravedad: grave
+Tipo: otro
+Certeza: comprobado (firma de los APK/AAB) · cuál dato es el correcto: no comprobable
+Dónde: `docs/DERECHOS_DE_AUTOR.md` y `docs/RELEVO.md`
+Cómo repetirlo: `apksigner verify --print-certs dist/industry-art-3.2.2.apk` y comparar con los dos documentos.
+Qué pasa y qué debería pasar: la 1.0 y la 3.2.2 están firmadas con el certificado que empieza por `FC:F2:B8:2F`. Los documentos dicen en un sitio que esa llave se perdió y que la vigente empieza por `4B:BB:E3:83`, y en otro que se firme con `FC:F2`. Debe haber un solo dato, el verdadero.
+A quién afecta y cuánto: al autor: sin la llave correcta no se puede actualizar la app instalada ni probar que es suya.
+Cómo lo arreglarías y cuánto trabajo pide: hoy mismo: firmar un archivo de prueba con la llave que tengas, comparar la huella, guardar dos copias fuera del repositorio y corregir los documentos. 1 hora.
+
+### H-024 · El APK con anuncios lleva los identificadores de prueba de AdMob
+Gravedad: media
+Tipo: tienda
+Certeza: comprobado (dentro del APK)
+Dónde: `android/proyecto/app/build.gradle`; APK normal 3.2.2
+Qué pasa y qué debería pasar: sin `publicidad.properties` se usan los de prueba de Google. Así se publica y no entra un peso.
+A quién afecta y cuánto: al ingreso por anuncios.
+Cómo lo arreglarías y cuánto trabajo pide: crear los identificadores propios, reconstruir y comprobar. 1 hora. No usar los reales para probar tocando anuncios.
+
+### H-025 · En los idiomas beta se pierde el nombre del estudio y faltan miles de líneas
+Gravedad: media
+Tipo: texto
+Certeza: comprobado (recuento automático) · efecto de las líneas vacías en pantalla: sospecha
+Dónde: `build/idiomas/*.txt`
+Qué pasa y qué debería pasar: de 20.094 líneas están vacías: de 2.552, it 2.624, ru 1.156, zh 2.507, ja 2.473, ko 3.826, tr 1.833. El juego dice que lo que falta sale en inglés; no comprobé si todas las vacías son a propósito. Además se pierde el marcador del nombre del estudio `{est}` (de 2, it 5, ru 5, zh 5, ja 2, ko 2, tr 5 líneas; en italiano sale literal «{st}») y hay frases sin sentido (el chino convierte «está en cada esquina» en «cada minuto y segundo»).
+A quién afecta y cuánto: a quien juegue en esos idiomas.
+Cómo lo arreglarías y cuánto trabajo pide: ocultarlos hasta revisarlos. Minutos. Corregirlos de verdad: semanas y hablantes.
+
+### H-026 · Los documentos de derechos describen la versión 1.0 y otro logo
+Gravedad: media
+Tipo: derechos
+Certeza: comprobado
+Dónde: `docs/DERECHOS_DE_AUTOR.md`, `docs/RECLAMO_DE_DERECHOS.md`
+Qué pasa y qué debería pasar: la declaración habla de la 1.0, cuatro idiomas, otra tipografía y cuatro piezas musicales. Describe como logo un ensō; lo que se entrega (Android, web, iOS) es una claqueta «IA». La orden de extracción apunta a `assets/public/index.html` y el APK actual usa `assets/index.html`. Las huellas SHA-256 de los archivos **sí coinciden**.
+A quién afecta y cuánto: a un registro o reclamo: un documento desactualizado debilita la prueba.
+Cómo lo arreglarías y cuánto trabajo pide: decidir el logo y actualizar. 1 día. Aparte (opinión): «IA» se lee en español como «inteligencia artificial».
+
+### H-027 · El texto de tienda promete cosas con matices que no dice
+Gravedad: media
+Tipo: tienda
+Certeza: probable
+Dónde: `docs/TEXTOS-LISTOS.md`
+Qué pasa y qué debería pasar: anuncia «sin internet» en una versión con anuncios, y jugar con amigos por Wi‑Fi, que en iPhone no existe como sala nativa. Menciona el casino simulado, que pesa en la clasificación (H-018).
+A quién afecta y cuánto: reseñas malas o rechazo.
+Cómo lo arreglarías y cuánto trabajo pide: un texto por tienda. Horas.
+
+### H-028 · Un dato mal formado de la sala rompe la pantalla del anfitrión
+Gravedad: leve
+Tipo: error
+Certeza: comprobado (simulación)
+Dónde: tarjetas de la sala LAN
+Qué pasa y qué debería pasar: el juego supone la forma del dato y da error al pintar. Debería descartarlo.
+A quién afecta y cuánto: a quien abra sala.
+Cómo lo arreglarías y cuánto trabajo pide: validar antes de usar. Horas.
+
+### H-029 · Android abre cualquier tipo de enlace fuera del juego sin exigir un toque
+Gravedad: leve
+Tipo: seguridad
+Certeza: sospecha (leído, no explotado por separado)
+Dónde: `MainActivity.java`
+Qué pasa y qué debería pasar: combinado con H-022 amplía el daño. Debería permitir solo `https` y `mailto` tras un toque.
+A quién afecta y cuánto: usuarios de Android.
+Cómo lo arreglarías y cuánto trabajo pide: horas.
+
+### H-030 · El paquete de iPhone no trae manifiesto de privacidad
+Gravedad: leve
+Tipo: tienda
+Certeza: sospecha
+Dónde: IPA 3.2.2
+Qué pasa y qué debería pasar: no hay `PrivacyInfo.xcprivacy` ni texto de permiso de red local. Apple pide declarar ciertas API ([Apple](https://developer.apple.com/news/upcoming-requirements/?id=02032026a)); no comprobé que el juego use alguna.
+A quién afecta y cuánto: al envío a App Store.
+Cómo lo arreglarías y cuánto trabajo pide: revisar en el Mac antes de enviar. Horas.
+
+### H-031 · Siete piezas de música pasan del tope de volumen
+Gravedad: leve
+Tipo: error
+Certeza: sospecha (medido sin oírlo)
+Dónde: música generada: Salon, Nocturne, Minuet in G, Gymnopédie, The Stain, The Blank, Ink
+Qué pasa y qué debería pasar: el pico supera 1 (el peor, 1,51 en Minuet). Si no hay limitador después, distorsiona.
+A quién afecta y cuánto: a quien juegue con música.
+Cómo lo arreglarías y cuánto trabajo pide: oírlas con audífonos y bajar la ganancia. Horas.
+
+Se suma a **H-015** (líneas LAN sin tope): releído el código, el texto se lee completo antes de medirlo.

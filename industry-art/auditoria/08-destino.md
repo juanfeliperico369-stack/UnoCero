@@ -28,3 +28,6 @@
 **9. Visión:** que cualquiera sienta de dónde vienen las historias que consume. **Propósito:** convertir la historia de las industrias creativas en algo que se juega.
 
 **10. Carta.** OneZero: construiste una cantidad enorme de cosas, y ese es el problema. El juego no necesita más; necesita que lo que promete sea cierto: que 1925 se sienta como 1925, que perder sea posible, que en el año 150 siga andando. Antes de publicarlo en once idiomas, hazlo excelente en uno. Siéntate junto a alguien que no te conozca, ponle el teléfono en la mano y no digas nada. Ahí está tu hoja de ruta.
+
+## Sesión 3
+El juicio no cambia: seguir, achicando. Cambia el orden: antes de cualquier función, H-022 y H-023.

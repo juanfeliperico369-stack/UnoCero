@@ -4,25 +4,25 @@ android/ParcheManifiesto.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-hdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-mdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xxhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xxxhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/app/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/app/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/res/values-v31/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/app/res/values/colors.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -33,28 +33,28 @@ android/armar.sh,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/empaquetar.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/plantilla/industry-art-base.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/proyecto/.gitignore,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/build.gradle,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/build.gradle,archivo,por encima,2026-12-26,Sesión 3: datos clave
 android/proyecto/app/reglas.pro,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/proyecto/app/src/completo/java/com/onezero/industryart/Tienda.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/AndroidManifest.xml,archivo,por encima,2026-12-26,Sesión 3: datos clave
 android/proyecto/app/src/main/java/com/onezero/industryart/MainActivity.java,archivo,por encima,2026-12-26,
 android/proyecto/app/src/main/java/com/onezero/industryart/RedLocal.java,archivo,por encima,2026-12-26,
 android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
+android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
+android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
+android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
+android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
-android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
+android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,por encima,2026-12-26,Sesión 3: iconos vistos
 android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/proyecto/app/src/main/res/values-night/colors.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 android/proyecto/app/src/main/res/values-night/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -81,12 +81,12 @@ build/fuentes/asap-latin-ext-wght-normal.woff2,archivo,pendiente,,Falta: sesión
 build/fuentes/asap-latin-wght-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/fuentes/chivo-mono-latin-wght-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/fuentes/grenze-gotisch-latin-700-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/alegreya.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/asap.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/chivo-mono.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/grenze-gotisch.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/londrina-solid.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/fuentes/licencias/mansalva.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/alegreya.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
+build/fuentes/licencias/asap.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
+build/fuentes/licencias/chivo-mono.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
+build/fuentes/licencias/grenze-gotisch.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
+build/fuentes/licencias/londrina-solid.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
+build/fuentes/licencias/mansalva.txt,archivo,revisado,2026-12-26,Sesión 3: licencia OFL presente
 build/fuentes/londrina-solid-latin-900-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/fuentes/mansalva-corta-400-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/generar_iconos.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -97,8 +97,8 @@ build/idiomas/canon_ko.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/canon_ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/canon_tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/canon_zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/claves.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/de.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/claves.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/de.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
 build/idiomas/diccionarios.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/glosario.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/historia_de.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -109,12 +109,12 @@ build/idiomas/historia_ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/historia_tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/historia_zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/idiomas/idiomas_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/it.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/ja.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/ko.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/idiomas/zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/it.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/ja.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/ko.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/ru.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/tr.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
+build/idiomas/zh.txt,archivo,por encima,2026-12-26,Sesión 3: recuento automático
 build/ligero.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/musica/musica_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/oficina/ofi.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -130,14 +130,14 @@ build/oficio/oficio.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pantalla/carga.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pantalla/pantalla.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pantalla/pantalla.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/pruebas/aplicacion.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/aplicacion.js,archivo,por encima,2026-12-26,Sesión 3: ejecutada
 build/pruebas/botrun.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/pruebas/cine.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/pruebas/compras.js,archivo,por encima,2026-12-26,
+build/pruebas/cine.js,archivo,por encima,2026-12-26,Sesión 3: ejecutada
+build/pruebas/compras.js,archivo,por encima,2026-12-26,Sesión 3: ejecutada
 build/pruebas/fuzz_w.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pruebas/migra.js,archivo,revisado,2026-12-26,Sesión 2
-build/pruebas/musica.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-build/pruebas/pantallas.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/musica.js,archivo,por encima,2026-12-26,Sesión 3: ejecutada
+build/pruebas/pantallas.js,archivo,por encima,2026-12-26,Sesión 3: ejecutada
 build/pruebas/qa_bot_r.js,archivo,por encima,2026-12-26,
 build/pruebas/tofi.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/pulido_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -162,35 +162,35 @@ build/temas_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/verificar_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/vida_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 build/vida_2_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
-definitiva-1.0/industry-art-1.0-web.zip,archivo,pendiente,,Falta: sesión 1 sin tiempo
-definitiva-1.0/industry-art-1.0.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
-definitiva-1.0/industry-art-1.0.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
-definitiva-1.0/industry-art-1.0.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
-definitiva-1.0/industry-art-1.0.ipa,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2-completo.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2-completo.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2-completo.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
-dist/industry-art-3.2.2.ipa,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0-web.zip,archivo,por encima,2026-12-26,Sesión 3: huellas y firma
+definitiva-1.0/industry-art-1.0.aab,archivo,por encima,2026-12-26,Sesión 3: huellas y firma
+definitiva-1.0/industry-art-1.0.apk,archivo,por encima,2026-12-26,Sesión 3: huellas y firma
+definitiva-1.0/industry-art-1.0.html,archivo,por encima,2026-12-26,Sesión 3: huellas y firma
+definitiva-1.0/industry-art-1.0.ipa,archivo,por encima,2026-12-26,Sesión 3: huellas y firma
+dist/industry-art-3.2.2-completo.aab,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2-completo.apk,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2-completo.html,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2.aab,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2.apk,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2.html,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
+dist/industry-art-3.2.2.ipa,archivo,por encima,2026-12-26,"Sesión 3: huellas, firma o contenido; sin teléfono real"
 docs/BIBLIA.md,archivo,revisado,2026-12-26,Sesión 2
-docs/COMUNIDAD-DESDE-CERO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/DERECHOS_DE_AUTOR.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/COMUNIDAD-DESDE-CERO.md,archivo,por encima,2026-12-26,Sesión 3: leído en su mayor parte o parcialmente
+docs/DERECHOS_DE_AUTOR.md,archivo,revisado,2026-12-26,Sesión 3: leído
 docs/ESTADO-Y-VALORACION-2026-12-22.md,archivo,revisado,2026-12-26,Sesión 2
-docs/HISTORIA.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/MERCADO_Y_FUTURO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/HISTORIA.md,archivo,revisado,2026-12-26,Sesión 3: leído
+docs/MERCADO_Y_FUTURO.md,archivo,por encima,2026-12-26,Sesión 3: leído en su mayor parte o parcialmente
 docs/NEGOCIO-LANZAMIENTO-COMUNIDAD.md,archivo,por encima,2026-12-26,
-docs/PATENTES.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/PATENTES.md,archivo,por encima,2026-12-26,Sesión 3: leído en su mayor parte o parcialmente
 docs/PLAN.md,archivo,revisado,2026-12-26,Sesión 2
 docs/PREGUNTAS.md,archivo,revisado,2026-12-26,Sesión 2
-docs/README.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-docs/RECLAMO_DE_DERECHOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/README.md,archivo,revisado,2026-12-26,Sesión 3: leído
+docs/RECLAMO_DE_DERECHOS.md,archivo,por encima,2026-12-26,Sesión 3: leído en su mayor parte o parcialmente
 docs/RELEVO.md,archivo,revisado,2026-12-26,Sesión 2
-docs/TEXTOS-LISTOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
-escritorio/LEEME.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/TEXTOS-LISTOS.md,archivo,revisado,2026-12-26,Sesión 3: leído
+escritorio/LEEME.txt,archivo,revisado,2026-12-26,Sesión 3: leído
 escritorio/armar.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
-escritorio/main.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+escritorio/main.js,archivo,por encima,2026-12-26,Sesión 3: puntos de seguridad
 herramientas/kit.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 herramientas/libro.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 herramientas/pagina.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -199,12 +199,12 @@ herramientas/simulacion.py,archivo,por encima,2026-12-26,
 herramientas/textos.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
 herramientas/word.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
 index.html,archivo,por encima,2026-12-26,
-ios/IndustryArt/AppDelegate.swift,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/AppDelegate.swift,archivo,por encima,2026-12-26,Sesión 3: puntos de seguridad
 ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
 ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/icono-1024.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
 ios/IndustryArt/Assets.xcassets/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
 ios/IndustryArt/Assets.xcassets/Fondo.colorset/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
-ios/IndustryArt/JuegoViewController.swift,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/JuegoViewController.swift,archivo,por encima,2026-12-26,Sesión 3: puntos de seguridad
 ios/IndustryArt/Tienda.swift,archivo,por encima,2026-12-26,
 ios/project.yml,archivo,pendiente,,Falta: sesión 1 sin tiempo
 web/apple-touch-icon.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
@@ -215,7 +215,7 @@ web/icono-maskable-512.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
 web/index.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
 web/manifest.webmanifest,archivo,pendiente,,Falta: sesión 1 sin tiempo
 web/privacidad.html,archivo,por encima,2026-12-26,
-web/sw.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/sw.js,archivo,por encima,2026-12-26,Sesión 3: puntos de seguridad
 Acontecimiento: 1755 | tormenta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Acontecimiento: 1789 | multitud,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Acontecimiento: 1816 | escritorio,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
@@ -288,106 +288,106 @@ Corriente: 2155 Trazo desde el aire,corriente,por encima,2026-12-26,Leído; sin 
 Corriente: 2190 Celosía infinita,corriente,revisado,2026-12-26,Contrastado con fuente
 Corriente: 2235 Disco de oro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
 Corriente: 2275 La primera firma,corriente,revisado,2026-12-26,Contrastado con fuente
-Página de La Ruta 1,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 2,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 3,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 4,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 5,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 6,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 7,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 8,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 9,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 10,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 11,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 12,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 13,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 14,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 15,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 16,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 17,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 18,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 19,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 20,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 21,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 22,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 23,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 24,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 25,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 26,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 27,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 28,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 29,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 30,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 31,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 32,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 33,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 34,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 35,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 36,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 37,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 38,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 39,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 40,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 41,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 42,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 43,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 44,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 45,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 46,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 47,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 48,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 49,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 50,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 51,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 52,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 53,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 54,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 55,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 56,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 57,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 58,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 59,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 60,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 61,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 62,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 63,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 64,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 65,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 66,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 67,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 68,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 69,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 70,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 71,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 72,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 73,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 74,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 75,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 76,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 77,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 78,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 79,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 80,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 81,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 82,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 83,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 84,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 85,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 86,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 87,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 88,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 89,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 90,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 91,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 92,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 93,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 94,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 95,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 96,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 97,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 98,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 99,página,pendiente,,Falta: sesión 1 sin tiempo
-Página de La Ruta 100,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 1,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 2,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 3,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 4,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 5,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 6,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 7,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 8,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 9,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 10,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 11,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 12,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 13,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 14,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 15,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 16,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 17,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 18,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 19,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 20,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 21,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 22,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 23,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 24,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 25,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 26,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 27,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 28,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 29,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 30,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 31,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 32,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 33,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 34,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 35,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 36,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 37,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 38,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 39,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 40,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 41,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 42,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 43,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 44,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 45,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 46,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 47,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 48,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 49,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 50,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 51,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 52,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 53,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 54,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 55,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 56,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 57,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 58,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 59,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 60,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 61,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 62,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 63,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 64,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 65,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 66,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 67,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 68,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 69,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 70,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 71,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 72,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 73,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 74,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 75,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 76,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 77,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 78,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 79,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 80,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 81,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 82,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 83,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 84,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 85,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 86,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 87,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 88,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 89,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 90,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 91,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 92,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 93,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 94,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 95,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 96,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 97,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 98,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 99,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
+Página de La Ruta 100,página,por encima,2026-12-26,Sesión 3: leída; datos sin verificar uno por uno
 Idioma es,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
 Idioma en,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
 Idioma fr,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
@@ -412,8 +412,8 @@ Pantalla: Salón,pantalla,por encima,2026-12-26,"Capturada cada subpestaña; sol
 Pantalla: La Ruta,pantalla,pendiente,,Falta: sesión 1 sin tiempo
 Pantalla: Ajustes,pantalla,pendiente,,Falta: sesión 1 sin tiempo
 Pantalla: Tienda y compras,pantalla,pendiente,,Falta: sesión 1 sin tiempo
-Pantalla: Sala LAN,pantalla,pendiente,,Falta: sesión 1 sin tiempo
-Pantalla: Editor y paquetes,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Sala LAN,pantalla,por encima,2026-12-26,Sesión 3: pruebas de sala e importación
+Pantalla: Editor y paquetes,pantalla,por encima,2026-12-26,Sesión 3: pruebas de sala e importación
 Botones (acciones ACT del juego),botón,por encima,2026-12-26,"Solo la prueba automática del autor (492 acciones, 0 errores); no revisados uno a uno"
 Cinemáticas,cinemática,por encima,2026-12-26,Vista la de entrada y capturas sueltas; prueba cine.js pasa sola
-Música y sonidos,música,pendiente,,Se genera por código; no se ha escuchado
+Música y sonidos,música,por encima,2026-12-26,"Sesión 3: medida, no escuchada"
