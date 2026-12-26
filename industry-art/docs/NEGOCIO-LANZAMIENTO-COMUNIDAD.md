@@ -1,4 +1,4 @@
-# Industry Art 3.2 · Negocio, lanzamiento y comunidad
+# Industry Art 3.2.2 · Negocio, lanzamiento y comunidad
 
 Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 3 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
 
@@ -76,7 +76,7 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 
 1. Abre la cuenta en [play.google.com/console](https://play.google.com/console) (USD 25, una sola vez) y verifica tu identidad y un teléfono Android.
 2. Crea la app: nombre «Industry Art», tipo juego, gratis. **Gratis no se puede cambiar a paga después**; el juego completo se vende adentro.
-3. Activa la firma de Google Play y sube `industry-art-3.2.aab` a **Prueba interna**. Instálala en tu teléfono.
+3. Activa la firma de Google Play y sube `industry-art-3.2.2.aab` a **Prueba interna**. Instálala en tu teléfono.
 4. Llena la ficha con el kit: ícono, gráfico de 1024 × 500, seis capturas y los textos.
 5. Llena «Contenido de la app»:
    - privacidad: <https://juanfeliperico369-stack.github.io/UnoCero/privacidad.html>;
@@ -135,5 +135,5 @@ AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desar
 3. Crear los productos de compra con los nombres que trae `android/proyecto/`.
 4. Elegir por dónde recibir donaciones en la página y pasar el enlace.
 5. Conseguir 25 probadores con Android, para que terminen 12.
-6. Probar en 3 teléfonos reales y abrir una vez la versión de Windows y la de Mac.
-7. Compilar la de iPhone en un Mac (`ios/`).
+6. Probar en 3 teléfonos reales y abrir una vez el juego en Windows o Mac desde el ZIP.
+7. Más adelante, firmar la de iPhone con tu cuenta de Apple (`ios/`).

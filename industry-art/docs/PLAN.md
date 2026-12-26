@@ -22,7 +22,7 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 | 25‑dic | Más idiomas | 11: es, en, fr, pt y, en beta, de, it, ru, zh, ja, ko, tr | Completado. No completado: revisión por hablantes |
 | 25‑dic | Mejorar la música | 42 piezas con instrumentos por síntesis, sala y volumen parejo (`build/musica/`) | Completado. Falta oírla en teléfonos |
 | 25‑dic | Unir la propuesta de la Alternativa como algo opcional | Ambiente Archipiélago dentro de la oficina, a elección | Completado |
-| 25‑dic | Windows, Mac y Linux | `escritorio/` arma los tres paquetes | Completado sin firmar; probado en Linux. No completado: probar en Windows y Mac |
+| 25‑dic | Windows, Mac y Linux | `escritorio/` arma los tres paquetes | Completado sin firmar; abierto y jugado en Windows, Mac y Linux (3.2.2) |
 | 25‑dic | iPhone | Compras con StoreKit 2 (`ios/IndustryArt/Tienda.swift`) | En proceso: hay que compilarlo en un Mac |
 | 25‑dic | Negocio, lanzamiento y comunidad | `NEGOCIO-LANZAMIENTO-COMUNIDAD.md` y su hoja de cálculo | Completado |
 | 25‑dic | La historia para leer | `HISTORIA.md` y PDF ilustrado (`herramientas/libro.js`) | Completado |
@@ -33,7 +33,10 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 | 25‑dic | Optimizar y adaptar a toda pantalla, con botones o gestos, sin que se mueva como una página | 3.2 «Pantalla» (BIBLIA 13.7) | Completado. No completado: verlo en teléfonos reales |
 | 25‑dic | Dejarlo listo para lanzar | Paquetes 3.2, página de privacidad, fichas, capturas y lista de productos (`herramientas/kit.js`, `privacidad.js`) | Completado lo que no pide las cuentas del autor |
 | 25‑dic | Plan de comunidad desde cero para pasar la prueba de Google | `COMUNIDAD-DESDE-CERO.md`, `TEXTOS-LISTOS.md`, 46 publicaciones, 4 videos y El diario de hoy | Completado el plan. No completado: ejecutarlo |
-| 25‑dic | Repositorios limpios y privados; público solo el juego | Todo listo en la rama, sin subir | En proceso: el autor cambia la visibilidad |
+| 26‑dic | Prompt para que otra IA audite todo y deje sus anotaciones, con la reflexión y el negocio definitivo | `auditoria/PROMPT-AUDITORIA.md`; armado, pruebas y textos listos para auditar | Completado el prompt. No completado: la auditoría |
+| 26‑dic | Publicar y actualizar todo | 3.2.2: web, Android, computador e iPhone | Completado |
+| 26‑dic | Mudar todo a un repositorio privado y dejar público solo lo público | Falta crear el repositorio privado | En proceso |
+| 25‑dic | Repositorios limpios y privados; público solo el juego | La rama se subió a UnoCero por decisión del autor (25‑dic) mientras se hace la mudanza | En proceso |
 | 25‑dic | Los archivos 1.0 del autor son los definitivos; entregar la versión nueva con todo lo pedido y una alternativa con la propuesta | 2.0 y Alternativa 2.0 sobre `definitiva-1.0/`, web, APK, AAB e IPA sin firmar | Completado (falta probar en teléfonos reales) |
 | 22‑dic | Seguir y entregar APK y link web | 1.0.4: mando (gamepad) en la oficina; web publicada en gh-pages | Completado |
 | 22‑dic | Continuar y estabilizar | 1.0.3: servicio en vivo, prueba de botones (500 acciones, 0 errores) y de la oficina, dos ediciones rearmadas | Completado |

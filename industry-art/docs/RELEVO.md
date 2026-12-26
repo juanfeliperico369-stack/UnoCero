@@ -5,7 +5,8 @@ Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 > **LO ÚLTIMO (25‑dic, 3.2) — manda sobre todo lo de abajo:**
 > - **3.2 «Pantalla»:** `build/pantalla/` (bordes, desplazamiento, atrás, portada de carga) y `build/ruta/diario_3_2.js`. El único que se desplaza es `#app`: usa `ptaC()`, `ptaY()` y `ptaA()`, nunca `window.scrollTo`. Lo explica la BIBLIA 13.7.
 > - **Kit:** `herramientas/kit.js` (capturas, publicaciones y videos) y `herramientas/privacidad.js` (página de privacidad y productos). Vuelve a correrlos si cambia la interfaz o la política.
-> - **iPhone:** `JuegoViewController.swift` cambió y no se ha compilado. Le falta `compartir` (mientras tanto, el juego copia el texto), y su política debe decir App Store en vez de Google Play.
+> - **3.2.2:** se arma con `build/armar.sh` (la base está en `base/`) y se prueba con `build/comprobar.sh`. GitHub Actions compila la app de iPhone y abre el juego en Windows, Mac y Linux en cada subida: **lee el registro `PRUEBA_IA`**, ahí se vio el error de compras que las pruebas de navegador no veían.
+> - **Auditoría:** `auditoria/PROMPT-AUDITORIA.md`. Lo que encuentre se decide con el autor antes de tocar el juego.
 > - **Sigue:** los identificadores de AdMob del autor, sus productos y la prueba de 14 días (`COMUNIDAD-DESDE-CERO.md`).
 > - **3.1 «Oficio»:** tipografías en `build/fuentes/` (con sus licencias), dibujos y estilos en `build/oficio/`, personajes en `vPersona()` (`build/ruta/vinetas_3_0.js`) y hechura por época en `hechura()` (`build/ruta/armar_ruta.py`). No vuelvas a Inter, a la sombra dura en cada tarjeta, a los números en contorno ni a los destellos ✦ en la interfaz (el del logo sí se queda).
 > - **Aligerar:** `build/ligero.js` corre al final del armado y necesita `esbuild` en `NODE_PATH` (solo para armar). Sin él, el juego sale igual pero más pesado, y el armado lo avisa.
@@ -19,7 +20,7 @@ Para quien siga con el proyecto. Al 21 de diciembre de 2026 (1.0.1).
 > - **Guardado aparte del de la partida:** `ia30.ruta`, `ia30.museo`, `ia30.intro`. Las partidas de la 1.0 y la 2.0 abren.
 > - **Pruebas:** `build/pruebas/` (`migra`, `fuzz_w`, `tofi`, `cine`, `musica`). Lo que falta del autor está en `PREGUNTAS.md`.
 >
-> **Prompt de relevo (3.2):** «Asume Industry Art 3.2 en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO, PREGUNTAS y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis y con la conexión de los archivos; pruebas largas solo si el autor las pide. No edites index.html a mano: se arma. Diseño propio, nunca copiado, y que no parezca hecho por una IA (BIBLIA 13.6) y que se comporte como aplicación (13.7). Nada se vende que no se pueda ganar jugando. Nada privado va a un repositorio público. Al cerrar, deja PLAN con estados y este relevo al día.»
+> **Prompt de relevo (3.2.2):** «Asume Industry Art 3.2.2 en juanfeliperico369-stack/UnoCero, rama claude/eager-cerf-k4d4w0. Lee industry-art/docs/PLAN.md, este RELEVO, PREGUNTAS y la BIBLIA. Trabaja el código a fondo y verifica con sintaxis y con la conexión de los archivos; pruebas largas solo si el autor las pide. No edites index.html a mano: se arma. Diseño propio, nunca copiado, y que no parezca hecho por una IA (BIBLIA 13.6) y que se comporte como aplicación (13.7). Nada se vende que no se pueda ganar jugando. Nada privado va a un repositorio público. Al cerrar, deja PLAN con estados y este relevo al día.»
 >
 > **Antes (25‑dic, 2.0):**
 > - **La única base válida es la 1.0 definitiva del autor** (`definitiva-1.0/`, commit `b52bf0a`; se arma desde la 1.6.6 con `build/pulido_1_0.py`).

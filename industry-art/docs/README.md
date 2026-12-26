@@ -1,4 +1,4 @@
-# Documentación de Industry Art 3.2
+# Documentación de Industry Art 3.2.2
 
 | Documento | Para qué |
 |---|---|
@@ -12,5 +12,6 @@
 | [RELEVO.md](RELEVO.md) | Cómo armar, probar y publicar, con el prompt para la siguiente IA |
 | [DERECHOS_DE_AUTOR.md](DERECHOS_DE_AUTOR.md) | Titularidad, registro, licencias de terceros y huellas |
 | [RECLAMO_DE_DERECHOS.md](RECLAMO_DE_DERECHOS.md) | Qué hacer si alguien copia el juego |
+| [../auditoria/](../auditoria/README.md) | El prompt para que otra IA audite todo, y sus anotaciones |
 | [PATENTES.md](PATENTES.md) | Qué se puede patentar y qué no |
 | [MERCADO_Y_FUTURO.md](MERCADO_Y_FUTURO.md) | Competencia y público (los precios y la simulación de ahí ya no valen) |

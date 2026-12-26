@@ -47,8 +47,8 @@ android {
         applicationId 'com.onezero.industryart'
         minSdk 24
         targetSdk 36
-        versionCode 44
-        versionName '3.2.1'
+        versionCode 45
+        versionName '3.2.2'
     }
 
     signingConfigs {

@@ -416,7 +416,12 @@ window.iaCompra = (j) => {
     else if (/^apoyo:/.test(id)) don = 1;
     else RT.comp[id] = 1;
   });
-  if (o.quita) o.quita.forEach((s) => (s == "todo" ? (RT.all = 0) : delete RT.comp[rtDeSku(String(s))]));
+  // quita: 1 = la lista de la tienda está completa; lo que ya no aparece (un reembolso) se retira
+  if (o.quita) {
+    const q = new Set(o.skus.map((s) => rtDeSku(String(s))));
+    if (!q.has("todo")) RT.all = 0;
+    Object.keys(RT.comp).forEach((id) => q.has(id) || delete RT.comp[id]);
+  }
   if (don) RT.don = (RT.don | 0) + 1;
   rtSv();
   if (o.nueva && n) toast(don ? rl("¡Gracias por apoyar el juego!", "Thank you for supporting the game!", "Merci de soutenir le jeu !", "Obrigado por apoiar o jogo!") : rl("Listo: ya es tuyo para siempre", "Done: it's yours forever", "C'est fait : c'est à toi pour toujours", "Pronto: é seu para sempre"));
@@ -430,6 +435,8 @@ window.iaTiendaMsg = (k) =>
       : rl("La tienda no está disponible ahora. No se cobró nada", "The store isn't available right now. You weren't charged", "La boutique n'est pas disponible. Rien n'a été débité", "A loja não está disponível agora. Nada foi cobrado"),
   );
 setTimeout(() => {
+  // La tienda puede contestar antes de que el juego cargue: se vuelve a preguntar qué está pagado
+  if (window.AndroidBridge && AndroidBridge.restaurar) AndroidBridge.restaurar();
   if (window.AndroidBridge && AndroidBridge.precios) AndroidBridge.precios(JSON.stringify(["todo", ...[1, 3, 5, 10].map((n) => "apoyo_" + n), ...RTH.map((_, i) => "pack_" + i), ...RTCOL.map((o) => rtSku(o.id))]));
 }, 1500);
 window.iaPrecios = (j) => {

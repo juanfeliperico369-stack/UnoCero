@@ -7,7 +7,7 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 | Precio | Gratis: un anuncio por nivel y compras opcionales | USD 3, sin anuncios y con todo abierto |
 | Dónde | Google Play, App Store y página oficial | Steam, Epic, Microsoft y Amazon; dentro de la Normal, como compra |
 | App | `com.onezero.industryart` | `com.onezero.industryart.completo` |
-| Armar | `python3 build/pulido_1_0.py <base-1.6.6.html> index.html web` | `PLAN=completo python3 build/pulido_1_0.py <base> completo.html <carpeta>` |
+| Armar | `build/armar.sh` (arma las dos) | `build/armar.sh` |
 
 - **Android:** `android/proyecto/` (Gradle, variantes `normal` y `completo`). Copia los dos `.ejemplo` a su nombre real con tus datos; nunca los subas.
 - **iPhone:** `ios/` (XcodeGen y StoreKit 2; se compila en un Mac).
@@ -16,6 +16,8 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 - **Documentos:** `docs/README.md`. Las versiones anteriores están en el archivo privado del autor y en la historia de esta rama.
 
 ## Historial
+
+**3.2.2 (26‑dic‑2026):** arreglado un error que impedía guardar las compras restauradas y retirar un reembolso (`build/pruebas/compras.js`). La política de privacidad dice lo correcto en iPhone, «Tu opinión» abre el menú de compartir y la app gira. El armado y las pruebas corren con un comando (`build/armar.sh`, `build/comprobar.sh`). El juego se abrió y se jugó en Windows, Mac, Linux y el simulador de iPhone (`.github/workflows/`). APK `versionCode 45`.
 
 **3.2 (25‑dic‑2026) «Pantalla»:** se comporta como aplicación en cualquier pantalla y con botones o gestos, primera imagen en 0,2 s, un 25 % menos de trabajo en la oficina, El diario de hoy, Tu opinión y página de privacidad. APK `versionCode 43`.
 

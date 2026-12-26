@@ -34,7 +34,7 @@ jobs:
             -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tail -40
           mkdir -p "$GITHUB_WORKSPACE/salida/Payload"
           cp -R build/Build/Products/Release-iphoneos/IndustryArt.app "$GITHUB_WORKSPACE/salida/Payload/"
-          cd "$GITHUB_WORKSPACE/salida" && zip -qry industry-art-3.2.1.ipa Payload && rm -rf Payload
+          cd "$GITHUB_WORKSPACE/salida" && zip -qry industry-art-3.2.2.ipa Payload && rm -rf Payload
           ls -la "$GITHUB_WORKSPACE/salida"
 
       - name: Probar en el simulador
@@ -69,6 +69,7 @@ jobs:
           grep PRUEBA_IA prueba.log || (echo "La prueba no terminó"; tail -50 prueba.log; exit 1)
           grep -q '"partida":true' prueba.log
           grep -q '"recarga":true' prueba.log
+          grep -q '"errores":\[\]' prueba.log
           for f in captura-inicio captura-partida; do
             sips -Z 640 -s format jpeg -s formatOptions 55 "$GITHUB_WORKSPACE/salida/$f.png" --out "/tmp/$f.jpg" > /dev/null
             echo "IMG_${f}_INICIO"; base64 -i "/tmp/$f.jpg" -b 120; echo "IMG_${f}_FIN"
@@ -77,6 +78,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: industry-art-3.2.1-ios
+          name: industry-art-3.2.2-ios
           path: salida/
           if-no-files-found: warn
