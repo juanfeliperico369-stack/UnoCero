@@ -1,0 +1,9 @@
+escenario,plazo,instalaciones,anuncios,compras,PC,costos,neto_antes_de_tus_horas
+nadie se entera,1 año,150,0,1,11,234,-222
+nadie se entera,3 años,400,1,1,33,450,-415
+pesimista,1 año,2000,6,10,67,400,-317
+pesimista,3 años,5000,14,26,167,900,-693
+base,1 año,20000,160,207,555,1200,-278
+base,3 años,50000,400,517,1444,2800,-439
+optimista,1 año,150000,2940,2583,5554,4000,7077
+optimista,3 años,400000,7840,6888,15551,10000,20279

@@ -1,419 +1,419 @@
 qué,tipo,estado,fecha,nota
-README.md,archivo,revisado,,
-android/ParcheManifiesto.java,archivo,pendiente,,
-android/app/AndroidManifest.xml,archivo,pendiente,,
-android/app/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,
-android/app/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,
-android/app/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,
-android/app/res/mipmap-hdpi/ic_launcher_background.png,archivo,pendiente,,
-android/app/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/app/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,
-android/app/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,
-android/app/res/mipmap-mdpi/ic_launcher_background.png,archivo,pendiente,,
-android/app/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/app/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,
-android/app/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,
-android/app/res/mipmap-xhdpi/ic_launcher_background.png,archivo,pendiente,,
-android/app/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/app/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/app/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,
-android/app/res/mipmap-xxhdpi/ic_launcher_background.png,archivo,pendiente,,
-android/app/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/app/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/app/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,
-android/app/res/mipmap-xxxhdpi/ic_launcher_background.png,archivo,pendiente,,
-android/app/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/app/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/app/res/values-v31/themes.xml,archivo,pendiente,,
-android/app/res/values/colors.xml,archivo,pendiente,,
-android/app/res/values/strings.xml,archivo,pendiente,,
-android/app/res/values/themes.xml,archivo,pendiente,,
-android/app/src/com/industryart/juego/MainActivity.java,archivo,pendiente,,
-android/armar.sh,archivo,pendiente,,
-android/empaquetar.py,archivo,pendiente,,
-android/plantilla/industry-art-base.aab,archivo,pendiente,,
-android/proyecto/.gitignore,archivo,pendiente,,
-android/proyecto/app/build.gradle,archivo,pendiente,,
-android/proyecto/app/reglas.pro,archivo,pendiente,,
-android/proyecto/app/src/completo/java/com/onezero/industryart/Tienda.java,archivo,pendiente,,
-android/proyecto/app/src/main/AndroidManifest.xml,archivo,pendiente,,
-android/proyecto/app/src/main/java/com/onezero/industryart/MainActivity.java,archivo,pendiente,,
-android/proyecto/app/src/main/java/com/onezero/industryart/RedLocal.java,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,
-android/proyecto/app/src/main/res/values-night/colors.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/values-night/themes.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/values/colors.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/values/strings.xml,archivo,pendiente,,
-android/proyecto/app/src/main/res/values/themes.xml,archivo,pendiente,,
-android/proyecto/app/src/normal/AndroidManifest.xml,archivo,pendiente,,
-android/proyecto/app/src/normal/java/com/onezero/industryart/Tienda.java,archivo,pendiente,,
-android/proyecto/build.gradle,archivo,pendiente,,
-android/proyecto/gradle.properties,archivo,pendiente,,
-android/proyecto/keystore.properties.ejemplo,archivo,pendiente,,
-android/proyecto/publicidad.properties.ejemplo,archivo,pendiente,,
-android/proyecto/settings.gradle,archivo,pendiente,,
-auditoria/PROMPT-AUDITORIA.md,archivo,revisado,,
-auditoria/README.md,archivo,revisado,,
-base/industry-art-1.6.6.html,archivo,pendiente,,
-build/armar.sh,archivo,pendiente,,
-build/capturar_dic.js,archivo,pendiente,,
-build/comprobar.sh,archivo,pendiente,,
-build/enlaces.json,archivo,pendiente,,
-build/fuentes/alegreya-latin-700-normal.woff2,archivo,pendiente,,
-build/fuentes/alegreya-latin-ext-700-normal.woff2,archivo,pendiente,,
-build/fuentes/asap-latin-ext-wght-normal.woff2,archivo,pendiente,,
-build/fuentes/asap-latin-wght-normal.woff2,archivo,pendiente,,
-build/fuentes/chivo-mono-latin-wght-normal.woff2,archivo,pendiente,,
-build/fuentes/grenze-gotisch-latin-700-normal.woff2,archivo,pendiente,,
-build/fuentes/licencias/alegreya.txt,archivo,pendiente,,
-build/fuentes/licencias/asap.txt,archivo,pendiente,,
-build/fuentes/licencias/chivo-mono.txt,archivo,pendiente,,
-build/fuentes/licencias/grenze-gotisch.txt,archivo,pendiente,,
-build/fuentes/licencias/londrina-solid.txt,archivo,pendiente,,
-build/fuentes/licencias/mansalva.txt,archivo,pendiente,,
-build/fuentes/londrina-solid-latin-900-normal.woff2,archivo,pendiente,,
-build/fuentes/mansalva-corta-400-normal.woff2,archivo,pendiente,,
-build/generar_iconos.js,archivo,pendiente,,
-build/idiomas/canon_de.txt,archivo,pendiente,,
-build/idiomas/canon_it.txt,archivo,pendiente,,
-build/idiomas/canon_ja.txt,archivo,pendiente,,
-build/idiomas/canon_ko.txt,archivo,pendiente,,
-build/idiomas/canon_ru.txt,archivo,pendiente,,
-build/idiomas/canon_tr.txt,archivo,pendiente,,
-build/idiomas/canon_zh.txt,archivo,pendiente,,
-build/idiomas/claves.txt,archivo,pendiente,,
-build/idiomas/de.txt,archivo,pendiente,,
-build/idiomas/diccionarios.py,archivo,pendiente,,
-build/idiomas/glosario.txt,archivo,pendiente,,
-build/idiomas/historia_de.txt,archivo,pendiente,,
-build/idiomas/historia_it.txt,archivo,pendiente,,
-build/idiomas/historia_ja.txt,archivo,pendiente,,
-build/idiomas/historia_ko.txt,archivo,pendiente,,
-build/idiomas/historia_ru.txt,archivo,pendiente,,
-build/idiomas/historia_tr.txt,archivo,pendiente,,
-build/idiomas/historia_zh.txt,archivo,pendiente,,
-build/idiomas/idiomas_3_0.js,archivo,pendiente,,
-build/idiomas/it.txt,archivo,pendiente,,
-build/idiomas/ja.txt,archivo,pendiente,,
-build/idiomas/ko.txt,archivo,pendiente,,
-build/idiomas/ru.txt,archivo,pendiente,,
-build/idiomas/tr.txt,archivo,pendiente,,
-build/idiomas/zh.txt,archivo,pendiente,,
-build/ligero.js,archivo,pendiente,,
-build/musica/musica_3_0.js,archivo,pendiente,,
-build/oficina/ofi.css,archivo,pendiente,,
-build/oficina/ofi_arcade.js,archivo,pendiente,,
-build/oficina/ofi_aventura.js,archivo,pendiente,,
-build/oficina/ofi_bastion.js,archivo,pendiente,,
-build/oficina/ofi_cenital.js,archivo,pendiente,,
-build/oficina/ofi_mando.js,archivo,pendiente,,
-build/oficina/ofi_motor.js,archivo,pendiente,,
-build/oficina/ofi_vestuario.js,archivo,pendiente,,
-build/oficio/oficio.css,archivo,pendiente,,
-build/oficio/oficio.js,archivo,pendiente,,
-build/pantalla/carga.html,archivo,pendiente,,
-build/pantalla/pantalla.css,archivo,pendiente,,
-build/pantalla/pantalla.js,archivo,pendiente,,
-build/pruebas/aplicacion.js,archivo,pendiente,,
-build/pruebas/botrun.js,archivo,pendiente,,
-build/pruebas/cine.js,archivo,pendiente,,
-build/pruebas/compras.js,archivo,pendiente,,
-build/pruebas/fuzz_w.js,archivo,pendiente,,
-build/pruebas/migra.js,archivo,pendiente,,
-build/pruebas/musica.js,archivo,pendiente,,
-build/pruebas/pantallas.js,archivo,pendiente,,
-build/pruebas/qa_bot_r.js,archivo,pendiente,,
-build/pruebas/tofi.js,archivo,pendiente,,
-build/pulido_1_0.js,archivo,pendiente,,
-build/pulido_1_0.py,archivo,pendiente,,
-build/ruta/armar_ruta.py,archivo,pendiente,,
-build/ruta/canon.txt,archivo,por encima,,
-build/ruta/canon_fr.txt,archivo,pendiente,,
-build/ruta/canon_pt.txt,archivo,pendiente,,
-build/ruta/cine_3_0.js,archivo,pendiente,,
-build/ruta/corrientes.txt,archivo,por encima,,
-build/ruta/diario_3_2.js,archivo,pendiente,,
-build/ruta/historia.txt,archivo,pendiente,,
-build/ruta/historia_fr.txt,archivo,pendiente,,
-build/ruta/historia_pt.txt,archivo,pendiente,,
-build/ruta/ruta.css,archivo,pendiente,,
-build/ruta/ruta_3_0.js,archivo,pendiente,,
-build/ruta/vinetas_3_0.js,archivo,pendiente,,
-build/ruta/vivo.css,archivo,pendiente,,
-build/ruta/vivo_3_0.js,archivo,pendiente,,
-build/sw.js,archivo,pendiente,,
-build/temas_1_0.js,archivo,pendiente,,
-build/verificar_1_0.js,archivo,pendiente,,
-build/vida_1_0.js,archivo,pendiente,,
-build/vida_2_0.js,archivo,pendiente,,
-definitiva-1.0/industry-art-1.0-web.zip,archivo,pendiente,,
-definitiva-1.0/industry-art-1.0.aab,archivo,pendiente,,
-definitiva-1.0/industry-art-1.0.apk,archivo,pendiente,,
-definitiva-1.0/industry-art-1.0.html,archivo,pendiente,,
-definitiva-1.0/industry-art-1.0.ipa,archivo,pendiente,,
-dist/industry-art-3.2.2-completo.aab,archivo,pendiente,,
-dist/industry-art-3.2.2-completo.apk,archivo,pendiente,,
-dist/industry-art-3.2.2-completo.html,archivo,pendiente,,
-dist/industry-art-3.2.2.aab,archivo,pendiente,,
-dist/industry-art-3.2.2.apk,archivo,pendiente,,
-dist/industry-art-3.2.2.html,archivo,pendiente,,
-dist/industry-art-3.2.2.ipa,archivo,pendiente,,
-docs/BIBLIA.md,archivo,pendiente,,
-docs/COMUNIDAD-DESDE-CERO.md,archivo,pendiente,,
-docs/DERECHOS_DE_AUTOR.md,archivo,pendiente,,
-docs/ESTADO-Y-VALORACION-2026-12-22.md,archivo,pendiente,,
-docs/HISTORIA.md,archivo,pendiente,,
-docs/MERCADO_Y_FUTURO.md,archivo,pendiente,,
-docs/NEGOCIO-LANZAMIENTO-COMUNIDAD.md,archivo,pendiente,,
-docs/PATENTES.md,archivo,pendiente,,
-docs/PLAN.md,archivo,pendiente,,
-docs/PREGUNTAS.md,archivo,pendiente,,
-docs/README.md,archivo,pendiente,,
-docs/RECLAMO_DE_DERECHOS.md,archivo,pendiente,,
-docs/RELEVO.md,archivo,pendiente,,
-docs/TEXTOS-LISTOS.md,archivo,pendiente,,
-escritorio/LEEME.txt,archivo,pendiente,,
-escritorio/armar.py,archivo,pendiente,,
-escritorio/main.js,archivo,pendiente,,
-herramientas/kit.js,archivo,pendiente,,
-herramientas/libro.js,archivo,pendiente,,
-herramientas/pagina.js,archivo,pendiente,,
-herramientas/privacidad.js,archivo,pendiente,,
-herramientas/simulacion.py,archivo,pendiente,,
-herramientas/textos.js,archivo,pendiente,,
-herramientas/word.py,archivo,pendiente,,
-index.html,archivo,pendiente,,
-ios/IndustryArt/AppDelegate.swift,archivo,pendiente,,
-ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/Contents.json,archivo,pendiente,,
-ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/icono-1024.png,archivo,pendiente,,
-ios/IndustryArt/Assets.xcassets/Contents.json,archivo,pendiente,,
-ios/IndustryArt/Assets.xcassets/Fondo.colorset/Contents.json,archivo,pendiente,,
-ios/IndustryArt/JuegoViewController.swift,archivo,pendiente,,
-ios/IndustryArt/Tienda.swift,archivo,pendiente,,
-ios/project.yml,archivo,pendiente,,
-web/apple-touch-icon.png,archivo,pendiente,,
-web/compartir.png,archivo,pendiente,,
-web/icono-192.png,archivo,pendiente,,
-web/icono-512.png,archivo,pendiente,,
-web/icono-maskable-512.png,archivo,pendiente,,
-web/index.html,archivo,pendiente,,
-web/manifest.webmanifest,archivo,pendiente,,
-web/privacidad.html,archivo,pendiente,,
-web/sw.js,archivo,pendiente,,
-Acontecimiento: 1755 | tormenta,acontecimiento,pendiente,,
-Acontecimiento: 1789 | multitud,acontecimiento,pendiente,,
-Acontecimiento: 1816 | escritorio,acontecimiento,pendiente,,
-Acontecimiento: 1839 | ojo,acontecimiento,pendiente,,
-Acontecimiento: 1877 | concierto,acontecimiento,pendiente,,
-Acontecimiento: 1895 | teatro,acontecimiento,pendiente,,
-Acontecimiento: 1914 | tormenta,acontecimiento,pendiente,,
-Acontecimiento: 1918 | puerta,acontecimiento,pendiente,,
-Acontecimiento: 1927 | teatro,acontecimiento,pendiente,,
-Acontecimiento: 1929 | ciudad,acontecimiento,pendiente,,
-Acontecimiento: 1939 | tormenta,acontecimiento,pendiente,,
-Acontecimiento: 1945 | firma,acontecimiento,pendiente,,
-Acontecimiento: 1958 | maquina,acontecimiento,pendiente,,
-Acontecimiento: 1969 | espacio,acontecimiento,pendiente,,
-Acontecimiento: 1983 | maquina,acontecimiento,pendiente,,
-Acontecimiento: 1989 | multitud,acontecimiento,pendiente,,
-Acontecimiento: 1999 | radio,acontecimiento,pendiente,,
-Acontecimiento: 2007 | ojo,acontecimiento,pendiente,,
-Acontecimiento: 2020 | puerta,acontecimiento,pendiente,,
-Acontecimiento: 2031 | maquina,acontecimiento,pendiente,,
-Acontecimiento: 2069 | espacio,acontecimiento,pendiente,,
-Acontecimiento: 2112 | archivo,acontecimiento,pendiente,,
-Acontecimiento: 2155 | concierto,acontecimiento,pendiente,,
-Acontecimiento: 2204 | mar,acontecimiento,pendiente,,
-Acontecimiento: 2250 | ojo,acontecimiento,pendiente,,
-Acontecimiento: 2300 | firma,acontecimiento,pendiente,,
-Corriente: 1700 Barroco,corriente,pendiente,,
-Corriente: 1730 Rococó,corriente,pendiente,,
-Corriente: 1765 Estampa de Edo,corriente,pendiente,,
-Corriente: 1785 Neoclásico,corriente,pendiente,,
-Corriente: 1798 Litografía,corriente,pendiente,,
-Corriente: 1819 Romanticismo,corriente,pendiente,,
-Corriente: 1831 La gran ola,corriente,pendiente,,
-Corriente: 1841 Realismo,corriente,pendiente,,
-Corriente: 1861 Artes y Oficios,corriente,pendiente,,
-Corriente: 1874 Impresionismo,corriente,pendiente,,
-Corriente: 1889 Cartel de bulevar,corriente,pendiente,,
-Corriente: 1900 Art Nouveau,corriente,pendiente,,
-Corriente: 1910 Calavera de imprenta,corriente,pendiente,,
-Corriente: 1917 De Stijl,corriente,pendiente,,
-Corriente: 1920 Bauhaus,corriente,pendiente,,
-Corriente: 1923 Constructivismo,corriente,pendiente,,
-Corriente: 1925 Art Déco,corriente,pendiente,,
-Corriente: 1930 Surrealismo,corriente,pendiente,,
-Corriente: 1935 Aerodinámico,corriente,pendiente,,
-Corriente: 1941 Cine negro,corriente,pendiente,,
-Corriente: 1950 Era atómica,corriente,pendiente,,
-Corriente: 1957 Estilo suizo,corriente,pendiente,,
-Corriente: 1962 Pop,corriente,pendiente,,
-Corriente: 1965 Op Art,corriente,pendiente,,
-Corriente: 1967 Psicodelia,corriente,pendiente,,
-Corriente: 1971 Firma de vagón,corriente,pendiente,,
-Corriente: 1974 Carátula de salsa,corriente,pendiente,,
-Corriente: 1977 Fotocopia punk,corriente,pendiente,,
-Corriente: 1981 Memphis,corriente,pendiente,,
-Corriente: 1985 8 bits,corriente,pendiente,,
-Corriente: 1988 Cartel chicha,corriente,pendiente,,
-Corriente: 1991 Volante de rave,corriente,pendiente,,
-Corriente: 1996 Primera web,corriente,pendiente,,
-Corriente: 2000 Burbuja del 2000,corriente,pendiente,,
-Corriente: 2009 Cuero y madera digital,corriente,pendiente,,
-Corriente: 2013 Diseño plano,corriente,pendiente,,
-Corriente: 2018 Arte generativo,corriente,pendiente,,
-Corriente: 2024 Nuevo brutalismo,corriente,pendiente,,
-Corriente: 2040 Códice nuevo,corriente,pendiente,,
-Corriente: 2065 Biolumen,corriente,pendiente,,
-Corriente: 2095 Escritura de nudos,corriente,pendiente,,
-Corriente: 2120 Grieta de oro,corriente,pendiente,,
-Corriente: 2155 Trazo desde el aire,corriente,pendiente,,
-Corriente: 2190 Celosía infinita,corriente,pendiente,,
-Corriente: 2235 Disco de oro,corriente,pendiente,,
-Corriente: 2275 La primera firma,corriente,pendiente,,
-Página de La Ruta 1,página,pendiente,,
-Página de La Ruta 2,página,pendiente,,
-Página de La Ruta 3,página,pendiente,,
-Página de La Ruta 4,página,pendiente,,
-Página de La Ruta 5,página,pendiente,,
-Página de La Ruta 6,página,pendiente,,
-Página de La Ruta 7,página,pendiente,,
-Página de La Ruta 8,página,pendiente,,
-Página de La Ruta 9,página,pendiente,,
-Página de La Ruta 10,página,pendiente,,
-Página de La Ruta 11,página,pendiente,,
-Página de La Ruta 12,página,pendiente,,
-Página de La Ruta 13,página,pendiente,,
-Página de La Ruta 14,página,pendiente,,
-Página de La Ruta 15,página,pendiente,,
-Página de La Ruta 16,página,pendiente,,
-Página de La Ruta 17,página,pendiente,,
-Página de La Ruta 18,página,pendiente,,
-Página de La Ruta 19,página,pendiente,,
-Página de La Ruta 20,página,pendiente,,
-Página de La Ruta 21,página,pendiente,,
-Página de La Ruta 22,página,pendiente,,
-Página de La Ruta 23,página,pendiente,,
-Página de La Ruta 24,página,pendiente,,
-Página de La Ruta 25,página,pendiente,,
-Página de La Ruta 26,página,pendiente,,
-Página de La Ruta 27,página,pendiente,,
-Página de La Ruta 28,página,pendiente,,
-Página de La Ruta 29,página,pendiente,,
-Página de La Ruta 30,página,pendiente,,
-Página de La Ruta 31,página,pendiente,,
-Página de La Ruta 32,página,pendiente,,
-Página de La Ruta 33,página,pendiente,,
-Página de La Ruta 34,página,pendiente,,
-Página de La Ruta 35,página,pendiente,,
-Página de La Ruta 36,página,pendiente,,
-Página de La Ruta 37,página,pendiente,,
-Página de La Ruta 38,página,pendiente,,
-Página de La Ruta 39,página,pendiente,,
-Página de La Ruta 40,página,pendiente,,
-Página de La Ruta 41,página,pendiente,,
-Página de La Ruta 42,página,pendiente,,
-Página de La Ruta 43,página,pendiente,,
-Página de La Ruta 44,página,pendiente,,
-Página de La Ruta 45,página,pendiente,,
-Página de La Ruta 46,página,pendiente,,
-Página de La Ruta 47,página,pendiente,,
-Página de La Ruta 48,página,pendiente,,
-Página de La Ruta 49,página,pendiente,,
-Página de La Ruta 50,página,pendiente,,
-Página de La Ruta 51,página,pendiente,,
-Página de La Ruta 52,página,pendiente,,
-Página de La Ruta 53,página,pendiente,,
-Página de La Ruta 54,página,pendiente,,
-Página de La Ruta 55,página,pendiente,,
-Página de La Ruta 56,página,pendiente,,
-Página de La Ruta 57,página,pendiente,,
-Página de La Ruta 58,página,pendiente,,
-Página de La Ruta 59,página,pendiente,,
-Página de La Ruta 60,página,pendiente,,
-Página de La Ruta 61,página,pendiente,,
-Página de La Ruta 62,página,pendiente,,
-Página de La Ruta 63,página,pendiente,,
-Página de La Ruta 64,página,pendiente,,
-Página de La Ruta 65,página,pendiente,,
-Página de La Ruta 66,página,pendiente,,
-Página de La Ruta 67,página,pendiente,,
-Página de La Ruta 68,página,pendiente,,
-Página de La Ruta 69,página,pendiente,,
-Página de La Ruta 70,página,pendiente,,
-Página de La Ruta 71,página,pendiente,,
-Página de La Ruta 72,página,pendiente,,
-Página de La Ruta 73,página,pendiente,,
-Página de La Ruta 74,página,pendiente,,
-Página de La Ruta 75,página,pendiente,,
-Página de La Ruta 76,página,pendiente,,
-Página de La Ruta 77,página,pendiente,,
-Página de La Ruta 78,página,pendiente,,
-Página de La Ruta 79,página,pendiente,,
-Página de La Ruta 80,página,pendiente,,
-Página de La Ruta 81,página,pendiente,,
-Página de La Ruta 82,página,pendiente,,
-Página de La Ruta 83,página,pendiente,,
-Página de La Ruta 84,página,pendiente,,
-Página de La Ruta 85,página,pendiente,,
-Página de La Ruta 86,página,pendiente,,
-Página de La Ruta 87,página,pendiente,,
-Página de La Ruta 88,página,pendiente,,
-Página de La Ruta 89,página,pendiente,,
-Página de La Ruta 90,página,pendiente,,
-Página de La Ruta 91,página,pendiente,,
-Página de La Ruta 92,página,pendiente,,
-Página de La Ruta 93,página,pendiente,,
-Página de La Ruta 94,página,pendiente,,
-Página de La Ruta 95,página,pendiente,,
-Página de La Ruta 96,página,pendiente,,
-Página de La Ruta 97,página,pendiente,,
-Página de La Ruta 98,página,pendiente,,
-Página de La Ruta 99,página,pendiente,,
-Página de La Ruta 100,página,pendiente,,
-Idioma es,idioma,pendiente,,
-Idioma en,idioma,pendiente,,
-Idioma fr,idioma,pendiente,,
-Idioma pt,idioma,pendiente,,
-Idioma de,idioma,pendiente,,
-Idioma it,idioma,pendiente,,
-Idioma ru,idioma,pendiente,,
-Idioma zh,idioma,pendiente,,
-Idioma ja,idioma,pendiente,,
-Idioma ko,idioma,pendiente,,
-Idioma tr,idioma,pendiente,,
-Pantalla: Portada,pantalla,pendiente,,
-Pantalla: Nueva partida (5 pasos),pantalla,pendiente,,
-Pantalla: Tutorial,pantalla,pendiente,,
-"Pantalla: Estudio (Inicio, Metas, Editor)",pantalla,pendiente,,
-Pantalla: Obras: nueva obra,pantalla,pendiente,,
-Pantalla: Obras: producción y estreno,pantalla,pendiente,,
-Pantalla: Talento,pantalla,pendiente,,
-Pantalla: Mundo,pantalla,pendiente,,
-Pantalla: Negocio,pantalla,pendiente,,
-Pantalla: Salón,pantalla,pendiente,,
-Pantalla: La Ruta,pantalla,pendiente,,
-Pantalla: Ajustes,pantalla,pendiente,,
-Pantalla: Tienda y compras,pantalla,pendiente,,
-Pantalla: Sala LAN,pantalla,pendiente,,
-Pantalla: Editor y paquetes,pantalla,pendiente,,
-Botones (acciones ACT del juego),botón,por encima,,"Solo la prueba automática del autor (492 acciones, 0 errores); no revisados uno a uno"
-Cinemáticas,cinemática,por encima,,Vista la de entrada y capturas sueltas; prueba cine.js pasa sola
+README.md,archivo,revisado,2026-12-26,
+android/ParcheManifiesto.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher_background.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/values-v31/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/values/colors.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/values/strings.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/res/values/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/app/src/com/industryart/juego/MainActivity.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/armar.sh,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/empaquetar.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/plantilla/industry-art-base.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/.gitignore,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/build.gradle,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/reglas.pro,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/completo/java/com/onezero/industryart/Tienda.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/java/com/onezero/industryart/MainActivity.java,archivo,por encima,2026-12-26,
+android/proyecto/app/src/main/java/com/onezero/industryart/RedLocal.java,archivo,por encima,2026-12-26,
+android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-hdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-mdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/values-night/colors.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/values-night/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/values/colors.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/values/strings.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/main/res/values/themes.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/normal/AndroidManifest.xml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/app/src/normal/java/com/onezero/industryart/Tienda.java,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/build.gradle,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/gradle.properties,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/keystore.properties.ejemplo,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/publicidad.properties.ejemplo,archivo,pendiente,,Falta: sesión 1 sin tiempo
+android/proyecto/settings.gradle,archivo,pendiente,,Falta: sesión 1 sin tiempo
+auditoria/PROMPT-AUDITORIA.md,archivo,revisado,2026-12-26,
+auditoria/README.md,archivo,revisado,2026-12-26,
+base/industry-art-1.6.6.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/armar.sh,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/capturar_dic.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/comprobar.sh,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/enlaces.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/alegreya-latin-700-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/alegreya-latin-ext-700-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/asap-latin-ext-wght-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/asap-latin-wght-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/chivo-mono-latin-wght-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/grenze-gotisch-latin-700-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/alegreya.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/asap.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/chivo-mono.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/grenze-gotisch.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/londrina-solid.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/licencias/mansalva.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/londrina-solid-latin-900-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/fuentes/mansalva-corta-400-normal.woff2,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/generar_iconos.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_de.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_it.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_ja.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_ko.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/canon_zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/claves.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/de.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/diccionarios.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/glosario.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_de.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_it.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_ja.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_ko.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/historia_zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/idiomas_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/it.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/ja.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/ko.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/ru.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/tr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/idiomas/zh.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ligero.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/musica/musica_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_arcade.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_aventura.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_bastion.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_cenital.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_mando.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_motor.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficina/ofi_vestuario.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficio/oficio.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/oficio/oficio.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pantalla/carga.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pantalla/pantalla.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pantalla/pantalla.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/aplicacion.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/botrun.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/cine.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/compras.js,archivo,por encima,2026-12-26,
+build/pruebas/fuzz_w.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/migra.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/musica.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/pantallas.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pruebas/qa_bot_r.js,archivo,por encima,2026-12-26,
+build/pruebas/tofi.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pulido_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/pulido_1_0.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/armar_ruta.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/canon.txt,archivo,por encima,2026-12-26,
+build/ruta/canon_fr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/canon_pt.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/cine_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/corrientes.txt,archivo,por encima,2026-12-26,
+build/ruta/diario_3_2.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/historia.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/historia_fr.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/historia_pt.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/ruta.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/ruta_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/vinetas_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/vivo.css,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/ruta/vivo_3_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/sw.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/temas_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/verificar_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/vida_1_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+build/vida_2_0.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0-web.zip,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+definitiva-1.0/industry-art-1.0.ipa,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2-completo.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2-completo.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2-completo.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2.aab,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2.apk,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+dist/industry-art-3.2.2.ipa,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/BIBLIA.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/COMUNIDAD-DESDE-CERO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/DERECHOS_DE_AUTOR.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/ESTADO-Y-VALORACION-2026-12-22.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/HISTORIA.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/MERCADO_Y_FUTURO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/NEGOCIO-LANZAMIENTO-COMUNIDAD.md,archivo,por encima,2026-12-26,
+docs/PATENTES.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/PLAN.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/PREGUNTAS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/README.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/RECLAMO_DE_DERECHOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/RELEVO.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+docs/TEXTOS-LISTOS.md,archivo,pendiente,,Falta: sesión 1 sin tiempo
+escritorio/LEEME.txt,archivo,pendiente,,Falta: sesión 1 sin tiempo
+escritorio/armar.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+escritorio/main.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/kit.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/libro.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/pagina.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/privacidad.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/simulacion.py,archivo,por encima,2026-12-26,
+herramientas/textos.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+herramientas/word.py,archivo,pendiente,,Falta: sesión 1 sin tiempo
+index.html,archivo,por encima,2026-12-26,
+ios/IndustryArt/AppDelegate.swift,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/Assets.xcassets/AppIcon.appiconset/icono-1024.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/Assets.xcassets/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/Assets.xcassets/Fondo.colorset/Contents.json,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/JuegoViewController.swift,archivo,pendiente,,Falta: sesión 1 sin tiempo
+ios/IndustryArt/Tienda.swift,archivo,por encima,2026-12-26,
+ios/project.yml,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/apple-touch-icon.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/compartir.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/icono-192.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/icono-512.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/icono-maskable-512.png,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/index.html,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/manifest.webmanifest,archivo,pendiente,,Falta: sesión 1 sin tiempo
+web/privacidad.html,archivo,por encima,2026-12-26,
+web/sw.js,archivo,pendiente,,Falta: sesión 1 sin tiempo
+Acontecimiento: 1755 | tormenta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1789 | multitud,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1816 | escritorio,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1839 | ojo,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1877 | concierto,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1895 | teatro,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1914 | tormenta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1918 | puerta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1927 | teatro,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1929 | ciudad,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1939 | tormenta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1945 | firma,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1958 | maquina,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1969 | espacio,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1983 | maquina,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1989 | multitud,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 1999 | radio,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2007 | ojo,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2020 | puerta,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2031 | maquina,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2069 | espacio,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2112 | archivo,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2155 | concierto,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2204 | mar,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2250 | ojo,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Acontecimiento: 2300 | firma,acontecimiento,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1700 Barroco,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1730 Rococó,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1765 Estampa de Edo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1785 Neoclásico,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1798 Litografía,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1819 Romanticismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1831 La gran ola,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1841 Realismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1861 Artes y Oficios,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1874 Impresionismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1889 Cartel de bulevar,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1900 Art Nouveau,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1910 Calavera de imprenta,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1917 De Stijl,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1920 Bauhaus,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1923 Constructivismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1925 Art Déco,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1930 Surrealismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1935 Aerodinámico,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1941 Cine negro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1950 Era atómica,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1957 Estilo suizo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1962 Pop,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1965 Op Art,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1967 Psicodelia,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1971 Firma de vagón,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1974 Carátula de salsa,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1977 Fotocopia punk,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1981 Memphis,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1985 8 bits,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1988 Cartel chicha,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1991 Volante de rave,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 1996 Primera web,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2000 Burbuja del 2000,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2009 Cuero y madera digital,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2013 Diseño plano,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2018 Arte generativo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2024 Nuevo brutalismo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2040 Códice nuevo,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2065 Biolumen,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2095 Escritura de nudos,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2120 Grieta de oro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2155 Trazo desde el aire,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2190 Celosía infinita,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2235 Disco de oro,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Corriente: 2275 La primera firma,corriente,por encima,2026-12-26,Leído; sin fuente salvo lo dicho en 03
+Página de La Ruta 1,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 2,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 3,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 4,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 5,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 6,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 7,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 8,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 9,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 10,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 11,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 12,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 13,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 14,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 15,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 16,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 17,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 18,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 19,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 20,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 21,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 22,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 23,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 24,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 25,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 26,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 27,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 28,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 29,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 30,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 31,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 32,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 33,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 34,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 35,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 36,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 37,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 38,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 39,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 40,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 41,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 42,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 43,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 44,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 45,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 46,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 47,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 48,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 49,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 50,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 51,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 52,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 53,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 54,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 55,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 56,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 57,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 58,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 59,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 60,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 61,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 62,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 63,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 64,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 65,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 66,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 67,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 68,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 69,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 70,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 71,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 72,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 73,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 74,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 75,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 76,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 77,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 78,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 79,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 80,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 81,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 82,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 83,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 84,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 85,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 86,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 87,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 88,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 89,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 90,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 91,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 92,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 93,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 94,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 95,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 96,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 97,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 98,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 99,página,pendiente,,Falta: sesión 1 sin tiempo
+Página de La Ruta 100,página,pendiente,,Falta: sesión 1 sin tiempo
+Idioma es,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma en,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma fr,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma pt,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma de,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma it,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma ru,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma zh,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma ja,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma ko,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Idioma tr,idioma,por encima,2026-12-26,Comprobación automática y muestra; ver 05-textos
+Pantalla: Portada,pantalla,por encima,2026-12-26,
+Pantalla: Nueva partida (5 pasos),pantalla,por encima,2026-12-26,
+Pantalla: Tutorial,pantalla,por encima,2026-12-26,
+"Pantalla: Estudio (Inicio, Metas, Editor)",pantalla,por encima,2026-12-26,
+Pantalla: Obras: nueva obra,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Obras: producción y estreno,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Talento,pantalla,por encima,2026-12-26,
+Pantalla: Mundo,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Negocio,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Salón,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: La Ruta,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Ajustes,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Tienda y compras,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Sala LAN,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Pantalla: Editor y paquetes,pantalla,pendiente,,Falta: sesión 1 sin tiempo
+Botones (acciones ACT del juego),botón,por encima,2026-12-26,"Solo la prueba automática del autor (492 acciones, 0 errores); no revisados uno a uno"
+Cinemáticas,cinemática,por encima,2026-12-26,Vista la de entrada y capturas sueltas; prueba cine.js pasa sola
 Música y sonidos,música,pendiente,,Se genera por código; no se ha escuchado
