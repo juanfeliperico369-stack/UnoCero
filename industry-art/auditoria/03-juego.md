@@ -18,7 +18,7 @@
 | Avatar de ~25 atributos | identidad | sí | sí | reducir |
 | Ofertas de empleo | vida del autor | sí | sí | interrumpen demasiado |
 
-## Partidas simuladas (35, con el bot del propio autor)
+## Partidas simuladas (33 y 6 de comprobación, con el bot del propio autor)
 Sirven para detectar roturas, no para saber si divierte. Sin errores de página ni `NaN` en ninguna.
 
 | Partidas | Resultado |
@@ -29,7 +29,7 @@ Sirven para detectar roturas, no para saber si divierte. Sin errores de página 
 | Sin hacer nada, 100 años | nunca quiebra, ni en dificultad 4 |
 | Dificultad 4 jugando | con capital normal quiebran 4 de 5 (1808 y 1930–1932); una con solo 2 M de capital sobrevive sin ganar |
 
-**La Ruta** (años de juego): nivel 1 en 0,1–0,8; nivel 10 en ~1–3 jugando (~12 sin hacer nada); nivel 50 en 15–56; nivel 100 en 48–74. Hay progreso incluso sin hacer nada.
+**La Ruta** (años de juego): nivel 1 en 0,1–0,8; nivel 10 en 0,6–3 jugando (~12 sin hacer nada); nivel 50 en 10–29 (56 en una partida pobre en dificultad máxima); nivel 100 en 33–74. Hay progreso incluso sin hacer nada.
 
 ## Verosimilitud y hechos
 Los 26 acontecimientos (19 reales, 7 de ficción futura) y las 46 corrientes se leyeron. Con conocimiento general casi todo parece correcto; **solo comprobé con fuentes** la Catrina (H-016), además de las cifras del cine mudo. El resto queda «por encima» en COBERTURA.csv. Matiz: el origen portugués de «barroco» se discute y el juego lo da por seguro (opinión). Lo que más falla no son las fichas sino la simulación: H-002 y H-003.

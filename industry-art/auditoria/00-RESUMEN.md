@@ -25,7 +25,7 @@ La Ruta y sus cinemáticas · la identidad visual · seis siglos y siete medios 
 | Verosimilitud | 4 | anacronismos · H-002, H-003 |
 | Código | 4 | 319 reasignaciones · consolidar capas |
 | Rendimiento | 5 | bien al inicio, mal tarde · H-004 |
-| Estabilidad | 8 | sin errores en 35 partidas · probar en teléfonos |
+| Estabilidad | 8 | sin errores de página en las partidas simuladas · probar en teléfonos |
 | Seguridad | 7 | sin llaves ni ejecución · H-008, H-011, H-015 |
 | Idiomas | 3 | H-001, H-006 · ocultar y revisar |
 | Arte | 7 | voz propia · unificar oficina y cómic |

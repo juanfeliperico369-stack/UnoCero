@@ -1,7 +1,7 @@
 # Bitácora · auditoría de Claude
 
 ## Sesión 1 (26-12-2026)
-Hecho: armado y pruebas; primera partida; 35 partidas simuladas; guardado, errores y llaves; rendimiento; comprobación automática de textos; capturas; reglas clave de tienda, competencia, negocio.
+Hecho: armado y pruebas; primera partida; 33 partidas simuladas y 6 de comprobación; guardado, errores y llaves; rendimiento; comprobación automática de textos; capturas; reglas clave de tienda, competencia, negocio.
 
 Límites: jugó una IA, no una persona; teléfono simulado; no escuché audio; antes de jugar había leído el README.
 

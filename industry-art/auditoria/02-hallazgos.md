@@ -48,7 +48,7 @@ Tipo: equilibrio
 Certeza: comprobado con el bot del autor (no es una persona)
 Dónde: economía general; dificultad 4
 Cómo repetirlo: `build/pruebas/qa_bot_r.js`, partidas desde 1925.
-Qué pasa y qué debería pasar: en dificultades 0–2, casi ninguna partida llega a caja negativa y la caja suele crecer cientos o miles de veces. En dificultad 4: jugando con capital normal, quiebran 4 de 5 partidas (1808 y 1930–1932); sin hacer nada durante 25–100 años, se sobrevive con millones. El cine da fortunas; con solo música la caja baja de 1.126 M a 6 M (dólares de hoy) en 40 años aunque ninguna obra figure como pérdida.
+Qué pasa y qué debería pasar: en dificultades 0–2, casi ninguna partida llega a caja negativa y la caja suele crecer cientos o miles de veces. En dificultad 4: jugando con capital normal, quiebran 4 de 5 partidas (1808 y 1930–1932); sin hacer nada durante 25–100 años, se sobrevive con millones. El cine da fortunas; con solo música la caja baja de 1.126 M a 6 M (dólares de hoy) en 50 años aunque ninguna obra figure como pérdida.
 A quién afecta y cuánto: a la rejugabilidad: sin amenaza no hay decisión.
 Cómo lo arreglarías y cuánto trabajo pide: costos fijos ligados al tamaño, ingresos decrecientes, rentabilidad comparable entre medios, y una prueba automática de equilibrio. Varias semanas.
 
@@ -119,7 +119,7 @@ Cómo lo arreglarías y cuánto trabajo pide: horas.
 Gravedad: leve
 Tipo: error
 Certeza: comprobado
-Cómo repetirlo: `build/comprobar.sh`: fallaron «cinematicas» (tiempo agotado) y «compras»; solas, cine pasa y compras falla 1 de 3. Una página vacía `file://` en ese navegador también pierde datos al reabrir (3 de 20): culpa del entorno, no probada del juego.
+Cómo repetirlo: `build/comprobar.sh`: fallaron «cinematicas» (tiempo agotado) y «compras»; sola, cine pasa y compras falla a veces. Una página vacía `file://` en ese navegador también pierde datos al reabrir: culpa del entorno, no probada del juego.
 Cómo lo arreglarías y cuánto trabajo pide: servir por `http://localhost` en las pruebas. Horas.
 
 ### H-014 · Repetición del nombre y rótulos confusos
