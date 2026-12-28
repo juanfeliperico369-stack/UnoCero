@@ -6,8 +6,8 @@ Qué pasó con cada hallazgo en la 4.0.0 (28‑dic‑2026). La auditoría avisó
 |---|---|---|
 | H‑001 y H‑025 · Idiomas en beta | Parcial | Botones y frases principales corregidos, talleres traducidos aparte y prueba nueva (`build/pruebas/idiomas.js`). Siguen en beta: ningún hablante nativo los ha leído |
 | H‑002 y H‑003 · 1925 como hoy | Arreglado en partidas nuevas | Costos e ingresos del cine por década (`build/seguro/economia_4_0.js`). Las partidas viejas no cambian |
-| H‑004 · Partidas largas lentas | Parcial | En una partida de 90 años, la semana pasó de 13,9 a 8,8 ms (mediana) y el guardado de 9,93 a 8,97 MB. Falta medir 200 años |
-| H‑005 · Sin riesgo real | Parcial | Ser grande cuesta más cada mes, según la dificultad. Una estrategia agresiva todavía gana mucho |
+| H‑004 · Partidas largas lentas | Parcial | En una partida de 90 años, la semana pasó de 13,9 a 8,8 ms (mediana) y el guardado de 9,93 a 8,97 MB. En la 4.0.1: 200 años seguidos (1900 a 2100) sin errores, con la semana en 20 ms y 10,7 MB al final; y donde guardar tarda, el juego guarda cada tres meses y al salir, en vez de cada mes. Falta un teléfono real: con el procesador frenado seis veces, cada guardado de una partida de 85 años tarda unos 2 s |
+| H‑005 · Sin riesgo real | Parcial | Ser grande cuesta más cada mes, según la dificultad. En la 4.0.1 pesa más desde 60 obras típicas: el estilo agresivo termina 80 años con 85 obras típicas en caja y no con 115. Sigue sin haber peligro serio de quiebra para quien juega bien; subirlo es decisión con jugadores |
 | H‑006 · Español dentro del inglés | Arreglado | 595 frases traducidas |
 | H‑007 · Mucho formulario | Arreglado | Modo fácil de tres decisiones: de 217 botones a unos 27 |
 | H‑008 a H‑012 | Arreglado | Privacidad, tamaño de letra, consumo en reposo, validación de partidas y lectores de pantalla |

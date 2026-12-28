@@ -23,7 +23,7 @@ Al 28 de diciembre de 2026. Versión vigente: **4.0.1 «El hilo y la chispa»**.
 - **Lo que ya no falta es contenido.** Agregar más antes de que alguien juegue tiene poco valor.
 - **El riesgo mayor es que nadie se entere.** La simulación lo dice claro: con mil instalaciones se pierden unos USD 241; con treinta mil quedan unos USD 1.925 en el año.
 - **Lo mejor que tiene** es que cada decisión enseña algo real sin sentirse como una clase, y que no se parece a los demás de la tienda.
-- **Lo más frágil:** idiomas en beta, partidas de más de cien años y todo lo que nunca se probó en un teléfono de verdad.
+- **Lo más frágil:** idiomas en beta, partidas muy largas en teléfonos modestos y todo lo que nunca se probó en un teléfono de verdad.
 
 ## Las próximas dos semanas
 

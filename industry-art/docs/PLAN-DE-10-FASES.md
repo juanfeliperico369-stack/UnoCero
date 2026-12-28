@@ -8,10 +8,10 @@ Al 28 de diciembre de 2026, con la 4.0.1 «El hilo y la chispa». El plan cambia
 | 2 | Plan que cambia | Este documento, `PROPUESTAS.md` y `PREGUNTAS.md` | Completado, y sigue abierto |
 | 3 | Desarrollo principal | Los dos talleres, 24 encargos con historia, encargos sin fin, archivo, mejoras, cuatro finales y conexión con Like Book | Completado |
 | 4 | Accesibilidad, controles e inclusión | Teclado y lector de pantalla en los talleres, botones de 44 px, «reducir movimiento», tres cuerpos y cinco tonos de piel, tamaño de letra del teléfono, modo fácil de tres decisiones | Completado en código. No completado: probarlo con personas |
-| 5 | Segundo desarrollo: estabilizar | Economía por época, costo de ser grande, partidas largas más livianas, idiomas | Completado. Parcial: partidas de 200 años (ver fase 8) |
+| 5 | Segundo desarrollo: estabilizar | Economía por época, costo de ser grande, partidas largas más livianas, idiomas | Completado |
 | 6 | Errores | Los 31 hallazgos de la auditoría: 25 cerrados, 4 parciales y 2 que son del autor | Completado lo que depende del código: `../auditoria/RESPUESTA-4.0.md` |
 | 7 | Tercer desarrollo y detalles | Piezas para la mesa de trabajo, retos «¡Más raro!», impresos, datos poco conocidos, sucesos entre encargos | Completado |
-| 8 | Optimización | Semana simulada un 31 % más rápida en partida de 90 años y guardado un 10 % menor | En proceso: falta medir 200 años y teléfonos reales |
+| 8 | Optimización | Semana simulada un 31 % más rápida en partida de 90 años y guardado un 10 % menor | En proceso: 200 años medidos sin errores en la 4.0.1; faltan teléfonos reales |
 | 9 | Reimaginar todo el proyecto | Mirar el juego entero desde cero: qué sobra, qué se une, qué se reescribe. Conviene hacerlo con opiniones de los probadores, no antes | No completado |
 | 10 | Estabilización total y auditoría final | Prueba larga única, auditoría con `../auditoria/PROMPT-AUDITORIA.md` y una vuelta más de arreglos con sus notas | En proceso: el prompt está listo; falta correrlo sobre la 4.0 |
 
