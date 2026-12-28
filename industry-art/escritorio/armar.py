@@ -4,9 +4,9 @@ import glob, json, os, re, shutil, stat, sys, zipfile
 AQ = os.path.dirname(os.path.abspath(__file__))
 zips, html, ico, sal = sys.argv[1:5]
 ed = sys.argv[5] if len(sys.argv) > 5 else ''
-V = '3.2.2'
+V = '4.0.0'
 os.makedirs(sal, exist_ok=True)
-APP = {'package.json': json.dumps({'name': 'industry-art' + ('-completo' if ed else ''), 'productName': 'Industry Art', 'version': V, 'main': 'main.js', 'author': 'Industry Art'}).encode(),
+APP = {'package.json': json.dumps({'name': 'industry-art' + ('-completo' if ed else ''), 'productName': 'Industry Art', 'version': V, 'main': 'main.js', 'dlc': bool(ed), 'author': 'Industry Art'}).encode(),
        'main.js': open(os.path.join(AQ, 'main.js'), 'rb').read(), 'index.html': open(html, 'rb').read(), 'icono.png': open(ico, 'rb').read()}
 # Idiomas del navegador interno que hacen falta; los demás solo pesan
 LOC = re.compile(r'locales/(es|es-419|en-US|fr|pt-BR|de|it|ru|zh-CN|ja|ko|tr)\.pak$')
@@ -35,3 +35,10 @@ for z in sorted(glob.glob(os.path.join(zips, 'electron-v*.zip'))):
         for n, d in APP.items(): mete(res + n, d, stat.S_IFREG | 0o644)
         mete('LEEME.txt', open(os.path.join(AQ, 'LEEME.txt'), 'rb').read(), stat.S_IFREG | 0o644)
     print(f, os.path.getsize(f) // 2**20, 'MB')
+# El DLC «Moda y aparatos» para la edición Completa: en Steam y Epic es un contenido aparte que se instala en la misma carpeta
+if ed:
+    f = os.path.join(sal, f'IndustryArt-{V}-DLC-Moda-y-aparatos.zip')
+    with zipfile.ZipFile(f, 'w', zipfile.ZIP_DEFLATED) as b:
+        b.writestr('dlc/moda-tech.json', json.dumps({'id': 'moda-tech', 'v': 1, 'nombre': 'Industry Art: Moda & Tech'}, ensure_ascii=False))
+        b.writestr('LEEME-DLC.txt', 'Windows y Linux: descomprime aqui, en la carpeta "Industry Art" (queda "Industry Art/dlc").\nMac: copia la carpeta "dlc" en ~/Library/Application Support/Industry Art/\n\nWindows and Linux: unzip into the "Industry Art" folder (you get "Industry Art/dlc").\nMac: copy the "dlc" folder to ~/Library/Application Support/Industry Art/\n')
+    print(f)

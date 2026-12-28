@@ -17,7 +17,7 @@ const [ix, sal, csv] = process.argv.slice(2);
       const limpio = [...x.querySelectorAll("*")].reverse(); limpio.forEach((e) => [...e.attributes].forEach((a) => e.removeAttribute(a.name)));
       return { h: x.innerHTML, web, app };
     });
-    if (l == "es" && csv) fs.writeFileSync(csv, "\ufeffID del producto,Nombre,Precio USD,Prioridad\n" + (await p.evaluate(() => [["todo", "Juego completo", "2.99", "1 obligatorio"], ...[1, 3, 5, 10].map((n) => ["apoyo_" + n, "Aporte de " + n, n + ".00", "1 obligatorio"]), ...RTH.map((_, i) => ["pack_" + i, "Temporada " + (i + 1), "0.99", "1 obligatorio"]), ...RTCOL.map((o) => [rtSku(o.id), rtNom(o), (RTT[o.t][4] / 100).toFixed(2), "2 después"])].map((f) => f.map((c) => '"' + String(c).replace(/"/g, '""') + '"').join(",")).join("\n"), null)));
+    if (l == "es" && csv) fs.writeFileSync(csv, "\ufeffID del producto,Nombre,Precio USD,Prioridad\n" + (await p.evaluate(() => [["todo", "Juego completo", "4.99", "1 obligatorio"], ...[1, 3, 5, 10].map((n) => ["apoyo_" + n, "Aporte de " + n, n + ".00", "1 obligatorio"]), ...RTH.map((_, i) => ["pack_" + i, "Temporada " + (i + 1), "0.99", "1 obligatorio"]), ...RTCOL.map((o) => [rtSku(o.id), rtNom(o), (RTT[o.t][4] / 100).toFixed(2), "2 después"])].map((f) => f.map((c) => '"' + String(c).replace(/"/g, '""') + '"').join(",")).join("\n"), null)));
   }
   await b.close();
   const n = { es: "En iPhone y iPad no hay anuncios y las compras las cobra Apple. La versión para navegador y la completa no llevan anuncios ni compras.", en: "On iPhone and iPad there are no ads, and purchases are charged by Apple. The browser version and the full edition have no ads or purchases." };

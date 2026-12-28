@@ -1,4 +1,4 @@
-INDUSTRY ART 3.2.2
+INDUSTRY ART 4.0.0
 
 Windows   Abre "Industry Art.exe". Si aparece SmartScreen: "Más información" > "Ejecutar de todas formas" (el programa aún no lleva firma de editor).
 Linux     Abre "industry-art". Si no arranca: chmod +x industry-art
@@ -6,6 +6,7 @@ Mac       La app aún no está firmada por Apple. Mueve "Industry Art.app" a Apl
           xattr -cr "/Applications/Industry Art.app"
           Si aún dice que está dañada: codesign --force --deep -s - "/Applications/Industry Art.app"
 
+Edición Completa: para jugar los talleres de moda y aparatos, descomprime el DLC en esta carpeta (en Mac, mira LEEME-DLC.txt).
 F11 o Alt+Enter: pantalla completa. Funciona sin internet y tu partida se queda en tu equipo.
 
 ---
@@ -15,6 +16,7 @@ Mac       Not signed by Apple yet. Move "Industry Art.app" to Applications, then
           xattr -cr "/Applications/Industry Art.app"
           If it still says damaged: codesign --force --deep -s - "/Applications/Industry Art.app"
 
+Complete edition: to play the fashion and device workshops, unzip the DLC into this folder (on Mac, see LEEME-DLC.txt).
 F11 or Alt+Enter: full screen. Works offline; your save stays on your computer.
 
 Electron (licencia MIT) y Chromium: ver LICENSE y LICENSES.chromium.html.

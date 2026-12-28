@@ -1,7 +1,7 @@
 // ===== Talleres 4.0 · «El hilo y la chispa»: moda y tecnología =====
 // Un encargo: escuchar → diseñar → cortar o conectar → decidir quién lo hace → decidir algo difícil → mostrarlo → vivir con lo que pasó.
 const HYCAP = __CAPS__;
-const HYOK = window.IA_DLC !== 0;
+const HYOK = window.IA_DLC !== 0 && !/[?&]dlc=0/.test(location.search);
 const HYC0 = 7,
   HYR0 = 11;
 const HYS = (() => {
