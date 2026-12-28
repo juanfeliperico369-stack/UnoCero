@@ -134,3 +134,6 @@ html[data-mar=cinta] .hoja{border-top:18px solid #111;border-image:repeating-lin
 html[data-mar=tinta] .hoja{border-top:16px solid #15121d;border-radius:0 0 22px 22px}
 html[data-mar=arco] .hoja{border-top:10px solid;border-image:linear-gradient(90deg,#ff5470,#ffc53d,#3dbfb0,#2a7fd4) 10}
 @media (max-width:380px){.rt-pag .c2,.rt-pag .v2,.rt-pag.l1 .c2,.rt-pag.l1 .v2{grid-column:1/-1}.rt-pag .v2{aspect-ratio:16/9}.rt-ses{grid-template-columns:repeat(5,1fr)}}
+
+/* Sitio para el aviso flotante: lo de abajo siempre se puede subir por encima (H-019) */
+body:has(#rtpil) #main{padding-bottom:132px!important}

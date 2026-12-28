@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "3.2.2";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "4.0.0";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -228,7 +228,10 @@ oficina = '\n'.join([lee(OFI, f) for f in partes] + [lee(AQUI, 'vida_1_0.js'), l
 # 15. La Ruta 3.0: niveles, temporadas, historia en cómic, colección, tienda y apoyo (build/ruta/)
 sys.path.insert(0, os.path.join(AQUI, 'ruta'))
 import armar_ruta
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
+# 18. Seguro 4.0 (lo de afuera entra limpio, cada cosa en su época) y Talleres 4.0 (moda y tecnología, build/talleres/)
+sys.path.insert(0, os.path.join(AQUI, 'talleres'))
+import armar_talleres
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + armar_talleres.js() + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -238,7 +241,7 @@ INI = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">'
 if not h.startswith(INI):
     sys.exit('[csp] el documento no empieza como se esperaba')
 h = INI + '<meta http-equiv="Content-Security-Policy" content="' + CSP + '"><meta name="referrer" content="no-referrer">' + h[len(INI):]
-css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n') + '\n' + armar_ruta.css()
+css_ofi = open(os.path.join(OFI, 'ofi.css'), encoding='utf-8').read().strip('\n') + '\n' + armar_ruta.css() + '\n' + armar_talleres.css()
 h = rep(h, '</style></head><body><div id="app">', '\n' + css_ofi + '\n</style></head><body><div id="app">', 1, 'css oficina')
 
 ENL = json.dumps(json.load(open(os.path.join(AQUI, 'enlaces.json'), encoding='utf-8')), ensure_ascii=False).replace('<', '\\u003c')
@@ -446,6 +449,24 @@ dic = re.search(r'(?:<script type="application/json" id="dic-[a-z]+">.*?</script
 carga = lee(PTA, 'carga.html').replace('@LOGO@', dataurl('icono-192.png'))
 h = h[:dic.start()] + '</head><body>' + carga + dic[0].replace('<script type="application/json"', '<script translate="no" type="application/json"') + h[dic.end() + len('</head><body>'):]
 
+# ------------------------------------------------------------------ 18. arreglos de la auditoría (26‑dic‑2026)
+h = rep(h, '(Math.floor(z * L.length) % L.length)];', 'frElige(L, z, P, y)];', 1, 'frases por época')
+h = rep(h, '${RF.map((x, i) => `<option value="${i}"${i == PL.rf', '${RF.map((x, i) => !rfOk(i, P.m) ? "" : `<option value="${i}"${i == PL.rf', 1, 'formatos por época')
+h = rep(h, 'RG.norte, "", 10, 1850]', 'RG.norte, "", 10, 1950]', 1, 'pop days')
+h = rep(h, 'cargarS(x);\n      autoSv();\n      toast("Partida importada");', 'cargarS(sgPartida(x));\n      autoSv();\n      toast("Partida importada");', 1, 'partida ajena')
+h = rep(h, 'const o = JSON.parse(String(r.result));\n      if (!o || o.tipo', 'const o = sgLimpia(JSON.parse(String(r.result)));\n      if (!o || o.tipo', 1, 'taller ajeno')
+h = rep(h, 'const toast = (t) => {', 'const toast = (t) => {\n  if (typeof sgDi == "function") sgDi(t);', 1, 'aviso con voz')
+h = rep(h, 'lim.connect(MUX.master);', 'const tope = c.createWaveShaper(), cv = new Float32Array(2049);\n  // Tope suave: transparente hasta 0,8 y nunca pasa de 0,97 (siete piezas recortaban)\n  for (let i = 0; i < 2049; i++) { const x = (i - 1024) / 512, a = Math.abs(x); cv[i] = Math.sign(x) * (a < 0.8 ? a : 0.8 + 0.17 * Math.tanh((a - 0.8) / 0.17)); }\n  tope.curve = cv;\n  const mitad = c.createGain();\n  mitad.gain.value = 0.5;\n  lim.connect(mitad);\n  mitad.connect(tope);\n  tope.connect(MUX.master);', 1, 'tope de la música')
+h = rep(h, 'OXS.raf = requestAnimationFrame(oxLoop);\n  const dt', 'OXS.raf = requestAnimationFrame(oxLoop);\n  // Si nadie toca nada, la oficina baja a 15 cuadros por segundo: menos batería y menos calor\n  if (performance.now() - OXQ > 6000 && (OXQN = (OXQN + 1) % 4)) return;\n  const dt', 1, 'oficina en reposo')
+h = rep(h, 'function oxLoop(t) {', 'let OXQ = 0, OXQN = 0;\n["pointerdown", "pointermove", "keydown", "wheel"].forEach((e) => addEventListener(e, () => (OXQ = performance.now()), { passive: true, capture: true }));\nfunction oxLoop(t) {', 1, 'oficina toque')
+for viejo, nuevo in [('y quien no lo tenga no puede entrar ni leer nada', 'que protege de curiosos en una red de confianza; no uses el modo LAN en redes públicas'), ("and anyone without it can't join or read anything", "which keeps nosy people out on a network you trust; don't use LAN mode on public networks"),
+                     ('et sans lui personne ne peut entrer ni rien lire', "ce qui protège des curieux sur un réseau de confiance ; n'utilise pas le mode LAN sur un réseau public"), ('e quem não o tiver não pode entrar nem ler nada', 'o que protege de curiosos numa rede de confiança; não use o modo LAN em redes públicas')]:
+    print('LAN:', h.count(viejo))
+    h = h.replace(viejo, nuevo)
+for viejo, nuevo in [('toca: d\\u00F3lares de hoy', 'ver en d\\u00F3lares de hoy'), ('toca: dólares de hoy', 'ver en dólares de hoy'), ("tap: today's dollars", "see today's dollars"), ("touche : dollars d'aujourd'hui", "voir en dollars d'aujourd'hui"), ('toque: dólares de hoje', 'ver em dólares de hoje')]:
+    print('rótulo:', viejo, h.count(viejo))
+    h = h.replace(viejo, nuevo)
+
 open(OUT, 'w', encoding='utf-8').write(h)
 
 # ------------------------------------------------------------------ 11. carpeta web
@@ -471,7 +492,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'3.2.2-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'4.0.0-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

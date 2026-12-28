@@ -161,10 +161,10 @@ const rtLibre = (t, k) => {
 };
 const RTPR = {};
 const rtUsd = (c) => "US$ " + (c / 100).toFixed(2);
-const rtPrecio = (id) => RTPR[id] || rtUsd(id == "todo" ? 300 : /^pack:/.test(id) ? 99 : /^apoyo:/.test(id) ? { 1: 100, 3: 300, 5: 500, 10: 1000 }[id.slice(6)] : RTT[(RTX[id] || {}).t || "ac"][4]);
+const rtPrecio = (id) => RTPR[id] || rtUsd(id == "todo" ? 499 : /^pack:/.test(id) ? 99 : /^apoyo:/.test(id) ? { 1: 100, 3: 300, 5: 500, 10: 1000 }[id.slice(6)] : RTT[(RTX[id] || {}).t || "ac"][4]);
 
 // ---------- Usar una pieza ----------
-const rtEnUso = (o) => {
+let rtEnUso = (o) => {
   const k = String(o.k);
   if (o.t == "tema") return CFG.tema == k;
   if (o.t == "ac") return (CFG.acc | 0) == +k;

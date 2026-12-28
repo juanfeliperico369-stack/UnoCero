@@ -116,7 +116,8 @@ public class MainActivity extends ComponentActivity {
         ajustes.setMediaPlaybackRequiresUserGesture(false);
         ajustes.setAllowFileAccess(false);
         ajustes.setAllowContentAccess(true);
-        ajustes.setTextZoom(100);
+        // Respeta el tamaño de letra del teléfono, con un tope para que los botones no se rompan
+        ajustes.setTextZoom(Math.max(90, Math.min(130, Math.round(getResources().getConfiguration().fontScale * 100))));
 
         WebViewAssetLoader cargador = new WebViewAssetLoader.Builder()
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
@@ -271,6 +272,8 @@ public class MainActivity extends ComponentActivity {
     }
 
     private void abrirFuera(Uri destino) {
+        String esquema = destino == null || destino.getScheme() == null ? "" : destino.getScheme().toLowerCase(java.util.Locale.ROOT);
+        if (!esquema.equals("https") && !esquema.equals("mailto") && !esquema.equals("likebook")) return;
         try {
             startActivity(new Intent(Intent.ACTION_VIEW, destino));
         } catch (ActivityNotFoundException ignored) {

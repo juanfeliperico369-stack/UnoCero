@@ -285,11 +285,22 @@ final class RedLocal {
             this.socket = socket;
         }
 
+        /** Lee una línea sin pasar nunca del tope: un equipo de la red no puede llenar la memoria. */
+        private String lineaConTope(BufferedReader in) throws IOException {
+            StringBuilder b = new StringBuilder();
+            int c;
+            while ((c = in.read()) != -1) {
+                if (c == '\n') return b.toString();
+                if (c != '\r') b.append((char) c);
+                if (b.length() > MAX_LINEA) return null;
+            }
+            return b.length() > 0 ? b.toString() : null;
+        }
+
         void leer() {
             try (BufferedReader in = new BufferedReader(new InputStreamReader(socket.getInputStream(), StandardCharsets.UTF_8))) {
                 String linea;
-                while ((linea = in.readLine()) != null) {
-                    if (linea.length() > MAX_LINEA) break;
+                while ((linea = lineaConTope(in)) != null) {
                     oyente.evento("mensaje", id, linea);
                 }
             } catch (IOException ignored) {
