@@ -430,3 +430,5 @@ ba554e8ca5cdca7b4ccc2d8a4d05e2a9d29cc168981e2532e7a78f63f96574a0  IndustryArt-4.
 ```
 
 Reemplaza a la 4.0.0. Firma: `FC:F2:B8:2F…`. `versionCode 47`.
+
+La app de iPhone 4.0.1 (`industry-art-4.0.1.ipa`, sin firmar): `4ec8b77e4f4d8f92203989900763a003ae52c546976fbdcc4e2d78c451394455`.
