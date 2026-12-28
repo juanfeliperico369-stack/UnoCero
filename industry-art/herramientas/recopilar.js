@@ -6,7 +6,7 @@ const E = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&
 const L = x("git", ["-C", R, "ls-files", "-z"], { maxBuffer: 1e8 }).toString().split("\0").filter(Boolean);
 if (L.some((f) => /\.(jks|keystore|p12|pem)$|keystore\.properties$|publicidad\.properties$/.test(f))) throw Error("hay una llave en git");
 const D = L.filter((f) => /^industry-art\/(docs|auditoria)\/.*\.md$|^industry-art\/README\.md$|^(CLAUDE|README)\.md$|^\.claude\/skills\/industry-art\/SKILL\.md$/.test(f));
-const O = ["README", "PLAN", "PLAN-DE-10-FASES", "PROPUESTAS", "PREGUNTAS", "BIBLIA", "HISTORIA", "ARTE", "INVESTIGACION", "NEGOCIO-LANZAMIENTO-COMUNIDAD", "COMUNIDAD-DESDE-CERO", "TEXTOS-LISTOS", "MERCADO_Y_FUTURO", "PATENTES", "DERECHOS_DE_AUTOR", "RECLAMO_DE_DERECHOS", "RELEVO"], pos = (f) => { const i = O.indexOf(path.basename(f, ".md")); return (f.includes("/docs/") ? 0 : 100) + (i < 0 ? 50 : i); };
+const O = ["README", "REPORTE-DE-ACTUALIDAD", "PLAN", "PLAN-DE-10-FASES", "PROPUESTAS", "PREGUNTAS", "BIBLIA", "HISTORIA", "ARTE", "INVESTIGACION", "NEGOCIO-LANZAMIENTO-COMUNIDAD", "COMUNIDAD-DESDE-CERO", "TEXTOS-LISTOS", "MERCADO_Y_FUTURO", "PATENTES", "DERECHOS_DE_AUTOR", "RECLAMO_DE_DERECHOS", "RELEVO"], pos = (f) => { const i = O.indexOf(path.basename(f, ".md")); return (f.includes("/docs/") ? 0 : 100) + (i < 0 ? 50 : i); };
 D.sort((a, b) => pos(a) - pos(b));
 // Texto propio de hasta 700 KB. Lo que sale del armado ya va dentro del juego
 const C = L.filter((f) => !D.includes(f) && !/^industry-art\/(index\.html|web\/|definitiva-1\.0\/|base\/)|\.(png|jpe?g|webp|woff2?|ttf|otf|zip|aab|apk|ipa|jar|ico|icns)$/.test(f)).map((f) => [f, fs.readFileSync(path.join(R, f))]).filter(([, b]) => b.length < 7e5 && !b.includes(0));

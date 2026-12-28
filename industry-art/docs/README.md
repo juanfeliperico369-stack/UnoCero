@@ -2,6 +2,7 @@
 
 | Documento | Para qué |
 |---|---|
+| [REPORTE-DE-ACTUALIDAD.md](REPORTE-DE-ACTUALIDAD.md) | En qué va el proyecto hoy |
 | [PLAN.md](PLAN.md) | Pedidos y fases, con su estado |
 | [PLAN-DE-10-FASES.md](PLAN-DE-10-FASES.md) | El plan vigente, fase por fase |
 | [PROPUESTAS.md](PROPUESTAS.md) | Todas las ideas: hechas, por decidir y descartadas |
