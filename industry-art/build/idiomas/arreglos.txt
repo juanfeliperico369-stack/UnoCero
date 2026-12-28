@@ -1,0 +1,274 @@
+hire|Einstellen|Assumi|Нанять|雇用|雇う|고용|İşe al
+fire|Entlassen|Licenzia|Уволить|解雇|解雇|해고|İşten çıkar
+you fire|Du entlässt|Licenzi|Ты увольняешь|你解雇了|解雇した相手：|해고한 사람:|İşten çıkardığın:
+play|Spielen|Gioca|Играть|开始玩|プレイ|플레이|Oyna
+sign|Unterschreiben|Firma|Подписать|签约|契約する|계약|İmzala
+deal|Geben|Dai le carte|Раздать|发牌|配る|카드 돌리기|Kart dağıt
+box office|Kinokasse|Botteghino|Сборы|票房|興行収入|흥행 수입|Gişe
+this week's box office|Kinokasse der Woche|Botteghino della settimana|Сборы недели|本周票房|今週の興行収入|이번 주 흥행|Haftanın gişesi
+cast|Besetzung|Cast|Актёрский состав|演员阵容|キャスト|출연진|Oyuncu kadrosu
+crew|Team|Troupe|Съёмочная группа|剧组|スタッフ|제작진|Ekip
+lead|Hauptrolle|Protagonista|Главная роль|主角|主役|주연|Başrol
+role|Rolle|Ruolo|Роль|角色|役|배역|Rol
+character|Figur|Personaggio|Персонаж|人物|登場人物|등장인물|Karakter
+characters|Figuren|Personaggi|Персонажи|人物|登場人物|등장인물|Karakterler
+score|Punkte|Punteggio|Оценка|分数|スコア|점수|Puan
+rating|Altersfreigabe|Classificazione|Рейтинг|分级|年齢区分|등급|Yaş sınıfı
+star|Star|Star|Звезда|明星|スター|스타|Yıldız
+stars|Stars|Star|Звёзды|明星|スター|스타|Yıldızlar
+star power|Starkraft|Potere da star|Звёздная сила|明星号召力|スター性|스타성|Yıldız gücü
+trailer|Trailer|Trailer|Трейлер|预告片|予告編|예고편|Fragman
+sequel|Fortsetzung|Sequel|Сиквел|续集|続編|속편|Devam filmi
+morale|Stimmung|Morale|Настрой|士气|やる気|사기|Moral
+energy|Energie|Energia|Энергия|精力|体力|에너지|Enerji
+hype|Hype|Attesa|Хайп|期待值|期待度|기대감|Beklenti
+skill|Können|Abilità|Мастерство|技艺|腕前|실력|Beceri
+fame|Bekanntheit|Fama|Известность|名气|知名度|명성|Ün
+shoot|Drehen|Gira|Снимать|开拍|撮影する|촬영|Çek
+stage|Bühne|Palco|Сцена|舞台|舞台|무대|Sahne
+plot|Handlung|Trama|Сюжет|剧情|あらすじ|줄거리|Olay örgüsü
+cover|Cover|Copertina|Обложка|封面|表紙|표지|Kapak
+press|Presse|Stampa|Пресса|媒体|報道|언론|Basın
+post|Beitrag|Post|Пост|帖子|投稿|게시물|Gönderi
+single|Single|Singolo|Сингл|单曲|シングル|싱글|Single
+song|Song|Canzone|Песня|歌曲|曲|노래|Şarkı
+tour|Tournee|Tour|Тур|巡演|ツアー|투어|Turne
+team|Team|Squadra|Команда|团队|チーム|팀|Ekip
+office|Büro|Ufficio|Офис|办公室|オフィス|사무실|Ofis
+market|Markt|Mercato|Рынок|市场|市場|시장|Pazar
+bank|Bank|Banca|Банк|银行|銀行|은행|Banka
+game|Spiel|Gioco|Игра|游戏|ゲーム|게임|Oyun
+games|Spiele|Giochi|Игры|游戏|ゲーム|게임|Oyunlar
+comic|Comic|Fumetto|Комикс|漫画|コミック|만화|Çizgi roman
+comics|Comics|Fumetti|Комиксы|漫画|コミック|만화|Çizgi romanlar
+rival|Rivale|Rivale|Конкурент|对手|ライバル|라이벌|Rakip
+rivals|Rivalen|Rivali|Конкуренты|对手|ライバル|라이벌|Rakipler
+rights|Rechte|Diritti|Права|版权|権利|권리|Haklar
+share|Anteil|Quota|Доля|份额|シェア|점유율|Pay
+license|Lizenz|Licenza|Лицензия|授权|ライセンス|라이선스|Lisans
+plays|Aufrufe|Ascolti|Прослушивания|播放量|再生数|재생 수|Dinlenme
+people|Leute|Persone|Люди|人物|人々|사람들|Kişiler
+work|Werk|Opera|Работа|作品|作品|작품|Eser
+new work|Neues Werk|Nuova opera|Новая работа|新作品|新しい作品|새 작품|Yeni eser
+your works|Deine Werke|Le tue opere|Твои работы|你的作品|あなたの作品|내 작품|Eserlerin
+news|Nachrichten|Notizie|Новости|新闻|ニュース|뉴스|Haberler
+trends|Trends|Tendenze|Тренды|潮流|トレンド|트렌드|Trendler
+title|Titel|Titolo|Название|标题|タイトル|제목|Başlık
+help|Hilfe|Aiuto|Помощь|帮助|ヘルプ|도움말|Yardım
+director|Regie|Regia|Режиссёр|导演|監督|감독|Yönetmen
+creative director|Kreativleitung|Direzione creativa|Креативный директор|创意总监|クリエイティブディレクター|크리에이티브 디렉터|Kreatif direktör
+art director|Art Direction|Direzione artistica|Арт-директор|美术指导|アートディレクター|아트 디렉터|Sanat yönetmeni
+co-executive producer|Co-Executive Producer|Coproduttore esecutivo|Соисполнительный продюсер|联合执行制片人|共同製作総指揮|공동 총괄 프로듀서|Ortak yürütücü yapımcı
+studio creative team|Kreativteam des Studios|Team creativo dello studio|Творческая команда студии|工作室创意团队|スタジオの制作チーム|스튜디오 창작팀|Stüdyonun yaratıcı ekibi
+proposals for you|Vorschläge für dich|Proposte per te|Предложения для тебя|给你的提案|あなたへの提案|나를 위한 제안|Sana öneriler
+proposals|Vorschläge|Proposte|Предложения|提案|提案|제안|Öneriler
+propose your own project|Eigenes Projekt vorschlagen|Proponi un tuo progetto|Предложить свой проект|提出自己的项目|自分の企画を出す|내 프로젝트 제안하기|Kendi projeni öner
+decline|Ablehnen|Rifiuta|Отказаться|拒绝|断る|거절|Reddet
+ask for more money|Mehr Geld verlangen|Chiedi più soldi|Попросить больше денег|要求更多钱|増額を求める|돈을 더 요구하기|Daha fazla para iste
+bought|Gekauft|Comprato|Куплено|已购买|購入済み|구매함|Satın alındı
+in progress|In Arbeit|In corso|В работе|进行中|進行中|진행 중|Sürüyor
+none|Keine|Nessuno|Нет|无|なし|없음|Yok
+tight|Knapp|Risicato|Скромный|紧张|控えめ|빠듯함|Kısıtlı
+generous|Großzügig|Generoso|Щедрый|充裕|たっぷり|넉넉함|Cömert
+commission|Auftrag|Commissione|Заказ|委托|依頼|의뢰|Sipariş
+automatic production|Automatische Produktion|Produzione automatica|Автоматическое производство|自动制作|自動制作|자동 제작|Otomatik yapım
+automatic green light|Automatische Freigabe|Via libera automatico|Автоматический запуск|自动开绿灯|自動ゴーサイン|자동 제작 승인|Otomatik onay
+small campaign|Kleine Kampagne|Campagna piccola|Малая кампания|小型宣传|小さな宣伝|작은 홍보|Küçük kampanya
+national campaign|Landesweite Kampagne|Campagna nazionale|Национальная кампания|全国宣传|全国宣伝|전국 홍보|Ulusal kampanya
+worldwide movement|Weltweite Bewegung|Movimento mondiale|Мировое движение|全球风潮|世界的ムーブメント|세계적 움직임|Dünya çapında hareket
+world fiction|Geschichten der Welt|Finzione del mondo|Мировой вымысел|世界虚构故事|世界のフィクション|세계의 허구|Dünya kurmacası
+real history|Echte Geschichte|Storia vera|Реальная история|真实历史|実際の歴史|실제 역사|Gerçek tarih
+historical context|Historischer Kontext|Contesto storico|Исторический контекст|历史背景|時代背景|역사적 배경|Tarihsel bağlam
+lifeline|Lebenslinie|Linea della vita|Линия жизни|人生轨迹|人生の歩み|인생의 흐름|Yaşam çizgisi
+your specialties|Deine Spezialitäten|Le tue specialità|Твои специализации|你的专长|あなたの得意分野|내 전문 분야|Uzmanlıkların
+your full profile|Dein ganzes Profil|Il tuo profilo completo|Твой полный профиль|你的完整档案|くわしいプロフィール|내 전체 프로필|Tam profilin
+moral|Werte|Morale|Мораль|品德|人柄|도덕성|Ahlak
+born|Geboren|Nascita|Родился|出生|誕生|출생|Doğum
+today|Heute|Oggi|Сегодня|今天|今日|오늘|Bugün
+years old|Jahre alt|anni|лет|岁|歳|세|yaşında
+founder|Gründung|Fondatore|Основатель|创始人|創設者|창립자|Kurucu
+works you worked on|Werke mit deiner Mitarbeit|Opere a cui hai lavorato|Работы с твоим участием|你参与的作品|関わった作品|참여한 작품|Çalıştığın eserler
+yardstick|Maßstab|Metro di paragone|Мерило|参照标准|ものさし|기준|Ölçüt
+horror|Horror|Horror|Ужасы|恐怖|ホラー|공포|Korku
+erotic|Erotik|Erotico|Эротика|情色|官能|에로틱|Erotik
+experimental|Experimentell|Sperimentale|Экспериментальное|实验|実験的|실험적|Deneysel
+epic|Epos|Epico|Эпос|史诗|叙事詩的|서사시|Epik
+comedy|Komödie|Commedia|Комедия|喜剧|コメディ|코미디|Komedi
+folkloric|Folklore|Folcloristico|Фольклор|民俗|民話風|민속|Folklorik
+drama|Drama|Drammatico|Драма|剧情|ドラマ|드라마|Dram
+social|Sozialkritisch|Sociale|Социальное|社会|社会派|사회|Toplumsal
+mystery|Mystery|Giallo|Детектив|悬疑|ミステリー|미스터리|Gizem
+children's|Für Kinder|Per bambini|Детское|儿童|子ども向け|어린이|Çocuk
+thriller|Thriller|Thriller|Триллер|惊悚|スリラー|스릴러|Gerilim
+adventure|Abenteuer|Avventura|Приключения|冒险|冒険|모험|Macera
+romance|Romanze|Romantico|Романтика|爱情|恋愛|로맨스|Romantik
+western|Western|Western|Вестерн|西部|西部劇|서부극|Western
+science fiction|Science-Fiction|Fantascienza|Научная фантастика|科幻|SF|공상 과학|Bilim kurgu
+fantasy|Fantasy|Fantasy|Фэнтези|奇幻|ファンタジー|판타지|Fantastik
+crime|Krimi|Crime|Криминал|犯罪|犯罪|범죄|Suç
+novel|Roman|Romanzo|Роман|长篇小说|長編小説|장편소설|Roman
+satirical|Satire|Satirico|Сатира|讽刺|風刺|풍자|Hiciv
+tragedy|Tragödie|Tragedia|Трагедия|悲剧|悲劇|비극|Trajedi
+essay|Essay|Saggio|Эссе|随笔|エッセイ|에세이|Deneme
+manga|Manga|Manga|Манга|日本漫画|漫画|망가|Manga
+musical|Musical|Musical|Мюзикл|音乐剧|ミュージカル|뮤지컬|Müzikal
+comedy of manners|Sittenkomödie|Commedia di costume|Комедия нравов|世态喜剧|風俗喜劇|풍속 희극|Töre komedisi
+youth|Jugend|Giovani|Молодёжное|青春|青春|청소년|Gençlik
+interactive|Interaktiv|Interattivo|Интерактивное|互动|インタラクティブ|인터랙티브|Etkileşimli
+memoirs|Memoiren|Memorie|Мемуары|回忆录|回想録|회고록|Anılar
+testimonial|Zeugenbericht|Testimonianza|Свидетельства|纪实见证|証言|증언|Tanıklık
+melodrama|Melodram|Melodramma|Мелодрама|情节剧|メロドラマ|멜로드라마|Melodram
+short story|Kurzgeschichte|Racconto|Рассказ|短篇小说|短編小説|단편소설|Öykü
+short stories|Kurzgeschichten|Racconti|Рассказы|短篇集|短編集|단편집|Öyküler
+flash fiction|Kürzestgeschichte|Microracconto|Микрорассказ|微型小说|掌編小説|초단편|Küçürek öykü
+pulp|Pulp|Pulp|Палп|通俗杂志小说|パルプ|펄프|Pulp
+magazine|Zeitschrift|Rivista|Журнал|杂志|雑誌|잡지|Dergi
+serialized|In Fortsetzungen|A puntate|С продолжением|连载|連載|연재|Tefrika
+comic strips|Comicstrips|Strisce a fumetti|Комикс-стрипы|连环漫画|新聞漫画|네 컷 만화|Bant karikatür
+playwriting|Dramatik|Drammaturgia|Драматургия|剧作|戯曲|희곡|Oyun yazarlığı
+epic poem|Versepos|Poema epico|Эпическая поэма|史诗|叙事詩|서사시|Destan
+fable|Fabel|Favola|Басня|寓言|寓話|우화|Fabl
+legend|Legende|Leggenda|Легенда|传说|伝説|전설|Efsane
+myth|Mythos|Mito|Миф|神话|神話|신화|Mit
+mythology|Mythologie|Mitologia|Мифология|神话学|神話|신화|Mitoloji
+poetry|Lyrik|Poesia|Поэзия|诗歌|詩|시|Şiir
+poetry collection|Gedichtband|Raccolta di poesie|Сборник стихов|诗集|詩集|시집|Şiir kitabı
+autobiography|Autobiografie|Autobiografia|Автобиография|自传|自伝|자서전|Otobiyografi
+autobiographical|Autobiografisch|Autobiografico|Автобиографическое|自传体|自伝的|자전적|Otobiyografik
+biography|Biografie|Biografia|Биография|传记|伝記|전기|Biyografi
+biographical|Biografisch|Biografico|Биографическое|传记|伝記もの|전기|Biyografik
+science|Wissenschaft|Scienza|Наука|科学|科学|과학|Bilim
+chronicle|Chronik|Cronaca|Хроника|纪实|年代記|연대기|Kronik
+diary|Tagebuch|Diario|Дневник|日记|日記|일기|Günlük
+economy|Wirtschaft|Economia|Экономика|经济|経済|경제|Ekonomi
+epistolary|Briefroman|Epistolare|Эпистолярное|书信体|書簡体|서간체|Mektup tarzı
+philosophy|Philosophie|Filosofia|Философия|哲学|哲学|철학|Felsefe
+philosophical|Philosophisch|Filosofico|Философское|哲理|哲学的|철학적|Felsefi
+politics|Politik|Politica|Политика|政治|政治|정치|Siyaset
+political|Politisch|Politico|Политическое|政治|政治もの|정치|Politik
+psychology|Psychologie|Psicologia|Психология|心理学|心理学|심리학|Psikoloji
+psychological|Psychologisch|Psicologico|Психологическое|心理|心理もの|심리|Psikolojik
+technology|Technik|Tecnologia|Технологии|科技|テクノロジー|기술|Teknoloji
+travel|Reisen|Viaggi|Путешествия|旅行|旅|여행|Gezi
+futurism|Futurismus|Futurismo|Футуризм|未来主义|未来派|미래주의|Fütürizm
+gothic|Schauerliteratur|Gotico|Готика|哥特|ゴシック|고딕|Gotik
+magical realism|Magischer Realismus|Realismo magico|Магический реализм|魔幻现实主义|マジックリアリズム|마술적 사실주의|Büyülü gerçekçilik
+crime novel|Kriminalroman|Romanzo poliziesco|Детективный роман|犯罪小说|犯罪小説|범죄 소설|Polisiye roman
+contemporary|Zeitgenössisch|Contemporaneo|Современное|当代|現代もの|현대|Çağdaş
+everyday life|Alltag|Vita quotidiana|Повседневность|日常生活|日常|일상|Gündelik yaşam
+cultural|Kultur|Culturale|Культурное|文化|文化|문화|Kültürel
+literary|Literarisch|Letterario|Литературное|文学|文芸|문학|Edebî
+coming-of-age novel|Bildungsroman|Romanzo di formazione|Роман взросления|成长小说|教養小説|성장 소설|Büyüme romanı
+urban|Urban|Urbano|Городское|都市|都会もの|도시|Kentsel
+absurdism|Absurdismus|Assurdo|Абсурдизм|荒诞主义|不条理|부조리|Absürdizm
+absurd|Absurd|Assurdo|Абсурд|荒诞|不条理|부조리|Absürt
+sports|Sport|Sport|Спорт|体育|スポーツ|스포츠|Spor
+historical|Historisch|Storico|Историческое|历史|歴史もの|역사|Tarihî
+dance|Tanz|Danza|Танец|舞蹈|ダンス|춤|Dans
+noir|Noir|Noir|Нуар|黑色电影|ノワール|누아르|Kara film
+neo-noir|Neo-Noir|Neo-noir|Неонуар|新黑色电影|ネオノワール|네오누아르|Neo-noir
+action|Action|Azione|Экшен|动作|アクション|액션|Aksiyon
+arts|Kunst|Arti|Искусство|艺术|芸術|예술|Sanat
+soap opera|Seifenoper|Soap opera|Мыльная опера|肥皂剧|昼ドラ|연속극|Pembe dizi
+disaster|Katastrophe|Catastrofico|Катастрофа|灾难|災害もの|재난|Felaket
+police|Polizeikrimi|Poliziesco|Полицейское|警匪|警察もの|경찰|Polisiye
+teens|Teenager|Adolescenti|Подростки|青少年|ティーン|십 대|Ergenler
+mockumentary|Mockumentary|Falso documentario|Псевдодокументальное|伪纪录片|モキュメンタリー|모큐멘터리|Sahte belgesel
+espionage|Spionage|Spionaggio|Шпионаж|谍战|スパイ|첩보|Casusluk
+superheroes|Superhelden|Supereroi|Супергерои|超级英雄|スーパーヒーロー|슈퍼히어로|Süper kahramanlar
+monsters|Monster|Mostri|Монстры|怪兽|怪物|괴물|Canavarlar
+surreal|Surreal|Surreale|Сюрреализм|超现实|シュール|초현실|Gerçeküstü
+courtroom|Gericht|Giudiziario|Судебное|法庭|法廷もの|법정|Mahkeme
+religious|Religiös|Religioso|Религиозное|宗教|宗教|종교|Dinî
+festive|Festlich|Festivo|Праздничное|节庆|お祭り|축제|Şenlikli
+parody|Parodie|Parodia|Пародия|戏仿|パロディ|패러디|Parodi
+family|Familie|Famiglia|Семейное|家庭|家族|가족|Aile
+publishing|Verlag|Editoria|Издательство|出版|出版|출판|Yayıncılık
+opera|Oper|Opera lirica|Опера|歌剧|オペラ|오페라|Opera
+documentary|Dokumentarfilm|Documentario|Документальное|纪录片|ドキュメンタリー|다큐멘터리|Belgesel
+soundtrack|Soundtrack|Colonna sonora|Саундтрек|原声带|サウンドトラック|사운드트랙|Film müziği
+build|Bauen|Costruisci|Построить|建造|建てる|짓기|İnşa et
+report|Bericht|Rapporto|Отчёт|报告|報告|보고서|Rapor
+monologue|Monolog|Monologo|Монолог|独白|独白|독백|Monolog
+tragicomedy|Tragikomödie|Tragicommedia|Трагикомедия|悲喜剧|悲喜劇|희비극|Trajikomedi
+farce|Farce|Farsa|Фарс|闹剧|笑劇|소극|Fars
+improvisation|Improvisation|Improvvisazione|Импровизация|即兴|即興|즉흥극|Doğaçlama
+physical|Körpertheater|Teatro fisico|Физический театр|肢体剧|身体表現|신체극|Fiziksel tiyatro
+mime|Pantomime|Mimo|Пантомима|哑剧|パントマイム|마임|Mim
+puppets|Puppentheater|Burattini|Куклы|木偶|人形劇|인형극|Kukla
+ritual|Ritual|Rituale|Ритуал|仪式|儀式|의식|Ritüel
+shadows|Schattentheater|Teatro d'ombre|Театр теней|皮影|影絵|그림자극|Gölge oyunu
+artistic|Künstlerisch|Artistico|Художественное|艺术|芸術的|예술적|Sanatsal
+street|Straßentheater|Teatro di strada|Уличное|街头|路上|거리극|Sokak
+immersive|Immersiv|Immersivo|Иммерсивное|沉浸式|没入型|몰입형|Sürükleyici
+folk|Folk|Folk|Фолк|民谣|フォーク|포크|Folk
+rock|Rock|Rock|Рок|摇滚|ロック|록|Rock
+country|Country|Country|Кантри|乡村音乐|カントリー|컨트리|Country
+metal|Metal|Metal|Метал|金属乐|メタル|메탈|Metal
+house|House|House|Хаус|浩室音乐|ハウス|하우스|House
+soul|Soul|Soul|Соул|灵魂乐|ソウル|솔|Soul
+standard|Standard|Standard|Стандарт|标准曲|スタンダード|스탠더드|Standart
+ballad|Ballade|Ballata|Баллада|抒情歌|バラード|발라드|Balad
+classic|Klassik|Classica|Классика|古典|クラシック|클래식|Klasik
+this week's bestsellers|Bestseller der Woche|I più venduti della settimana|Бестселлеры недели|本周畅销榜|今週のベストセラー|이번 주 베스트셀러|Haftanın çok satanları
+publishing universes|Verlagsuniversen|Universi editoriali|Издательские вселенные|出版宇宙|出版ユニバース|출판 세계관|Yayın evrenleri
+printing press|Druckerei|Stamperia|Типография|印刷厂|印刷所|인쇄소|Matbaa
+against|Gegen|Contro|Против|反对|反対|반대|Karşı
+what's coming|Was kommt|In arrivo|Скоро|即将到来|これから|다가올 일|Yaklaşanlar
+sketches|Sketche|Sketch|Скетчи|小品|コント|콩트|Skeçler
+contest|Wettbewerb|Concorso|Конкурс|比赛|コンテスト|경연|Yarışma
+game show|Spielshow|Quiz a premi|Игровое шоу|游戏节目|クイズ番組|게임 쇼|Yarışma programı
+late night|Late Night|Seconda serata|Ночное шоу|深夜节目|深夜番組|심야 쇼|Gece programı
+wildlife|Tierwelt|Natura|Дикая природа|野生动物|野生動物|야생 동물|Vahşi yaşam
+cooking|Kochen|Cucina|Кулинария|烹饪|料理|요리|Yemek
+market share|Marktanteil|Quota di mercato|Доля рынка|市场份额|市場シェア|시장 점유율|Pazar payı
+grossed this year|Umsatz in diesem Jahr|Incasso dell'anno|Сборы за год|今年收入|今年の収入|올해 수입|Bu yılki hasılat
+start a trend|Einen Trend setzen|Lancia una moda|Запустить тренд|引领潮流|流行をつくる|유행 만들기|Trend başlat
+cards|Karten|Carte|Карты|卡牌|カード|카드|Kart
+stealth|Schleichen|Furtivo|Стелс|潜行|ステルス|잠입|Gizlilik
+fighting|Kampfspiel|Picchiaduro|Файтинг|格斗|格闘|격투|Dövüş
+racing|Rennspiel|Corse|Гонки|竞速|レース|레이싱|Yarış
+survival|Überleben|Sopravvivenza|Выживание|生存|サバイバル|생존|Hayatta kalma
+strategy|Strategie|Strategia|Стратегия|策略|戦略|전략|Strateji
+life|Lebenssimulation|Simulatore di vita|Симулятор жизни|生活模拟|生活シミュレーション|생활 시뮬레이션|Yaşam simülasyonu
+puzzle|Rätsel|Rompicapo|Головоломка|解谜|パズル|퍼즐|Bulmaca
+fund pirates|Piraten finanzieren|Finanzia i pirati|Финансировать пиратов|资助盗版者|海賊版に出資|해적판 지원하기|Korsanlara para ver
+copy hunt|Jagd auf Kopien|Caccia alle copie|Охота на копии|打击盗版|海賊版さがし|복제판 사냥|Kopya avı
+general|Allgemein|Generale|Общее|总体|全体|전체|Genel
+company value|Unternehmenswert|Valore dell'azienda|Стоимость компании|公司价值|会社の価値|회사 가치|Şirket değeri
+net worth|Vermögen|Patrimonio|Состояние|净资产|純資産|순자산|Net varlık
+playwright's drama|Autorentheater|Teatro d'autore|Авторская драма|作者戏剧|劇作家のドラマ|작가주의 희곡|Yazar tiyatrosu
+band|Band|Gruppo|Группа|乐队|バンド|밴드|Grup
+orchestra|Orchester|Orchestra|Оркестр|管弦乐团|オーケストラ|오케스트라|Orkestra
+revenue|Einnahmen|Ricavi|Доходы|收入|収入|수입|Gelir
+works of the year|Werke des Jahres|Opere dell'anno|Работы года|年度作品|今年の作品|올해의 작품|Yılın eserleri
+tone|Ton|Tono|Тон|基调|トーン|분위기|Ton
+about|Über|Informazioni|О студии|关于|について|소개|Hakkında
+spend|Ausgeben|Spendi|Потратить|花费|使う|쓰기|Harca
+opinion|Meinung|Opinione|Мнение|观点|意見|의견|Görüş
+classifieds|Kleinanzeigen|Annunci|Объявления|分类广告|三行広告|안내 광고|Küçük ilanlar
+player|Spieler|Giocatore|Игрок|闲家|プレイヤー|플레이어|Oyuncu
+banker|Bank|Banco|Банкир|庄家|バンカー|뱅커|Banker
+roll|Würfeln|Lancia|Бросить|掷骰|振る|굴리기|Zar at
+scratch|Rubbeln|Gratta|Стереть|刮开|けずる|긁기|Kazı
+soundstages|Studiohallen|Teatri di posa|Павильоны|摄影棚|撮影スタジオ|촬영 스튜디오|Film platoları
+stages and lots|Hallen und Gelände|Teatri di posa e lotti|Павильоны и площадки|摄影棚与片场|スタジオと敷地|스튜디오와 부지|Platolar ve arsalar
+shooting sets|Drehorte|Set|Съёмочные декорации|拍摄布景|撮影セット|촬영 세트|Çekim setleri
+permanent sets|Feste Kulissen|Set permanenti|Постоянные декорации|永久布景|常設セット|상설 세트|Kalıcı setler
+medium|Medium|Mezzo|Медиум|媒介|媒体|매체|Mecra
+woman|Frau|Donna|Женщина|女|女性|여성|Kadın
+total|Gesamt|Totale|Всего|总计|合計|합계|Toplam
+detailed|Ausführlich|Dettagliato|Подробно|详细|くわしく|자세히|Ayrıntılı
+releases|Veröffentlichungen|Uscite|Релизы|发行作品|公開作|출시작|Çıkışlar
+payroll|Gehälter|Stipendi|Зарплаты|工资|給料|급여|Maaşlar
+draft|Entwurf|Bozza|Черновик|草稿|下書き|초고|Taslak
+pitch|Vorschlag|Proposta|Питч|提案|企画案|기획안|Sunum
+screens|Leinwände|Schermi|Экраны|银幕|スクリーン|스크린|Perde
+{est} is born in a room that isn't yours, under a lamp that isn't either. the door doesn't shut properly. good: that's how people get in|{est} entsteht in einem Zimmer, das dir nicht gehört, unter einer Lampe, die dir auch nicht gehört. Die Tür schließt nicht richtig. Gut so: So kommen die Leute herein|{est} nasce in una stanza che non è tua, sotto una lampada che non lo è nemmeno. La porta non chiude bene. Meglio: è così che la gente entra|{est} рождается в чужой комнате, под чужой лампой. Дверь плохо закрывается. И хорошо: так люди и заходят|{est}诞生在一间不属于你的房间里，灯也不是你的。门关不严。这样正好：人们就是这么进来的|{est}は借りた部屋の、借りたランプの下で生まれる。扉はきちんと閉まらない。それでいい。人はそこから入ってくる|{est}은(는) 당신 것이 아닌 방, 당신 것이 아닌 등불 아래서 태어난다. 문은 꼭 닫히지 않는다. 잘됐다. 사람들은 그렇게 들어온다|{est} senin olmayan bir odada, senin olmayan bir lambanın altında doğar. Kapı tam kapanmaz. İyi: insanlar öyle girer
+dawn breaks and {est} is on every corner. posters over posters. under yours peeks another, by someone who also thought it would last|Es wird Tag, und {est} hängt an jeder Ecke. Plakate über Plakaten. Unter deinem schaut ein anderes hervor, von jemandem, der auch dachte, es würde halten|Fa giorno e {est} è a ogni angolo. Manifesti sopra manifesti. Sotto il tuo ne spunta un altro, di qualcuno che credeva anche lui sarebbe durato|Светает, и {est} на каждом углу. Афиши поверх афиш. Из-под твоей выглядывает чужая: кто-то тоже думал, что это надолго|天亮了，{est}出现在每个街角。海报叠着海报。你的那张下面露出另一张，它的主人也以为会长久|夜が明けると、どの街角にも{est}がある。ポスターの上にポスター。あなたのの下から、同じく長続きすると信じた人のものがのぞく|날이 밝자 모퉁이마다 {est}이(가) 있다. 포스터 위에 포스터. 당신 것 아래로, 역시 오래갈 줄 알았던 누군가의 포스터가 비친다|Gün ağarıyor ve {est} her köşede. Afiş üstüne afiş. Seninkinin altından, kalıcı olacağını sanan başka birininki görünüyor
+you hand over the pen. a drop of ink lands on the desk. they don't wipe it off. ink winks at you from the new page, and {est} begins again|Du gibst die Feder weiter. Ein Tropfen Tinte fällt auf den Tisch. Niemand wischt ihn weg. Tinte zwinkert dir von der neuen Seite zu, und {est} beginnt von vorn|Consegni la penna. Una goccia d'inchiostro cade sul tavolo. Nessuno la pulisce. Inchiostro ti strizza l'occhio dalla pagina nuova, e {est} ricomincia|Ты передаёшь перо. Капля чернил падает на стол. Её не вытирают. Чернила подмигивают тебе с новой страницы, и {est} начинается снова|你把笔交了出去。一滴墨落在桌上，没有人擦掉。墨水从新的一页向你眨眼，{est}重新开始|ペンを渡す。インクが一滴、机に落ちる。だれもふき取らない。インクが新しいページから片目をつぶり、{est}がまた始まる|펜을 넘겨준다. 잉크 한 방울이 책상에 떨어진다. 닦지 않는다. 잉크가 새 페이지에서 눈을 찡긋하고 {est}은(는) 다시 시작된다|Kalemi devrediyorsun. Masaya bir damla mürekkep düşüyor. Silmiyorlar. Mürekkep yeni sayfadan göz kırpıyor ve {est} yeniden başlıyor
+you bet all of {est} on a single work. the biggest, the definitive one. nina asks to see the figures. you show her the poster|Du setzt ganz {est} auf ein einziges Werk. Das größte, das endgültige. Nina will die Zahlen sehen. Du zeigst ihr das Plakat|Punti tutto {est} su una sola opera. La più grande, quella definitiva. Nina chiede di vedere i conti. Tu le mostri il manifesto|Ты ставишь всё, что есть у {est}, на одну работу. Самую большую, главную. Нина просит показать цифры. Ты показываешь ей афишу|你把{est}的一切押在一部作品上。最大的、终极的那一部。妮娜要看账目，你给她看海报|{est}のすべてを一本の作品に賭ける。最大の、決定版。ニーナが数字を見せてという。あなたはポスターを見せる|{est}의 모든 것을 작품 하나에 건다. 가장 크고 결정적인 작품. 니나가 숫자를 보자고 한다. 당신은 포스터를 보여 준다|{est} adına her şeyi tek bir esere yatırıyorsun. En büyüğüne, son sözü söyleyecek olana. Nina rakamları görmek istiyor. Sen ona afişi gösteriyorsun
+saying no costs you three winters. but {est} is still open, and out in the street someone is whistling a tune that came from here|Das Nein kostet dich drei Winter. Aber {est} ist noch offen, und draußen pfeift jemand eine Melodie, die von hier stammt|Dire di no ti costa tre inverni. Ma {est} è ancora aperto, e per strada qualcuno fischietta una melodia nata qui|Отказ стоит тебе трёх зим. Но {est} ещё открыт, а на улице кто-то насвистывает мелодию, рождённую здесь|说“不”让你熬了三个冬天。可是{est}还开着，街上有人吹着从这里传出去的曲子|断ったせいで冬を三つしのいだ。それでも{est}はまだ開いていて、通りではだれかがここで生まれた曲を口笛で吹いている|거절한 대가로 겨울을 세 번 견뎠다. 하지만 {est}은(는) 아직 열려 있고, 거리에서 누군가 여기서 나온 곡을 휘파람으로 분다|Hayır demek sana üç kışa mal oluyor. Ama {est} hâlâ açık ve sokakta biri buradan çıkmış bir ezgiyi ıslıkla çalıyor
+"baroque" may come from a portuguese word for misshapen pearls; scholars still argue. what is certain is that it started out as an insult.|„Barock“ kommt vielleicht von einem portugiesischen Wort für schiefe Perlen; darüber wird gestritten. Sicher ist: Es begann als Beleidigung.|«Barocco» viene forse da una parola portoghese per le perle irregolari; se ne discute ancora. Di sicuro nacque come insulto.|«Барокко», возможно, происходит от португальского слова для кривых жемчужин; об этом спорят. Точно одно: сначала это было оскорбление.|“巴洛克”一词可能来自葡萄牙语中形容不规则珍珠的词，学者仍有争论。可以肯定的是，它最初是骂人的话。|「バロック」は、いびつな真珠を指すポルトガル語が由来ともいわれるが、議論がある。確かなのは、はじめは悪口だったこと。|“바로크”는 일그러진 진주를 뜻하는 포르투갈어에서 왔을지 모른다. 아직 논쟁 중이다. 확실한 건 처음엔 욕이었다는 것.|“Barok” belki de biçimsiz inciler için kullanılan Portekizce bir sözcükten gelir; hâlâ tartışılıyor. Kesin olan, başta bir hakaret olduğudur.
+around 1912 posada engraved the "calavera garbancera", mocking people who pretended to be european. the name catrina came later, with diego rivera.|Um 1912 stach Posada die „Calavera Garbancera“, ein Spott über Leute, die sich als Europäer ausgaben. Der Name Catrina kam später, mit Diego Rivera.|Verso il 1912 Posada incise la «Calavera Garbancera», che prendeva in giro chi si fingeva europeo. Il nome Catrina arrivò dopo, con Diego Rivera.|Около 1912 года Посада выгравировал «Calavera Garbancera», насмешку над теми, кто притворялся европейцем. Имя Катрина появилось позже, у Диего Риверы.|1912年前后，波萨达刻下《Calavera Garbancera》，讽刺假装欧洲人的人。“卡特里娜”这个名字是后来迭戈·里维拉起的。|1912年ごろ、ポサダはヨーロッパ人ぶる人々をからかう「Calavera Garbancera」を彫った。カトリーナという名は、のちにディエゴ・リベラから。|1912년 무렵 포사다는 유럽인인 척하는 이들을 비웃는 “Calavera Garbancera”를 새겼다. 카트리나라는 이름은 나중에 디에고 리베라에게서 왔다.|Posada 1912 dolaylarında, Avrupalı gibi davrananlarla alay eden “Calavera Garbancera”yı kazıdı. Catrina adı sonra, Diego Rivera ile geldi.
+a cave in indonesia holds a painted hand at least 67,800 years old. signing is far older than writing.|In einer Höhle in Indonesien ist eine gemalte Hand, mindestens 67.800 Jahre alt. Unterschreiben ist viel älter als Schreiben.|In una grotta dell'Indonesia c'è una mano dipinta almeno 67.800 anni fa. Firmare è molto più antico che scrivere.|В пещере в Индонезии есть отпечаток руки, которому не менее 67 800 лет. Подписываться люди научились гораздо раньше, чем писать.|印度尼西亚一处洞穴里有一个至少67,800年前画下的手印。签名远比写字古老。|インドネシアの洞窟には、少なくとも67,800年前に描かれた手がある。署名は文字よりずっと古い。|인도네시아의 한 동굴에는 적어도 67,800년 전에 그린 손이 있다. 서명은 글쓰기보다 훨씬 오래되었다.|Endonezya'daki bir mağarada en az 67.800 yıllık boyanmış bir el var. İmza atmak yazmaktan çok daha eskidir.

@@ -231,7 +231,11 @@ import armar_ruta
 # 18. Seguro 4.0 (lo de afuera entra limpio, cada cosa en su época) y Talleres 4.0 (moda y tecnología, build/talleres/)
 sys.path.insert(0, os.path.join(AQUI, 'talleres'))
 import armar_talleres
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + armar_talleres.js() + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
+sys.path.insert(0, os.path.join(AQUI, 'idiomas'))
+ENP = [l.split('\t') for l in lee(AQUI, 'idiomas', 'ingles_4_0.txt').strip().split('\n')]
+assert all(len(x) == 2 for x in ENP)
+INGLES = lee(AQUI, 'idiomas', 'ingles_4_0.js').replace('/*ENP*/', json.dumps(ENP, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), 1)
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + lee(AQUI, 'seguro', 'economia_4_0.js') + '\n' + armar_talleres.js() + '\n' + INGLES + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -266,9 +270,13 @@ h = rep(h, 'const POL_FECHA = ["1 de noviembre de 2026", "November 1, 2026"];', 
 h = rep(h, 'dual("Versión 1.1 · vigente desde el ", "Version 1.1 · effective since ")', 'dual("Versión 2.0 · vigente desde el ", "Version 2.0 · effective since ")', 1, 'privacidad versión')
 
 
+import arreglos
+BETA = arreglos.juntar()
+
+
 def gz(n):
     import gzip
-    d = open(os.path.join(AQUI, 'idiomas', n + '.txt'), 'rb').read()
+    d = BETA[n].encode('utf-8')
     return base64.b64encode(gzip.compress(d, 9, mtime=0)).decode()
 
 
@@ -466,6 +474,9 @@ for viejo, nuevo in [('y quien no lo tenga no puede entrar ni leer nada', 'que p
 for viejo, nuevo in [('toca: d\\u00F3lares de hoy', 'ver en d\\u00F3lares de hoy'), ('toca: dólares de hoy', 'ver en dólares de hoy'), ("tap: today's dollars", "see today's dollars"), ("touche : dollars d'aujourd'hui", "voir en dollars d'aujourd'hui"), ('toque: dólares de hoje', 'ver em dólares de hoje')]:
     print('rótulo:', viejo, h.count(viejo))
     h = h.replace(viejo, nuevo)
+
+h = rep(h, 'P.F * P.k * balF(m, y);', 'P.F * P.k * balF(m, y) * (m == 0 && ecoOn() ? ecoCine(y) : 1);', 1, 'cine por época')
+h = rep(h, 'const mcxK = () => (S ? S.esc : 1) + "|"', 'const mcxK = () => (ecoOn() ? "e" : "") + (S ? S.esc : 1) + "|"', 1, 'cine por época: memoria')
 
 open(OUT, 'w', encoding='utf-8').write(h)
 
