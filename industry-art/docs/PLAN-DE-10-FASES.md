@@ -1,6 +1,6 @@
 # Industry Art · Plan vivo de 10 fases
 
-Al 28 de diciembre de 2026, con la 4.0.0 «El hilo y la chispa». El plan cambia: al cerrar cada fase se corrige lo que quedó atrás y se suman ideas. Estados: **Completado**, **En proceso**, **No completado**.
+Al 28 de diciembre de 2026, con la 4.0.1 «El hilo y la chispa». El plan cambia: al cerrar cada fase se corrige lo que quedó atrás y se suman ideas. Estados: **Completado**, **En proceso**, **No completado**.
 
 | # | Fase | Qué incluye | Estado |
 |---|---|---|---|

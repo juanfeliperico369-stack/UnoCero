@@ -1,4 +1,4 @@
-# Industry Art 4.0.0 · Negocio, lanzamiento y comunidad
+# Industry Art 4.0.1 · Negocio, lanzamiento y comunidad
 
 Al 28 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 4,99 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
 
@@ -80,7 +80,7 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 
 1. Abre la cuenta en [play.google.com/console](https://play.google.com/console) (USD 25, una sola vez) y verifica tu identidad y un teléfono Android.
 2. Crea la app: nombre «Industry Art», tipo juego, gratis. **Gratis no se puede cambiar a paga después**; el juego completo se vende adentro.
-3. Activa la firma de Google Play y sube `industry-art-4.0.0.aab` a **Prueba interna**. Instálala en tu teléfono.
+3. Activa la firma de Google Play y sube `industry-art-4.0.1.aab` a **Prueba interna**. Instálala en tu teléfono.
 4. Llena la ficha con el kit: ícono, gráfico de 1024 × 500, ocho capturas y los textos.
 5. Llena «Contenido de la app»:
    - privacidad: <https://juanfeliperico369-stack.github.io/UnoCero/privacidad.html>;
@@ -126,7 +126,7 @@ AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desar
 | Dónde | Cómo llega | Por qué |
 |---|---|---|
 | Android, iPhone y web | Gratis, dentro de la actualización 4.0 | Hay anuncios y compras; una novedad grande trae gente de vuelta |
-| Steam, Epic, GOG, Microsoft | DLC aparte (`IndustryArt-4.0.0-DLC-Moda-y-aparatos.zip`) | Es lo que esperan esas tiendas |
+| Steam, Epic, GOG, Microsoft | DLC aparte (`IndustryArt-4.0.1-DLC-Moda-y-aparatos.zip`) | Es lo que esperan esas tiendas |
 | Quien compró antes del DLC | Conviene un cupón o una semana gratis | Cobrarle a los primeros compradores cuesta más en reseñas de lo que deja |
 
 **Poco conocido:** el juego de computador revisa si está el archivo `dlc/moda-tech.json`. Sin él, los talleres no aparecen; con él, se abren sin instalar nada más.

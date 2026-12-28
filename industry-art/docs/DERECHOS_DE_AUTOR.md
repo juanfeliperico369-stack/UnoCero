@@ -39,7 +39,7 @@ Yo, [NOMBRE LEGAL DEL TITULAR], identificado(a) con [TIPO Y NÚMERO DE DOCUMENTO
 de nacionalidad [PAÍS], con domicilio en [CIUDAD, PAÍS], declaro:
 
 1. Que soy el autor y titular de todos los derechos patrimoniales de la obra
-   «INDUSTRY ART», versión 4.0.0, un videojuego de simulación publicado bajo el
+   «INDUSTRY ART», versión 4.0.1, un videojuego de simulación publicado bajo el
    seudónimo «OneZero · Infinite Tree».
 2. Que la obra comprende: (a) el programa de computador (código fuente en HTML,
    CSS y JavaScript, y la aplicación Android en Java); (b) los textos del juego en
@@ -48,7 +48,7 @@ de nacionalidad [PAÍS], con domicilio en [CIUDAD, PAÍS], declaro:
    (e) el nombre «INDUSTRY ART» y su logo (las letras «IA» con un destello, sobre
    una claqueta).
 3. Que la creación consta en un historial de versiones cuyo primer registro es del
-   27 de octubre de 2026, y que la versión 4.0.0 se identifica con las huellas SHA-256
+   27 de octubre de 2026, y que la versión 4.0.1 se identifica con las huellas SHA-256
    que se listan en el anexo.
 4. Que la obra incluye seis tipografías de terceros con licencia SIL OFL 1.1 y
    traducciones automáticas corregidas, cada una según su licencia (ver «Obras de
@@ -406,3 +406,27 @@ ff2c20e63746d5b9460948e3d924978adcb6a5647b6d58e3b70973c60405a235  IndustryArt-4.
 ```
 
 Los APK y AAB llevan el mismo HTML de esta lista, en `assets/index.html`. Firma: `FC:F2:B8:2F…`. `versionCode 46`.
+
+La app de iPhone 4.0.0 (`industry-art-4.0.0.ipa`, sin firmar): `e8b8901749934a6c1c331dc7bf8ac1348eeb9b701aaf4aadcefa1bf49c05d81f`.
+
+## 4.0.1 (28‑dic‑2026) · huellas SHA‑256
+
+```
+37c1f377fbe5accbeffe6e3f52521b4fcb0e64149ef81e43b909060ef6fb9dd2  industry-art-4.0.1-completo.aab
+abe7c49979c598c006d94df36028893d05c2ed191c1f2bb5888c943296057de6  industry-art-4.0.1-completo.apk
+4d92deba3839698537eae9c9bede12aca7d6fe0ff22c9e50856ea8161b37e3ed  industry-art-4.0.1-completo.html
+176cee3a797fc447cca4310f717c8c89ae3978ac53f539e77189b90d2273667a  industry-art-4.0.1.aab
+203b83a4fe39ae439a772932fd6e78594475d9250fe1b2376a114f4bb27d228a  industry-art-4.0.1.apk
+5417df47706964b6162f76b1fe2995166998c28121743f957b03eafc73d373e5  industry-art-4.0.1.html
+b745fd06b40b956713f1427339f07447e5be39135ac1092eb2716ecc179801fb  IndustryArt-4.0.1-Linux.zip
+6beb0d4f12596ee3da19521e259828179fa31a99ad5207fc3b0a2c6ada402bd4  IndustryArt-4.0.1-Mac-AppleSilicon.zip
+79adc22582492b59d81a787aae3ba8881b32fdba4a3b0c0782a83d7f2af0a09e  IndustryArt-4.0.1-Mac-Intel.zip
+007bd425d898f27a045dbf9db71388849d2360e54fbe6dec660018e56854d751  IndustryArt-4.0.1-Windows.zip
+43c348922bf8da8679cf0d94176597c0fc1978a255cc42b218cc1bd3d49a83d2  IndustryArt-4.0.1-Completo-Linux.zip
+eb1129be2cd74c6c014749075c00473fb5ee813b3a7db1335da36190dd99de34  IndustryArt-4.0.1-Completo-Mac-AppleSilicon.zip
+5a7e6797a18a76191b9eef5cdc07218bb61c42c51438613152f417349f9cb02a  IndustryArt-4.0.1-Completo-Mac-Intel.zip
+ba554e8ca5cdca7b4ccc2d8a4d05e2a9d29cc168981e2532e7a78f63f96574a0  IndustryArt-4.0.1-Completo-Windows.zip
+85bbd0f8044a1b1f842c6af4831bc7fbf454bcba2d5a75b38b6eb34b0e4b0b9e  IndustryArt-4.0.1-DLC-Moda-y-aparatos.zip
+```
+
+Reemplaza a la 4.0.0. Firma: `FC:F2:B8:2F…`. `versionCode 47`.

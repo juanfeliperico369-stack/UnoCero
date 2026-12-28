@@ -1,10 +1,10 @@
 # Industry Art · Relevo
 
-Para quien siga, persona o IA. Al 28 de diciembre de 2026, versión 4.0.0. La historia de los relevos anteriores está en el historial de este archivo.
+Para quien siga, persona o IA. Al 28 de diciembre de 2026, versión 4.0.1. La historia de los relevos anteriores está en el historial de este archivo.
 
 ## 1. Prompt maestro de relevo
 
-> Asume **Industry Art 4.0.0** en `juanfeliperico369-stack/UnoCero`, rama `claude/eager-cerf-k4d4w0` (o el repositorio privado, si ya existe). Lee completos, en este orden: `CLAUDE.md`, `industry-art/docs/PLAN.md`, `PLAN-DE-10-FASES.md`, `RELEVO.md`, `PREGUNTAS.md`, `BIBLIA.md` (la sección 14 es lo último) y `ARTE.md`.
+> Asume **Industry Art 4.0.1** en `juanfeliperico369-stack/UnoCero`, rama `claude/eager-cerf-k4d4w0` (o el repositorio privado, si ya existe). Lee completos, en este orden: `CLAUDE.md`, `industry-art/docs/PLAN.md`, `PLAN-DE-10-FASES.md`, `RELEVO.md`, `PREGUNTAS.md`, `BIBLIA.md` (la sección 14 es lo último) y `ARTE.md`.
 >
 > El objetivo es un juego terminado y con voz propia: creativo, profundo y, sobre todo, divertido, sin copiar a nadie. Trabaja el código a fondo, rápido y con precisión. Verifica con sintaxis y con la conexión entre archivos; las pruebas largas se corren una sola vez, al final. Habla poco y claro, en español de Colombia; al autor le gusta saber lo que se conoce comúnmente y lo poco conocido.
 >
@@ -45,7 +45,7 @@ build/comprobar.sh /tmp/pru    # todas las pruebas, en paralelo (unos 3 min)
 
 | Paquete | Cómo |
 |---|---|
-| Android | `gradle :app:assembleNormalRelease :app:assembleCompletoRelease :app:bundleNormalRelease :app:bundleCompletoRelease` en `android/proyecto/`, con `-Pjuego=` y `-PjuegoCompleto=`. Necesita `keystore.properties`, que **solo tiene el autor**. `versionCode` actual: 46; el siguiente, 47 o más |
+| Android | `android/paquetes.sh <html> <html completo> <carpeta de llaves> <salida>`. Copia el código del repositorio antes de compilar y comprueba que quedó adentro; no armes desde una copia vieja (así falló la 4.0.0). Necesita `keystore.properties`, que **solo tiene el autor**. `versionCode` actual: 47; el siguiente, 48 o más |
 | Computador | `escritorio/armar.py`. La Completa busca `dlc/moda-tech.json`; sin él abre con los talleres cerrados. El mismo guion saca el ZIP del DLC |
 | iPhone | GitHub Actions compila y prueba en un simulador (`.github/workflows/ios.yml`) y deja la `.ipa` sin firmar |
 | Web | Copiar `web/` a la rama `gh-pages` y comprobar que el archivo publicado es idéntico |

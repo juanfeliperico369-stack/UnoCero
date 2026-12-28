@@ -1,6 +1,6 @@
 # Industry Art · Documento de arte
 
-Para quien dibuje, anime, componga o diseñe una pantalla. Vigente en la 4.0.0.
+Para quien dibuje, anime, componga o diseñe una pantalla. Vigente en la 4.0.1.
 
 ## 1. La idea en una frase
 

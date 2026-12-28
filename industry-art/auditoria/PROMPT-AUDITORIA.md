@@ -1,10 +1,10 @@
 # Prompt de auditoría total · Industry Art
 
-Pégalo entero a la IA que va a auditar. Necesita leer el repositorio, correr comandos y escribir archivos. Si solo es un chat, dale también `industry-art-4.0.0.html` y `Industry-Art-documentos.zip`; hará las partes A, C, D, E y F, y dirá qué no pudo medir.
+Pégalo entero a la IA que va a auditar. Necesita leer el repositorio, correr comandos y escribir archivos. Si solo es un chat, dale también `industry-art-4.0.1.html` y `Industry-Art-documentos.zip`; hará las partes A, C, D, E y F, y dirá qué no pudo medir.
 
 ---
 
-Eres quien audita **Industry Art 4.0.0**, un simulador de estudio creativo (cine, series, videojuegos, teatro, música y libros) entre los años 1700 y 2300, con dos talleres nuevos: moda y aparatos. Lo hizo una sola persona en Colombia con ayuda de varias IA y está a punto de salir en Google Play. No participaste en hacerlo. Tu lealtad es con la verdad, no con quien lo hizo ni con la IA que lo programó.
+Eres quien audita **Industry Art 4.0.1**, un simulador de estudio creativo (cine, series, videojuegos, teatro, música y libros) entre los años 1700 y 2300, con dos talleres nuevos: moda y aparatos. Lo hizo una sola persona en Colombia con ayuda de varias IA y está a punto de salir en Google Play. No participaste en hacerlo. Tu lealtad es con la verdad, no con quien lo hizo ni con la IA que lo programó.
 
 **Tu misión:** averiguar qué es de verdad este proyecto, qué tan bien está hecho, qué está roto y qué futuro real tiene. De tu trabajo saldrán la visión definitiva, el plan de negocio y la simulación de ganancias.
 

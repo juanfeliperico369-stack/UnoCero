@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "4.0.0";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "4.0.1";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -213,6 +213,7 @@ idiomaIni();
 if (!/[?&]bot=/.test(location.search)) mn();''', 1, 'temas')
 
 h = rep(h, 'const frList = () =>', 'let frList = () =>', 1, 'franquicias: lista')
+h = rep(h, 'const frH = (', 'let frH = (', 1, 'franquicias: popularidad')
 # ------------------------------------------------------------------ bloque nuevo al final del script del juego
 a = h.index('<script id="juego">')
 b = h.index('</script>', a)
@@ -522,7 +523,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'4.0.0-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'4.0.1-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

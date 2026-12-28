@@ -67,6 +67,16 @@ logros = function () {
 };
 BUS.mes = (BUS.mes || []).map((f) => (f === lzLogros ? logros : f));
 function lzResume() {
+  // Una obra de hace 25 años guarda su historia, su equipo, sus premios y sus cifras; suelta el desglose de salarios y lo que se puede volver a deducir
+  const y0 = yr();
+  (S.pj || []).forEach((P) => {
+    if (P.st < 4 || P.lg5 || !(y0 - (P.y || y0) >= 25)) return;
+    P.lg5 = 1;
+    delete P.feeR;
+    const C = P.cr40;
+    if (C && C.dc == null && C.da == null && !(C.sp || []).length) delete P.cr40;
+    if (P.cont && P.cont6 && JSON.stringify(c6({ cont: Object.assign({}, P.cont) })) == JSON.stringify(P.cont6)) delete P.cont6;
+  });
   const y = yr(),
     red = (o, prof) => {
       Object.keys(o).forEach((k) => {
@@ -100,3 +110,73 @@ function lzResume() {
 }
 on("anual", () => S && !S.pre && lzResume());
 frList = () => lzFr().slice();
+// 3) (4.0.1) Lo que cada semana recorría todas las obras de la historia mira solo las que siguen vivas
+const lzHype0 = frH,
+  lzHyp = { k: "", m: new Map() };
+frH = function (f, Lx) {
+  if (typeof f == "string" && f && +f === +f) f = +f; // con texto, el índice de franquicias no servía y se recorría todo
+  if (Lx || !S || typeof f != "number") return lzHype0(f, Lx);
+  const k = S.sd + "|" + S.t + "|" + S.pj.length;
+  if (lzHyp.S !== S || lzHyp.k !== k) {
+    lzHyp.S = S;
+    lzHyp.k = k;
+    lzHyp.m.clear();
+  }
+  const c = f + "|" + (frG(f).hyB || 0);
+  let v = lzHyp.m.get(c);
+  if (v === undefined) lzHyp.m.set(c, (v = lzHype0(f)));
+  return v;
+};
+const lzCon = (filtro, fn) =>
+    function (x) {
+      if (!S || !S.pj || S.pj.length < 300) return fn(x);
+      const L = S.pj,
+        V = L.filter(filtro);
+      S.pj = V;
+      try {
+        return fn(x);
+      } finally {
+        S.pj = L;
+      }
+    },
+  lzCambia = (ev, marca, filtro) => {
+    const i = (BUS[ev] || []).findIndex((f) => marca.test(String(f)));
+    if (i >= 0) BUS[ev][i] = lzCon(filtro, BUS[ev][i]);
+    return i >= 0;
+  };
+const lzHechos = [
+  lzCambia("semana", /\.gira40\.h<=|\.gira40\.h <=/, (P) => P.gira40),
+  lzCambia("semana", /delete P\.vcLS/, (P) => P.vcLS || P.vcR),
+  lzCambia("mes", /\.digG\s*=/, (P) => P.st >= 3 && !P.sold && (!(S.ec4 >= 4) || P.cult || P.c >= 85 || yr() - (P.y || yr()) <= 35)),
+];
+// Las misiones miran estrenos recientes: basta con la cola de la lista
+const lzMis0 = misCumple;
+misCumple = function (q) {
+  if (!S || S.pj.length < 300 || q.k == "fan" || q.k == "pre") return lzMis0(q);
+  const L = S.pj;
+  S.pj = lzMisL(q.t0);
+  try {
+    return lzMis0(q);
+  } finally {
+    S.pj = L;
+  }
+};
+const lzMC = new Map();
+function lzMisL(t0) {
+  const k = S.sd + "|" + S.t + "|" + S.pj.length;
+  if (lzMC.k !== k) {
+    lzMC.clear();
+    lzMC.k = k;
+  }
+  if (!lzMC.has(t0)) lzMC.set(t0, S.pj.filter((p) => p.st >= 3 && p.rt != null && p.rt >= t0));
+  return lzMC.get(t0);
+}
+// 4) (4.0.1) Si guardar ya tarda en este equipo, «cada mes» se vuelve solo «cada 3 meses»; al salir se guarda siempre
+const lzAuto = autoSv;
+let lzUlt = { S: null, t: 0 };
+ASL9 = 1; // ya no hace falta pedirle al jugador que lo cambie en Ajustes
+autoSv = function () {
+  if (S && CFG.auto == "mes" && lento9() && !document.hidden && lzUlt.S === S && S.t >= lzUlt.t && S.t - lzUlt.t < 12) return;
+  if (S) lzUlt = { S, t: S.t };
+  return lzAuto.apply(this, arguments);
+};

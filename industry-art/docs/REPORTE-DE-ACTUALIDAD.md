@@ -1,6 +1,6 @@
 # Industry Art · Reporte de actualidad
 
-Al 28 de diciembre de 2026. Versión vigente: **4.0.0 «El hilo y la chispa»**. Reemplaza a `ESTADO-Y-VALORACION-2026-12-22.md`, que queda como historia.
+Al 28 de diciembre de 2026. Versión vigente: **4.0.1 «El hilo y la chispa»**. Reemplaza a `ESTADO-Y-VALORACION-2026-12-22.md`, que queda como historia.
 
 ## En qué va
 

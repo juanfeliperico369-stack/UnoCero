@@ -161,7 +161,7 @@ Mentir en un aviso trae responsabilidad (17 U.S.C. § 512(f)). Envía avisos sol
 ```
 AVISO DE INFRACCIÓN DE DERECHOS DE AUTOR (DMCA, 17 U.S.C. § 512)
 
-1. Obra protegida: el videojuego «INDUSTRY ART», versión [4.0.0], creado por
+1. Obra protegida: el videojuego «INDUSTRY ART», versión [4.0.1], creado por
    OneZero · Infinite Tree. Versión oficial: [URL OFICIAL / FICHA DE LA TIENDA /
    REPOSITORIO]. [Registro: [NÚMERO Y OFICINA], si existe.]
 
@@ -194,7 +194,7 @@ Fecha: [FECHA]
 ```
 DMCA COPYRIGHT INFRINGEMENT NOTICE (17 U.S.C. § 512)
 
-1. Copyrighted work: the video game "INDUSTRY ART", version [4.0.0], created by
+1. Copyrighted work: the video game "INDUSTRY ART", version [4.0.1], created by
    OneZero · Infinite Tree. Official version: [OFFICIAL URL / STORE LISTING /
    REPOSITORY]. [Registration: [NUMBER AND OFFICE], if any.]
 

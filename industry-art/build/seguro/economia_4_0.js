@@ -42,13 +42,13 @@ mkGame = function (o) {
     ECNEW = false;
   }
 };
-// Ser grande cuesta: la caja que pasa de 30 obras típicas paga cada mes gente, edificios y seguros; desde 100, el triple.
+// Ser grande cuesta: la caja que pasa de 30 obras típicas paga cada mes gente, edificios y seguros; desde 60, el doble; desde 100, el cuádruple.
 const ecoPeso = () => [0.006, 0.015, 0.02, 0.025, 0.03][S.df == null ? 1 : S.df] || 0.015;
 const ecoRef = () => Math.max(...[0, 1, 2, 3, 4, 5].map((m) => (yr() >= MD[m][2] ? TB(m) : 0)));
 const ecoMes = () => {
   if (!(S.ec4 >= 4) || !(S.cash > 0)) return 0;
   const t = ecoRef();
-  return (Math.max(0, S.cash - 30 * t) + 2 * Math.max(0, S.cash - 100 * t)) * ecoPeso();
+  return (Math.max(0, S.cash - 30 * t) + Math.max(0, S.cash - 60 * t) + 2 * Math.max(0, S.cash - 100 * t)) * ecoPeso();
 };
 on("mes", () => {
   if (!S || S.pre) return;

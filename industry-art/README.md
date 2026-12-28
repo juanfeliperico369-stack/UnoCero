@@ -19,6 +19,8 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 
 ## Historial
 
+**4.0.1 (28‑dic‑2026):** guardar ya no interrumpe cada mes en equipos lentos, ser muy grande cuesta más y las obras viejas pesan menos. Corrige los APK de la 4.0.0, que salieron sin los últimos arreglos nativos (enlaces, red local y tamaño de letra): ahora se arman con `android/paquetes.sh`, que lo comprueba. APK `versionCode 47`.
+
 **4.0.0 (28‑dic‑2026) «El hilo y la chispa»:** talleres de moda y de aparatos (24 encargos con un hecho real, cuatro finales, encargos sin fin y Like Book), modo fácil de tres decisiones, cine con costos de su década, partidas largas más livianas, idiomas corregidos y los hallazgos de la auditoría. Precio USD 4,99. APK `versionCode 46`.
 
 **3.2.2 (26‑dic‑2026):** arreglado un error que impedía guardar las compras restauradas y retirar un reembolso (`build/pruebas/compras.js`). La política de privacidad dice lo correcto en iPhone, «Tu opinión» abre el menú de compartir y la app gira. El armado y las pruebas corren con un comando (`build/armar.sh`, `build/comprobar.sh`). El juego se abrió y se jugó en Windows, Mac, Linux y el simulador de iPhone (`.github/workflows/`). APK `versionCode 45`.

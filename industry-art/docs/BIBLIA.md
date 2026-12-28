@@ -4,7 +4,7 @@ Creado por OneZero · Infinite Tree.
 
 Este documento describe qué es el juego, cómo funciona y con qué reglas se diseña. Es la referencia para decidir si algo nuevo encaja. Cómo trabajar con el código está en `RELEVO.md`, y los cambios de cada versión, en el `README.md` de `industry-art/`.
 
-> **Versión de referencia:** la 4.0.0, en `industry-art/index.html`. Las secciones 1 a 12 describen el juego base, que sigue adentro; la 13 y la 14, lo que se sumó encima. Si se contradicen, manda la de número más alto.
+> **Versión de referencia:** la 4.0.1, en `industry-art/index.html`. Las secciones 1 a 12 describen el juego base, que sigue adentro; la 13 y la 14, lo que se sumó encima. Si se contradicen, manda la de número más alto.
 
 ---
 
