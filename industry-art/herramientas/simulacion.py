@@ -27,11 +27,11 @@ s = hoja('Supuestos', [46, 14, 14, 14, 78]); tit(s, 'Supuestos', 'Las celdas azu
 P = '0.0#%'; N = '#,##0'; D = '"$"#,##0.00'
 SUP = [
  ('MÓVIL · versión Normal (gratis)',),
- ('inst', 'Instalaciones en 12 meses (Android + iPhone)', 5000, 30000, 150000, N, 'Propio. Sin pauta, un juego nuevo suele quedarse en el primer escenario.'),
- ('niv', 'Niveles que sube un jugador promedio', 3, 5, 8, '0.0', 'Propio. Hay un anuncio por nivel, máximo 100 por jugador. La mayoría se va el primer día.'),
+ ('inst', 'Instalaciones en 12 meses (Android + iPhone)', 1000, 30000, 150000, N, 'Propio. Sin pauta, un juego nuevo suele quedarse en el primer escenario.'),
+ ('niv', 'Niveles que sube un jugador promedio', 2, 5, 8, '0.0', 'Propio. Hay un anuncio por nivel, máximo 100 por jugador. La mayoría se va el primer día.'),
  ('fill', 'Anuncios que sí se llenan', .75, .85, .92, P, 'Propio.'),
  ('ecpm', 'Pago por mil anuncios de pantalla completa', 1.5, 3, 5, D, 'Android en Brasil: $2.15 (Statista, mar 2024). EE. UU.: cerca de $14 (Appodeal vía Adapty, fin de 2024). La mezcla depende del país.'),
- ('ctodo', 'Compran el juego completo', .003, .007, .012, P, 'Referencia: 1.5–3 % paga algo en juegos solo con compras (Game Growth Advisor, 2026). Aquí se usa menos por ser estudio pequeño.'),
+ ('ctodo', 'Compran el juego completo', .002, .006, .012, P, 'Referencia: 1.5–3 % paga algo en juegos solo con compras (Game Growth Advisor, 2026). Aquí se usa menos por ser estudio pequeño.'),
  ('cpack', 'Compran una temporada o piezas sueltas', .004, .008, .015, P, 'Propio.'),
  ('gpack', 'Gasto promedio de quien compra piezas', 1.2, 1.6, 2.2, D, 'Propio. Las temporadas cuestan $0.99 y las piezas menos.'),
  ('cdon', 'Hacen un aporte voluntario', .0003, .0007, .0015, P, 'Propio.'),
@@ -41,8 +41,8 @@ SUP = [
  ('iva', 'Impuesto al consumo incluido en el precio', .12, .12, .12, P, 'Propio. En muchos países el IVA va dentro del precio.'),
  ('com', 'Comisión de Google y Apple', .15, .15, .15, P, 'Google: 10 % + 5 % de cobro en EE. UU., EEE y Reino Unido desde jun 2026; 15 % en el resto. Apple: 15 % con Small Business Program (hay que inscribirse).'),
  ('COMPUTADOR · versión de Pago',),
- ('steam', 'Copias en Steam en 12 meses', 150, 1000, 6000, N, 'Propio. A $5, lo que decide es cuánta gente la guardó en su lista antes del lanzamiento.'),
- ('otras', 'Copias en las demás tiendas (Epic, Microsoft, Amazon)', 15, 100, 700, N, 'Propio.'),
+ ('steam', 'Copias en Steam en 12 meses', 40, 800, 5000, N, 'Propio. A $5, lo que decide es cuánta gente la guardó en su lista antes del lanzamiento.'),
+ ('otras', 'Copias en las demás tiendas (Epic, GOG, Microsoft)', 4, 80, 600, N, 'Propio.'),
  ('ppc', 'Precio', 4.99, 4.99, 4.99, D, 'Decisión del autor (28-dic-2026).'),
  ('pef', 'Precio efectivo tras rebajas y precios por país', .72, .72, .75, P, 'Propio.'),
  ('ivap', 'Impuesto incluido', .10, .10, .10, P, 'Propio.'),
@@ -51,8 +51,10 @@ SUP = [
  ('cot', 'Comisión promedio de las demás', .12, .12, .12, P, 'Epic: 0 % en el primer millón por juego y año. Microsoft y Amazon varían: confirmar al firmar.'),
  ('usa', 'Parte de las ventas de Steam en EE. UU.', .30, .30, .30, P, 'Propio.'),
  ('ret', 'Retención de EE. UU. sobre esa parte', .30, .30, .30, P, 'Tarifa general de Steamworks sin tratado. Entiendo que Colombia no tiene tratado con EE. UU.: confirmar con contador.'),
+ ('pdlc', 'Precio del DLC «Moda & Tech»', 1.99, 1.99, 1.99, D, 'Propuesta. En móvil y web llega gratis como actualización.'),
+ ('adlc', 'Dueños del juego que compran el DLC', .03, .07, .14, P, 'Lo común es un dígito bajo; 7 % en Project Highrise: Las Vegas; 14 % de mediana en juegos de más de $1 M (howtomarketagame.com, 2026).'),
  ('WEB',),
- ('web', 'Visitas a la página en 12 meses', 3000, 20000, 120000, N, 'Propio.'),
+ ('web', 'Visitas a la página en 12 meses', 1000, 20000, 120000, N, 'Propio.'),
  ('cweb', 'Visitas que donan', .0005, .001, .002, P, 'Propio.'),
  ('gweb', 'Donación promedio, ya sin comisión', 3, 4, 5, D, 'Propio.'),
  ('COSTOS DEL PRIMER AÑO',),
@@ -64,7 +66,7 @@ SUP = [
  ('gdom', 'Dominio y alojamiento', 15, 15, 40, D, 'Propio.'),
  ('gmar', 'Registro de marca en Colombia', 0, 300, 300, D, 'Aproximado. Confirmar la tarifa vigente de la SIC.'),
  ('gpub', 'Difusión, traducción revisada y pauta', 0, 400, 3000, D, 'Propio.'),
- ('trm', 'Pesos colombianos por dólar', 3900, 3900, 3900, N, 'Provisional: poner la TRM del día.'),
+ ('trm', 'Pesos colombianos por dólar', 3480, 3480, 3480, N, 'Aproximada, fin de diciembre de 2026. Poner la TRM del día.'),
 ]
 cab(s, 4, ['Supuesto', 'Pesimista', 'Base', 'Optimista', 'De dónde sale']); R = {}; r = 5
 for x in SUP:
@@ -99,8 +101,9 @@ sec('COMPUTADOR Y WEB')
 calc('uni', 'Neto por copia en Steam', lambda c: f"{q('ppc',c)}*{q('pef',c)}*(1-{q('ivap',c)})*(1-{q('ref',c)})*(1-{q('cst',c)})*(1-{q('usa',c)}*{q('ret',c)})")
 calc('ste', 'Steam', lambda c: f"{q('steam',c)}*{z('uni',c)}")
 calc('otr', 'Otras tiendas', lambda c: f"{q('otras',c)}*{q('ppc',c)}*{q('pef',c)}*(1-{q('ivap',c)})*(1-{q('ref',c)})*(1-{q('cot',c)})")
+calc('dl', 'DLC «Moda & Tech»', lambda c: f"({q('steam',c)}*{z('uni',c)}+{z('otr',c)})/{q('ppc',c)}*{q('pdlc',c)}*{q('adlc',c)}")
 calc('dw', 'Donaciones en la página', lambda c: f"{q('web',c)}*{q('cweb',c)}*{q('gweb',c)}")
-calc('pc', 'Total computador y web', lambda c: f"{z('ste',c)}+{z('otr',c)}+{z('dw',c)}", D, True)
+calc('pc', 'Total computador y web', lambda c: f"{z('ste',c)}+{z('otr',c)}+{z('dl',c)}+{z('dw',c)}", D, True)
 sec('RESULTADO')
 calc('ing', 'Ingreso neto de tiendas', lambda c: f"{z('mov',c)}+{z('pc',c)}", D, True)
 calc('cos', 'Costos del primer año', lambda c: f"SUM(Supuestos!{c}{R['ggoo']}:{c}{R['gpub']})")
@@ -121,7 +124,7 @@ t.add_chart(g, 'A19')
 v = hoja('Qué mueve la aguja', [58, 18, 18]); tit(v, 'Qué mueve la aguja', 'Escenario base: cuánto cambia el ingreso anual si se duplica una sola cosa.')
 cab(v, 4, ['Si se duplica…', 'Ingreso extra al año', 'Aumento'])
 I = f"'Cálculo'!C{M['ing']}"
-for i, (n, f) in enumerate([('Las instalaciones móviles', f"='Cálculo'!C{M['mov']}"), ('Los niveles que sube cada jugador (retención)', f"='Cálculo'!C{M['ads']}"), ('El pago por mil anuncios (mejores países)', f"='Cálculo'!C{M['ads']}"), ('Los que compran el juego completo', f"='Cálculo'!C{M['vt']}"), ('Los que compran temporadas o piezas', f"='Cálculo'!C{M['vp']}"), ('Las copias de Steam', f"='Cálculo'!C{M['ste']}"), ('Las donaciones de la página', f"='Cálculo'!C{M['dw']}")]):
+for i, (n, f) in enumerate([('Las instalaciones móviles', f"='Cálculo'!C{M['mov']}"), ('Los niveles que sube cada jugador (retención)', f"='Cálculo'!C{M['ads']}"), ('El pago por mil anuncios (mejores países)', f"='Cálculo'!C{M['ads']}"), ('Los que compran el juego completo', f"='Cálculo'!C{M['vt']}"), ('Los que compran temporadas o piezas', f"='Cálculo'!C{M['vp']}"), ('Las copias de Steam', f"='Cálculo'!C{M['ste']}"), ('Los que compran el DLC', f"='Cálculo'!C{M['dl']}"), ('Las donaciones de la página', f"='Cálculo'!C{M['dw']}")]):
     fila(v, 5 + i, [n, f, f'=B{5+i}/{I}'], D); v.cell(5 + i, 3).number_format = P
 W.move_sheet('Cálculo', -1); W.move_sheet('Supuestos', 1); W.active = 0
 for h in W: h.page_setup.orientation = 'landscape'; h.page_setup.fitToWidth = 1; h.page_setup.fitToHeight = 0; h.sheet_properties.pageSetUpPr.fitToPage = True

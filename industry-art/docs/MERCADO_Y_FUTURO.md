@@ -1,6 +1,8 @@
-# INDUSTRY ART 1.0 — Mercado y futuro
+# INDUSTRY ART — Mercado y futuro
 
 > **Desde la 3.0** la monetización, la simulación y el lanzamiento vigentes están en `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`. Aquí siguen valiendo la competencia, el público y los festivales.
+>
+> **Desde la 4.0 (28‑dic‑2026)** el juego toca dos nichos más: la moda hecha con calma, donde Dressmaker mostró en 2026 que hay público (98–99 % positivo en más de 12.000 reseñas), y los simuladores de aparatos, donde los dos más conocidos tienen reseñas tibias. El hueco es el mismo en ambos: consecuencias, historia y manos. La investigación completa está en `INVESTIGACION.md`.
 
 Investigación de mercado, simulación de ventas y plan de lanzamiento. Creado por OneZero · Infinite Tree.
 

@@ -1,4 +1,4 @@
-// Kit de lanzamiento: gráfico y capturas para las tiendas, 46 publicaciones y videos verticales, todo sacado del juego.
+// Kit de lanzamiento: gráfico y capturas para las tiendas, 70 publicaciones y videos verticales, todo sacado del juego.
 // Uso: node herramientas/kit.js <index.html> <carpeta> [tienda|posts|videos]   (necesita playwright y ffmpeg)
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const [F, D, QUE] = process.argv.slice(2), U = "file://" + path.resolve(F);
@@ -20,7 +20,9 @@ const marco = (img, t, s, fuentes, col) => `<style>${fuentes}*{box-sizing:border
       es: [["portada", "Dirige tu propio estudio", "Cine, series, videojuegos, teatro, música y libros"], ["oficina", "Camina por tu oficina", "Cada mesa es una decisión"], ["ruta", "Una historia en cien páginas", "Se abre jugando, sin pagar"], ["obra", "Crea la obra que quieras", "Género, tono, equipo y presupuesto"], ["museo", "Seis siglos de diseño", "El juego cambia de estilo con la época"], ["diario", "Un dato real cada día", "Para aprender mientras juegas"]],
       en: [["portada", "Run your own studio", "Film, series, video games, theatre, music and books"], ["oficina", "Walk around your office", "Every desk is a decision"], ["ruta", "A story in a hundred pages", "Unlocked by playing, not paying"], ["obra", "Create any work you like", "Genre, tone, crew and budget"], ["museo", "Six centuries of design", "The game changes style with the era"], ["diario", "One real fact every day", "Learn while you play"]],
     };
-    const C = [["#f4c430", "#15121d"], ["#13607a", "#fff8e6"], ["#c4202c", "#fff8e6"], ["#efe9d6", "#15121d"], ["#2f8f83", "#fff8e6"], ["#15121d", "#f4c430"]];
+    const TA = { es: [["moda", "Diseña moda", "Escucha, corta, cose y desfila"], ["tec", "Inventa aparatos", "Conecta la energía y ponlos a prueba"]], en: [["moda", "Design fashion", "Listen, cut, sew and walk the runway"], ["tec", "Invent gadgets", "Wire the power and put them to the test"]] };
+    for (const i of ["es", "en"]) T[i].push(...TA[i]);
+    const C = [["#f4c430", "#15121d"], ["#13607a", "#fff8e6"], ["#c4202c", "#fff8e6"], ["#efe9d6", "#15121d"], ["#2f8f83", "#fff8e6"], ["#15121d", "#f4c430"], ["#c4202c", "#fff8e6"], ["#13607a", "#fff8e6"]];
     for (const idi of ["es", "en"]) {
       const p = await abre(b, { viewport: { width: 400, height: 690 }, deviceScaleFactor: 2.25, isMobile: true, hasTouch: true }, idi), m = await (await b.newContext({ viewport: { width: 1080, height: 1920 } })).newPage();
       for (const [i, [k, t, s]] of T[idi].entries()) {
@@ -29,6 +31,13 @@ const marco = (img, t, s, fuentes, col) => `<style>${fuentes}*{box-sizing:border
         if (k == "obra") await p.evaluate(() => { cx(); irA(1, 0); const x = document.querySelector('#main [data-a="np"],#main .b.a'); x && x.click(); });
         if (k == "museo") await p.evaluate(() => { cx(); VVC.forEach((_, i) => VVM.includes(i) || VVM.push(i)); ACT.vvmus("9"); });
         if (k == "diario") await p.evaluate(() => { cx(); RT.sel = 5; RT.dia = 1; ACT.diario(""); });
+        if (k == "moda" || k == "tec") await p.evaluate((k) => {
+          cx(); HYS.pro = 1; HYS.cap = 24; HYS.cur = null;
+          HYS.sem = 7;
+          hyAbre({ k, y: k == "moda" ? 1926 : 1966, w: k == "moda" ? ["lu", "mo", "me"] : ["as", "fa", "po"], s: k == "moda" ? "ec" : "re", co: k == "moda" ? "" : "voz", po: 2, no: "Alma", of: ["bailarina", "dancer", "danseuse", "bailarina"] });
+          if (k == "moda") Object.assign(HYS.cur.d, { cu: "capa", ba: "falda", te: "seda", c1: 5, pa: 2 });
+          HYS.cur.fa = 1; hyPinta();
+        }, k);
         await p.waitForTimeout(1300);
         await p.evaluate(() => { const e = document.getElementById("ts"); if (e) e.style.visibility = "hidden"; });
         const img = "data:image/png;base64," + (await p.screenshot()).toString("base64");
@@ -45,12 +54,22 @@ const marco = (img, t, s, fuentes, col) => `<style>${fuentes}*{box-sizing:border
   }
   if (!QUE || QUE == "posts") {
     const L = await lee.evaluate(() => VVC.map((c, i) => ({ y: c.y, n: c.n, d: c.d, a: c.a, v: vineta(["imprenta", "teatro", "escritorio", "ciudad", "radio", "archivo", "maquina", "concierto", "azotea", "tren"][i % 10], rtTinta(c.y), 900 + i) }))), css = await lee.evaluate(() => document.getElementById("estilo").textContent);
+    // Una publicación más por cada encargo del taller, con su hecho real
+    L.push(...(await lee.evaluate(() => HYCAP.map((c, i) => ({ y: c.y, n: c.n, d: c.v, t: 1, v: (() => {
+      // La prenda o el aparato de ese encargo, con piezas de su año
+      HYS.sem = 100 + i;
+      const d = hyBase(c.k, c.y);
+      Object.keys(hyTab(c.k)).forEach((q) => (d[q] = hyEl(hyHay(c.k, q, c.y))[0]));
+      d.pa = i % 4;
+      const uno = (e) => (c.k == "moda" ? hyFigura(d, { tinta: rtTinta(c.y), piel: (i + e) % 5, pelo: (i + e) % 5, cu: e % 3, pose: e }) : hyAparato(Object.assign({ co: c.co }, d), { tinta: rtTinta(c.y) }));
+      return `<div class="tal">${c.k == "moda" ? uno(0) + uno(1) + uno(2) : uno(0)}</div>`;
+    })() })))));
     const F9 = ["#f4c430", "#13607a", "#c4202c", "#efe9d6", "#2f8f83"];
     await Promise.all([0, 1, 2].map(async (h) => {
       const p = await (await b.newContext({ viewport: { width: 1080, height: 1350 } })).newPage();
       for (let i = h; i < L.length; i += 3) {
         const x = L[i], f = F9[i % 5], t = i % 5 == 0 || i % 5 == 3 ? "#15121d" : "#fff8e6";
-        await p.setContent(`<html class="t-revista zine"><style>${fuentes}${css}html,body{position:static;overflow:hidden}body{margin:0;width:1080px;height:1350px;background:${f}!important;color:${t};font-family:Cuerpo;padding:56px 60px;box-sizing:border-box}h1{font:400 92px/.95 Titulos;margin:0;color:${t};text-transform:uppercase}.vnt{width:960px;height:560px;border:8px solid #15121d;margin:34px 0 30px;box-shadow:14px 14px 0 #15121d}b{font:700 40px Cuerpo}.t{font:700 ${x.d[0].length > 150 ? 58 : 68}px/1.24 Romana;margin:18px 0 0;max-width:none}b,.t,.f,.f span{color:${t}!important}.f{position:absolute;left:60px;right:60px;bottom:44px;display:flex;justify-content:space-between;font:700 32px Cuerpo}</style><h1>¿Sabías que…?</h1>${x.v}<b>${x.y} · ${x.n[0]}${x.y > 2026 ? " (estilo imaginado, dato real)" : ""}</b><p class="t">${x.d[0]}</p><div class="f"><span>Industry Art</span><span>Dirige un estudio de 1700 a 2300</span></div></html>`);
+        await p.setContent(`<html class="t-revista zine"><style>${fuentes}${css}html,body{position:static;overflow:hidden}body{margin:0;width:1080px;height:1350px;background:${f}!important;color:${t};font-family:Cuerpo;padding:56px 60px;box-sizing:border-box}h1{font:400 92px/.95 Titulos;margin:0;color:${t};text-transform:uppercase}.vnt{width:960px;height:560px;border:8px solid #15121d;margin:34px 0 30px;box-shadow:14px 14px 0 #15121d}.tal{height:560px;border:8px solid #15121d;margin:34px 0 30px;box-shadow:14px 14px 0 #15121d;background:#fffdf6;display:flex;justify-content:space-evenly;align-items:center;overflow:hidden}.tal svg{height:530px;width:auto}b{font:700 40px Cuerpo}.t{font:700 ${x.d[0].length > 235 ? 46 : x.d[0].length > 150 ? 56 : 68}px/1.24 Romana;margin:18px 0 0;max-width:none}b,.t,.f,.f span{color:${t}!important}.f{position:absolute;left:60px;right:60px;bottom:44px;display:flex;justify-content:space-between;font:700 32px Cuerpo}</style><h1>¿Sabías que…?</h1>${x.v}<b>${x.y} · ${x.n[0]}${x.y > 2026 ? x.t ? " (historia imaginada, dato real)" : " (estilo imaginado, dato real)" : ""}</b><p class="t">${x.d[0]}</p><div class="f"><span>Industry Art</span><span>Dirige un estudio de 1700 a 2300</span></div></html>`);
         await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(80);
         await p.screenshot({ path: d("publicaciones", `${String(i + 1).padStart(2, "0")}-${x.y}.jpg`), type: "jpeg", quality: 86 });
       }

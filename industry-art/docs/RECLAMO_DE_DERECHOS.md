@@ -32,8 +32,8 @@ No contactes al infractor hasta tener esto guardado; la copia puede desaparecer 
 - [ ] Video corto del juego copiado funcionando.
 - [ ] El archivo copiado (APK, HTML o ZIP) descargado y guardado sin modificar, con su SHA-256.
 - [ ] Comparación técnica:
-  - Extrae el juego del APK copiado: `unzip -p copia.apk assets/public/index.html > copia.html` y calcula `sha256sum copia.html`. Si coincide con la huella de una entrega oficial, es una copia idéntica.
-  - Si no coincide, busca rastros propios del juego: `grep -c "OneZero · Infinite Tree" copia.html`, `grep -c "industryart.v1." copia.html`, `grep -c "propia industria" copia.html` (la noticia secreta de la Semana de la Moda), nombres de funciones del motor (`semilla(`, `atrasAndroid`, y desde la ronda del versionCode 17 `oxSala` y `vcLista`), el logo y los textos de las ayudas.
+  - Extrae el juego del APK copiado: `unzip -p copia.apk assets/index.html > copia.html` y calcula `sha256sum copia.html`. Si coincide con la huella de una entrega oficial, es una copia idéntica.
+  - Si no coincide, busca rastros propios del juego: `grep -c "OneZero · Infinite Tree" copia.html`, `grep -c "industryart.v1." copia.html`, `grep -c "propia industria" copia.html` (la noticia secreta de la Semana de la Moda), nombres de funciones del motor (`semilla(`, `atrasAndroid`, desde la 3.0 `vineta(`, `rtTinta(` y `VVC`, y desde la 4.0 `hyFigura`, `HYCAP` y el guardado `ia40.taller`), el logo y los textos de las ayudas.
   - Guarda el resultado de un comparador de texto (`diff`) entre la copia y tu versión.
 - [ ] Cómo gana dinero: precio, anuncios, compras dentro de la app, número de descargas, reseñas que muestren confusión con el juego original.
 
@@ -161,7 +161,7 @@ Mentir en un aviso trae responsabilidad (17 U.S.C. § 512(f)). Envía avisos sol
 ```
 AVISO DE INFRACCIÓN DE DERECHOS DE AUTOR (DMCA, 17 U.S.C. § 512)
 
-1. Obra protegida: el videojuego «INDUSTRY ART», versión [1.0], creado por
+1. Obra protegida: el videojuego «INDUSTRY ART», versión [4.0.0], creado por
    OneZero · Infinite Tree. Versión oficial: [URL OFICIAL / FICHA DE LA TIENDA /
    REPOSITORIO]. [Registro: [NÚMERO Y OFICINA], si existe.]
 
@@ -194,7 +194,7 @@ Fecha: [FECHA]
 ```
 DMCA COPYRIGHT INFRINGEMENT NOTICE (17 U.S.C. § 512)
 
-1. Copyrighted work: the video game "INDUSTRY ART", version [1.0], created by
+1. Copyrighted work: the video game "INDUSTRY ART", version [4.0.0], created by
    OneZero · Infinite Tree. Official version: [OFFICIAL URL / STORE LISTING /
    REPOSITORY]. [Registration: [NUMBER AND OFFICE], if any.]
 
@@ -281,7 +281,7 @@ Desarrollador denunciado: [NOMBRE]
 
 Uso que infringe:
 - Nombre de la app: [«...»]
-- Ícono: [igual o casi igual al logo oficial (ensō con triángulo)]
+- Ícono: [igual o casi igual al logo oficial («IA» sobre una claqueta)]
 - Descripción y capturas: [copiadas de la ficha oficial / imitan el juego]
 
 Por qué causa confusión: [los usuarios creen que es el juego oficial; reseñas que lo
@@ -310,7 +310,7 @@ Reported developer: [NAME]
 
 Infringing use:
 - App name: ["..."]
-- Icon: [identical or nearly identical to the official logo (ensō with a triangle)]
+- Icon: [identical or nearly identical to the official logo ("IA" on a clapperboard)]
 - Description and screenshots: [copied from the official listing / imitate the game]
 
 Likelihood of confusion: [users believe it is the official game; reviews showing it;

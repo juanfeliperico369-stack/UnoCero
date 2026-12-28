@@ -1,21 +1,23 @@
-# Industry Art 3.2.2 · Negocio, lanzamiento y comunidad
+# Industry Art 4.0.0 · Negocio, lanzamiento y comunidad
 
-Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 3 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
+Al 28 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERCADO_Y_FUTURO.md` (esa partía de USD 14,99; la decisión del autor ahora es gratis con compras y USD 4,99 por todo). La investigación de competencia y público de ese documento sigue sirviendo.
 
 ## 1. En corto
 
-- **Dos versiones.** La **Normal** es gratis, con un anuncio por nivel y compras opcionales. La **de Pago** cuesta USD 3, no trae anuncios y viene con todo desbloqueado para siempre.
+- **Dos versiones.** La **Normal** es gratis, con un anuncio por nivel y compras opcionales. La **de Pago** cuesta USD 4,99, no trae anuncios y viene con todo desbloqueado para siempre.
 - **Nada es solo de pago.** Las 198 piezas y las 100 páginas se ganan jugando. Comprar ahorra tiempo.
 - **Lo que se puede esperar el primer año, después de costos** (detalle en `Simulacion-de-negocio.xlsx`):
 
 | Escenario | Instalaciones | Copias en Steam | Ingreso neto | Costos | Queda |
 |---|---|---|---|---|---|
-| Pesimista | 5.000 | 150 | USD 253 | USD 339 | **−USD 86** |
-| Base | 30.000 | 1.000 | USD 2.343 | USD 1.039 | **USD 1.304** |
-| Optimista | 150.000 | 6.000 | USD 21.827 | USD 3.664 | **USD 18.163** |
+| Pesimista | 1.000 | 40 | USD 98 | USD 339 | **−USD 241** |
+| Base | 30.000 | 800 | USD 2.964 | USD 1.039 | **USD 1.925** |
+| Optimista | 150.000 | 5.000 | USD 27.878 | USD 3.664 | **USD 24.214** |
 
+- **En pesos** (a unos $3.480 por dólar): −$0,8, $6,7 y $84 millones. El pesimista se endureció por la auditoría: con cero seguidores, mil instalaciones es un número más honesto que cinco mil.
+- **Y si nadie se entera:** se pierden los USD 339 de cuentas y dominio. Es el riesgo que hay que evitar, y no se evita con más juego sino con comunidad.
 - **Lectura honesta.** A este precio el juego no paga un sueldo el primer año, salvo en el escenario optimista. Sirve para ganar público, reseñas y nombre. La cantidad de instalaciones manda sobre todo lo demás.
-- **Lo que más mueve el ingreso**, si se duplica en el escenario base: las copias de Steam (+47 %), las instalaciones móviles (+43 %) y los niveles que sube cada jugador (+16 %).
+- **Lo que más mueve el ingreso**, si se duplica en el escenario base: las copias de Steam (+50 %), las instalaciones móviles (+39 %) y la compra del juego completo (+17 %). El DLC mueve menos del 2 %.
 
 > Las instalaciones, la conversión y la retención son estimaciones propias. Nadie las sabe antes de publicar. Al mes de lanzar se cambian las celdas azules por los datos reales.
 
@@ -25,9 +27,10 @@ Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERC
 
 | Qué | Precio | Qué da |
 |------|------|---------------|
-| Juego completo | USD 2,99 | Todo, para siempre, sin anuncios. Se puede seguir la historia en orden o saltar a cualquier parte |
+| Juego completo | USD 4,99 | Todo, para siempre, sin anuncios. Se puede seguir la historia en orden o saltar a cualquier parte |
 | Una temporada | USD 0,99 | Las piezas de esa temporada. Los anuncios siguen |
 | Una pieza suelta | Menos que la temporada | Solo esa pieza |
+| DLC «Moda & Tech» (Steam, Epic, GOG, Microsoft) | USD 1,99 (propuesta) | Los dos talleres. **En móvil y web llega gratis**, como actualización |
 | Aporte al autor | USD 1, 3, 5 o 10 | Nada: es un gracias, y el juego lo dice |
 
 ### Los anuncios
@@ -43,6 +46,7 @@ Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERC
 | Google Play | Normal, con el juego completo adentro | Los aportes van por el cobro de Google ([ayuda de Play](https://support.google.com/googleplay/android-developer/answer/9858738)). Comisión en EE. UU., EEE y Reino Unido: 10 % más 5 % de cobro ([Google, jun. 2026](https://android-developers.googleblog.com/2026/06/play-expanded-billing.html)) |
 | App Store | Normal, con el juego completo adentro | USD 99 al año. La comisión del 15 % no es automática: hay que inscribirse en el programa de negocios pequeños |
 | Steam | De Pago | **Steam no permite que un juego viva de anuncios** ([regla de Steam](https://partner.steamgames.com/doc/marketing/advertising)). Por eso allá solo va la de Pago |
+| GOG | De Pago | La tienda elige qué publica: hay que enviar el juego y esperar respuesta. Exige que no tenga protección contra copia, y este no la tiene |
 | Epic | De Pago | No cobra comisión sobre el primer millón de dólares por juego y por año ([Epic](https://store.epicgames.com/distribution/revenue-programs/revenue-share)) |
 | Microsoft Store | De Pago | El registro ya es gratis para personas y empresas ([Microsoft, 2026](https://blogs.windows.com/windowsdeveloper/2026/05/07/publish-to-microsoft-store-as-a-company-now-with-free-registration-and-faster-onboarding/)). La comisión para juegos hay que confirmarla al firmar |
 | Amazon | De Pago | **Amazon cerró su tienda para Android el 20 de agosto de 2025**; solo sigue en sus tabletas y televisores Fire ([Amazon](https://developer.amazon.com/apps-and-games/blogs/2025/02/upcoming-changes-to-amazon-appstore-for-android-devices-and-coins-program)). No encontré una vía pública para publicar en Amazon Games de computador. Queda de última |
@@ -52,7 +56,7 @@ Al 25 de diciembre de 2026. Reemplaza la monetización y la simulación de `MERC
 
 ### La página: gradual o con todo abierto
 
-Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloqueado». Quedó **gradual**. Si la web regala todo, casi nadie pagaría los USD 3, y se pierde el gusto de ir abriendo la historia. Cambiarlo es una sola línea (`window.IA_TODO`).
+Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloqueado». Quedó **gradual**. Si la web regala todo, casi nadie pagaría los USD 4,99, y se pierde el gusto de ir abriendo la historia. Cambiarlo es una sola línea (`window.IA_TODO`).
 
 ## 3. Plan de lanzamiento por fases
 
@@ -76,15 +80,15 @@ Pediste las dos cosas: que la web sea la Normal y que «ya contenga todo desbloq
 
 1. Abre la cuenta en [play.google.com/console](https://play.google.com/console) (USD 25, una sola vez) y verifica tu identidad y un teléfono Android.
 2. Crea la app: nombre «Industry Art», tipo juego, gratis. **Gratis no se puede cambiar a paga después**; el juego completo se vende adentro.
-3. Activa la firma de Google Play y sube `industry-art-3.2.2.aab` a **Prueba interna**. Instálala en tu teléfono.
-4. Llena la ficha con el kit: ícono, gráfico de 1024 × 500, seis capturas y los textos.
+3. Activa la firma de Google Play y sube `industry-art-4.0.0.aab` a **Prueba interna**. Instálala en tu teléfono.
+4. Llena la ficha con el kit: ícono, gráfico de 1024 × 500, ocho capturas y los textos.
 5. Llena «Contenido de la app»:
    - privacidad: <https://juanfeliperico369-stack.github.io/UnoCero/privacidad.html>;
    - anuncios: sí;
    - edad: 13 años o más;
-   - clasificación: declara el **casino simulado sin dinero real**;
+   - clasificación: la versión Normal **no trae casino** desde la 4.0; la Completa sí, y ahí se declara como simulado y sin dinero real;
    - seguridad de los datos: identificador de publicidad y datos del equipo, por AdMob.
-6. En AdMob crea la app y un anuncio intersticial. **Bloquea la categoría de apuestas:** Google no permite anuncios de apuestas en apps con casino simulado ([regla](https://support.google.com/googleplay/android-developer/answer/9877032)).
+6. En AdMob crea la app y un anuncio intersticial. **Bloquea la categoría de apuestas:** la app es para 13 años o más y esos avisos no corresponden ([regla](https://support.google.com/googleplay/android-developer/answer/9877032)).
 7. Haz la prueba cerrada con el archivo entregado, que trae anuncios de prueba. Pasa los dos identificadores de AdMob para la versión que irá a producción. **Nadie debe tocar anuncios reales «para ayudarte»:** Google lo toma como fraude y puede cerrar la cuenta.
 8. Crea los productos de `productos-para-las-tiendas.csv`. Alcanza con los 15 marcados «obligatorio».
 9. Completa los 14 días y pide el acceso a producción. La revisión suele tardar hasta 7 días.
@@ -99,7 +103,7 @@ AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desar
 
 **A quién le hablamos primero.** A quienes juegan simuladores de gestión en el celular, y a estudiantes de cine, música, diseño y teatro de Latinoamérica. Los segundos casi nadie los busca, y este juego habla de su oficio.
 
-**Qué contamos.** Un dato real de la historia del arte y cómo se ve dentro del juego. Hay 46 corrientes de diseño con su dato: es casi un año de publicaciones semanales ya escritas.
+**Qué contamos.** Un dato real de la historia del arte y cómo se ve dentro del juego. Hay 70 publicaciones ya hechas: 46 corrientes de diseño y 24 encargos del taller, cada una con su dato.
 
 | Día | Publicación | Dónde |
 |---|---|---|
@@ -117,6 +121,16 @@ AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desar
 
 **Qué medir cada lunes:** instalaciones, cuántos vuelven al día siguiente y a la semana, nivel promedio, cierres inesperados y deseados en Steam.
 
+### El DLC, sin enredos
+
+| Dónde | Cómo llega | Por qué |
+|---|---|---|
+| Android, iPhone y web | Gratis, dentro de la actualización 4.0 | Hay anuncios y compras; una novedad grande trae gente de vuelta |
+| Steam, Epic, GOG, Microsoft | DLC aparte (`IndustryArt-4.0.0-DLC-Moda-y-aparatos.zip`) | Es lo que esperan esas tiendas |
+| Quien compró antes del DLC | Conviene un cupón o una semana gratis | Cobrarle a los primeros compradores cuesta más en reseñas de lo que deja |
+
+**Poco conocido:** el juego de computador revisa si está el archivo `dlc/moda-tech.json`. Sin él, los talleres no aparecen; con él, se abren sin instalar nada más.
+
 ## 5. Riesgos
 
 | Riesgo | Qué hacer |
@@ -126,7 +140,7 @@ AdMob busca además un archivo `app-ads.txt` en la raíz de la página del desar
 | La gente se va el primer día | Medir en qué nivel se van y acortar ese tramo |
 | La traducción automática molesta | Dice «beta» en el menú; se corrige por orden de uso |
 | Copias del juego | Registro en la DNDA antes de publicar y `RECLAMO_DE_DERECHOS.md` a la mano |
-| El precio de USD 3 no alcanza | En Steam se puede subir en una versión futura con más contenido; bajar es fácil, subir incomoda |
+| El precio de USD 4,99 no alcanza | En Steam se puede subir en una versión futura con más contenido; bajar es fácil, subir incomoda |
 
 ## 6. Lo que solo puedes hacer tú
 

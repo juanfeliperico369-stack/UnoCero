@@ -24,6 +24,8 @@ Notas:
 - El repositorio ya trae `LICENSE` («Todos los derechos reservados», sin licencia de uso) a nombre del seudónimo. Un seudónimo es válido para el aviso; para registrar o reclamar, el titular real debe poder identificarse ante la oficina o el juez.
 - No uses ® junto a «INDUSTRY ART» hasta que la marca esté registrada (ver sección 8). Mientras tanto, «™» o nada.
 
+**Sobre la inteligencia artificial.** En Colombia el autor es una persona. Lo que protege la obra es tu parte: la idea convertida en decisiones, la selección, la corrección y el arreglo. Guarda los pedidos con fecha (`PLAN.md`) y la historia del repositorio, que son esa prueba. Si registras en Estados Unidos, la oficina pide declarar qué partes hizo una máquina. Confírmalo con un abogado.
+
 ---
 
 ## 2. Declaración de titularidad
@@ -37,20 +39,24 @@ Yo, [NOMBRE LEGAL DEL TITULAR], identificado(a) con [TIPO Y NÚMERO DE DOCUMENTO
 de nacionalidad [PAÍS], con domicilio en [CIUDAD, PAÍS], declaro:
 
 1. Que soy el autor y titular de todos los derechos patrimoniales de la obra
-   «INDUSTRY ART», versión 1.0, un videojuego de simulación publicado bajo el
+   «INDUSTRY ART», versión 4.0.0, un videojuego de simulación publicado bajo el
    seudónimo «OneZero · Infinite Tree».
 2. Que la obra comprende: (a) el programa de computador (código fuente en HTML,
    CSS y JavaScript, y la aplicación Android en Java); (b) los textos del juego en
-   español, inglés, francés y portugués; (c) el diseño del juego, su interfaz, su
+   español, inglés, francés y portugués, y su corrección en otros siete idiomas; (c) el diseño del juego, su interfaz, su
    arte generado por código y su música generada por código; (d) la documentación;
-   (e) el nombre «INDUSTRY ART» y su logo (ensō con un triángulo en el centro).
+   (e) el nombre «INDUSTRY ART» y su logo (las letras «IA» con un destello, sobre
+   una claqueta).
 3. Que la creación consta en un historial de versiones cuyo primer registro es del
-   27 de octubre de 2026, y que la versión 1.0 se identifica con las huellas SHA-256
+   27 de octubre de 2026, y que la versión 4.0.0 se identifica con las huellas SHA-256
    que se listan en el anexo.
-4. Que la obra incluye una fuente tipográfica de terceros (TeX Gyre Heros, licencia
-   GUST Font License), usada según su licencia, y menciones a hechos, obras y
+4. Que la obra incluye seis tipografías de terceros con licencia SIL OFL 1.1 y
+   traducciones automáticas corregidas, cada una según su licencia (ver «Obras de
+   terceros»), y menciones a hechos, obras y
    nombres reales sobre los que no reclamo derechos.
-5. Que no he cedido ni licenciado en exclusiva estos derechos a ninguna persona.
+5. Que usé herramientas de inteligencia artificial como ayuda para programar y
+   redactar, bajo mi dirección, selección y corrección.
+6. Que no he cedido ni licenciado en exclusiva estos derechos a ninguna persona.
 
 Firma: ______________________   Fecha: [FECHA]   Lugar: [CIUDAD, PAÍS]
 Anexo: lista de huellas SHA-256 del conjunto de depósito.
@@ -69,7 +75,7 @@ Si alguna parte la hizo otra persona (un colaborador, un músico, un ilustrador)
 | Textos del juego en cuatro idiomas: ayudas, hitos redactados, noticias, plantillas, sinopsis, política de privacidad, tutorial | Obra literaria | Los hechos históricos no se protegen; la redacción sí. |
 | Documentación (`industry-art/docs/`, `industry-art/README.md`) | Obra literaria | |
 | Diseño de la interfaz, logo, arte de la oficina en píxeles, retratos e íconos dibujados por código | Obra artística (y el código que los dibuja, como software) | El logo además se protege como marca. |
-| Las cuatro piezas de música de fondo | Obra musical (y el código que las toca) | |
+| Las 42 piezas de música (arreglo e instrumentación propios; varias melodías son de dominio público) | Obra musical (y el código que las toca) | |
 | Catálogos: tecnologías, hitos, dominio público con elencos, calendario | Compilación (por la selección y el orden) | Los datos sueltos y los hechos no se protegen. |
 | Contenido generado (nombres, títulos, sinopsis, documentos de la idea, fichas) | Los generadores, plantillas y listas son del titular | Ver «Contenido del jugador» abajo. |
 | Nombre «INDUSTRY ART» | Marca (no derecho de autor) | Los títulos y nombres cortos casi nunca se protegen por derecho de autor; hay que registrar la marca. |
@@ -105,12 +111,12 @@ La protección nace con la creación, sin trámite (Convenio de Berna, Decisión
 1. Entra al sitio oficial de la DNDA (derechodeautor.gov.co) y busca **Registro en línea**. Crea tu usuario con los datos del solicitante.
 2. Elige **Soporte lógico (software)**.
 3. Completa los datos de la obra:
-   - Título: `INDUSTRY ART 1.0`.
+   - Título: `INDUSTRY ART 4.0`.
    - Clase o tipo: programa de aplicación (videojuego de simulación).
    - Lenguajes: HTML, CSS y JavaScript; Java para la app Android.
    - País de origen y fecha de creación.
    - Si es inédita o publicada. Si ya se distribuyó (por ejemplo, el repositorio público o la app), márcala como publicada con su fecha.
-   - Descripción funcional: «Simulador de un estudio de arte entre 1700 y 2300 en seis medios (cine, series, videojuegos, teatro, música y libros). Funciona sin conexión en un solo archivo HTML y como app Android.»
+   - Descripción funcional: «Simulador de un estudio de arte entre 1700 y 2300 en seis medios (cine, series, videojuegos, teatro, música y libros), con talleres de moda y de aparatos. Funciona sin conexión en un solo archivo HTML y como app Android.»
 4. Datos del autor (persona natural): nombre legal, documento, nacionalidad. Si usas seudónimo, indica **OneZero · Infinite Tree** en el campo de seudónimo, si el formulario lo ofrece; no reemplaza los datos reales.
 5. Datos del titular de derechos patrimoniales (el autor o la empresa cesionaria) y, si aplica, del productor.
 6. Adjunta lo que pida el formulario, en el formato y tamaño que acepte: por lo general, el código fuente o un extracto representativo, y la descripción o el manual. Si el archivo completo es demasiado grande, sube el extracto que se acepte y guarda el completo con su huella SHA-256 (anota la huella en la descripción).
@@ -123,7 +129,7 @@ La protección nace con la creación, sin trámite (Convenio de Berna, Decisión
 - **Obra artística:** categoría de obra artística. Adjunta el logo en buena resolución y capturas del arte.
 
 ### 4.4 Cada versión nueva
-Una versión con cambios importantes es una obra nueva derivada de la anterior. Regístrala indicando que es una nueva versión de `INDUSTRY ART 1.0` y guarda sus huellas.
+Una versión con cambios importantes es una obra nueva derivada de la anterior. Regístrala indicando que es una nueva versión de la que ya esté registrada y guarda sus huellas.
 
 ---
 
@@ -166,7 +172,7 @@ Estas huellas identifican los archivos exactos de la 1.0 definitiva, en la rama 
 
 - El HTML que va dentro del `.apk` (`assets/index.html`) y del `.aab` (`base/assets/index.html`) es idéntico byte a byte a `industry-art/index.html`.
 - `industry-art/web/index.html` es el mismo juego. Solo cambia el enlace al ícono de Apple, que apunta a un archivo para «Añadir a pantalla de inicio».
-- **Firma de Android:** paquete `com.onezero.industryart`, llave `industryart` creada el 17 de diciembre de 2026, huella del certificado `4B:BB:E3:83:EF:05:76:E3:33:15:9D:F3:C9:01:27:8D:1E:6A:CF:2B:DE:69:96:04:D6:18:3B:0C:EC:A0:2E:D2`. Reemplaza a la llave del 3 de noviembre de 2026 (huella `FC:F2:B8:2F:…:25:6E`), que se perdió.
+- **Firma de Android:** paquete `com.onezero.industryart`, llave `industryart` creada el 17 de diciembre de 2026, huella del certificado `4B:BB:E3:83:EF:05:76:E3:33:15:9D:F3:C9:01:27:8D:1E:6A:CF:2B:DE:69:96:04:D6:18:3B:0C:EC:A0:2E:D2`. **Nota del 28 de diciembre de 2026: esa llave ya no se usa.** Se creyó que reemplazaba a la llave del 3 de noviembre de 2026 (huella `FC:F2:B8:2F:…:25:6E`), pero la original apareció. Desde la 2.0 todo se firma con la original y está en poder del autor.
 - La versión 1.6.6 de la que parte la 1.0 está en el primer commit de `industry-art/index.html` (`67016ed`).
 
 Para calcularlas:
@@ -189,7 +195,7 @@ Estas huellas identifican los archivos exactos de la versión 1.0 publicada en e
 | `dist/INDUSTRY_ART_1.0.aab` | 2.472.353 | `49d32cdb9f35c6e5842f343f637050d7f4e6213ccf25f4984fb58ab7b6828526` |
 
 - El HTML que va dentro del `.apk` (`assets/public/index.html`) y del `.aab` (`base/assets/public/index.html`) es idéntico byte a byte a `dist/INDUSTRY_ART.html` (MD5 `cde269fdb0027cd93d89f582d9e15297`).
-- Ese `.apk` y ese `.aab` son el versionCode 16, firmados con la llave anterior, que se perdió.
+- Ese `.apk` y ese `.aab` son el versionCode 16, firmados con la llave original (`FC:F2:B8:2F…`), que se creyó perdida y se recuperó.
 - La versión se volvió a armar como versionCode 17 con la llave nueva, la oficina en píxeles y la vida comercial. Sus huellas están en la tabla siguiente.
 - Desde el commit `258c96d`, `dist/INDUSTRY_ART.html` en el repositorio ya es una compilación de esa ronda y no coincide con este depósito. Para recuperar el HTML exacto de la 1.0: `git show baded05:dist/INDUSTRY_ART.html > INDUSTRY_ART_1.0_vc16.html`.
 
@@ -378,3 +384,25 @@ c77f2864a83b76b9ffd81043a15d9fe45053547c0ecd4f23f890877c2aae3a75  dist/industry-
 653c515bee23a42c262890a470780e5d6b3fb1da80d037aa90533c19c0751364  dist/industry-art-3.2.2.html
 afae95d0826dbc064e23dcc9ec41633c8977a35f7b69f9debe9a3e6488f608ce  dist/industry-art-3.2.2.ipa
 ```
+
+## 4.0.0 (28‑dic‑2026) · huellas SHA‑256
+
+```
+a9c4ac5c16fd9370a624e4aea0f46b303c017f4db9eacd4a9d9cba085b30dda1  industry-art-4.0.0-completo.apk
+c160763de19408b5110ca8cfbbea1b3b6be1913559117c6953eb86c556ea42c5  industry-art-4.0.0.apk
+dd9d1b5ec952b2701b9a10d70d827e7c5d0c0743a8fdc3c25bd8d05be646c423  industry-art-4.0.0-completo.aab
+cb611a1c17c490f4d40059c30a080d6882818a1c54a2fb5348b53205cd890403  industry-art-4.0.0.aab
+cfff9efd2dad1abdc59c474c64a3aead92993c6d674dd6f1e25be133bacc30d0  industry-art-4.0.0-completo.html
+304787eec7809493e588750eb272447ef888fd7261f3bcc19cab1e2e982fb054  industry-art-4.0.0.html
+c2937aaecb3a0fa204e7204db503bca4eb2b032e180b3a3042863552936ba388  IndustryArt-4.0.0-Linux.zip
+ff2c20e63746d5b9460948e3d924978adcb6a5647b6d58e3b70973c60405a235  IndustryArt-4.0.0-Mac-AppleSilicon.zip
+600e668b930bb76e1200b6d04406f3f3505ba2d425e5ca60e2aeae179f19ca3a  IndustryArt-4.0.0-Mac-Intel.zip
+53b5a10c45eb1faceed1caa60dbcee0cd4fad67358caf153cdbc228e0c9b24ea  IndustryArt-4.0.0-Windows.zip
+3db966b0bf152d0b4e200d706a5f6aceb77b99109e0f82c8701e2f1b29502cc5  IndustryArt-4.0.0-Completo-Linux.zip
+43e3ca2a5e82b2d651f8b26bccbe03c8222ee68739ae986beaddfe8a5ea04e6e  IndustryArt-4.0.0-Completo-Mac-AppleSilicon.zip
+4c551e9e17a3feed993bb6109c6c80e51f67643e9fe9a6c92f5bf08e5a02d7bb  IndustryArt-4.0.0-Completo-Mac-Intel.zip
+9b37a20904896a50a4dd515874bca1c076499b1435efa60aff68faba25bbaa24  IndustryArt-4.0.0-Completo-Windows.zip
+941058a55b61e23d0ca665f2d4128d03273b5f9c8846ab7ff06b40fd43607459  IndustryArt-4.0.0-DLC-Moda-y-aparatos.zip
+```
+
+Los APK y AAB llevan el mismo HTML de esta lista, en `assets/index.html`. Firma: `FC:F2:B8:2F…`. `versionCode 46`.

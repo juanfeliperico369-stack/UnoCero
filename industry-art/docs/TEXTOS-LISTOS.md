@@ -48,6 +48,17 @@ Contesta con lo que pasó de verdad. Lleva estas notas desde el día 1:
 
 ## Ficha de la tienda
 
+La base sirve para **Google Play**. En las demás cambia esto, para no prometer lo que esa versión no hace:
+
+| Tienda | Qué cambiar |
+|---|---|
+| App Store | Quita la línea de jugar en la misma red Wi‑Fi: en iPhone no existe |
+| Steam, Epic, GOG, Microsoft | Quita el párrafo «Gratis, con un anuncio…». Pon: «Pago único, sin anuncios ni compras». Agrega: «Incluye un casino simulado, sin dinero real». Los talleres se describen en la ficha del DLC, no en la del juego |
+
+**DLC «Moda & Tech»**
+> ES: Dos talleres nuevos. 24 encargos entre 1726 y 2300, cada uno con un hecho real, cuatro finales y encargos que no se acaban. Corta moldes, conecta circuitos, desfila, y no dejes que se borre el nombre de quien lo hizo.
+> EN: Two new workshops. 24 commissions from 1726 to 2300, each with a real fact, four endings and commissions that never run out. Cut patterns, wire circuits, walk the runway, and don't let the maker's name be erased.
+
 **Nombre (30 letras como máximo)**
 > Industry Art: tu estudio
 
@@ -63,13 +74,14 @@ Contesta con lo que pasó de verdad. Lleva estas notas desde el día 1:
 > • Camina por tu oficina: cada mesa es una decisión.
 > • La Ruta: una historia de cien páginas en cómic que se abre jugando.
 > • 46 corrientes de diseño, del Barroco al futuro. El juego se viste como la época.
+> • Taller de moda y de aparatos: escucha a tu cliente, corta la tela o conecta los cables y decide quién lo hace.
 > • Un dato real cada día en El diario de hoy.
 > • Juega con amigos en tu misma red Wi‑Fi.
-> • Funciona sin internet y sin cuenta.
+> • Se juega sin internet y sin cuenta. Los anuncios y las compras sí usan conexión.
 >
 > Gratis, con un anuncio por nivel como máximo. Todo se consigue jugando; si quieres, desbloqueas el juego completo una sola vez y desaparecen los anuncios.
 >
-> Incluye un casino simulado, sin dinero real. Hecho en Colombia por OneZero.
+> Hecho en Colombia por OneZero.
 
 **Descripción completa, inglés**
 > Found your studio in any era and country, and decide which works deserve to exist.
@@ -79,10 +91,11 @@ Contesta con lo que pasó de verdad. Lleva estas notas desde el día 1:
 > • Walk around your office: every desk is a decision.
 > • The Route: a hundred-page comic story unlocked by playing.
 > • 46 design movements, from the Baroque to the future. The game dresses like the era.
+> • A workshop for fashion and gadgets: listen to your client, cut the cloth or wire the circuit, and decide who makes it.
 > • One real fact every day in Today's paper.
 > • Play with friends on the same Wi‑Fi network.
-> • Works offline, no account needed.
+> • Play offline, no account needed. Ads and purchases do use a connection.
 >
 > Free, with at most one ad per level. Everything can be earned by playing; you can also unlock the full game once, and the ads go away.
 >
-> Includes a simulated casino, with no real money. Made in Colombia by OneZero.
+> Made in Colombia by OneZero.

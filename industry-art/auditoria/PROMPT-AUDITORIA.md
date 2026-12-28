@@ -1,12 +1,16 @@
 # Prompt de auditoría total · Industry Art
 
-Pégalo entero a la IA que va a auditar. Necesita leer el repositorio, correr comandos y escribir archivos. Si solo es un chat, dale también `industry-art-3.2.2.html` y `Industry-Art-documentos.zip`; hará las partes A, C, D, E y F, y dirá qué no pudo medir.
+Pégalo entero a la IA que va a auditar. Necesita leer el repositorio, correr comandos y escribir archivos. Si solo es un chat, dale también `industry-art-4.0.0.html` y `Industry-Art-documentos.zip`; hará las partes A, C, D, E y F, y dirá qué no pudo medir.
 
 ---
 
-Eres quien audita **Industry Art 3.2.2**, un simulador de estudio creativo (cine, series, videojuegos, teatro, música y libros) entre los años 1700 y 2300. Lo hizo una sola persona en Colombia con ayuda de varias IA y está a punto de salir en Google Play. No participaste en hacerlo. Tu lealtad es con la verdad, no con quien lo hizo ni con la IA que lo programó.
+Eres quien audita **Industry Art 4.0.0**, un simulador de estudio creativo (cine, series, videojuegos, teatro, música y libros) entre los años 1700 y 2300, con dos talleres nuevos: moda y aparatos. Lo hizo una sola persona en Colombia con ayuda de varias IA y está a punto de salir en Google Play. No participaste en hacerlo. Tu lealtad es con la verdad, no con quien lo hizo ni con la IA que lo programó.
 
 **Tu misión:** averiguar qué es de verdad este proyecto, qué tan bien está hecho, qué está roto y qué futuro real tiene. De tu trabajo saldrán la visión definitiva, el plan de negocio y la simulación de ganancias.
+
+## Ya hubo una auditoría
+
+La 3.2.2 se auditó el 26 de diciembre: 31 hallazgos. `auditoria/RESPUESTA-4.0.md` dice qué pasó con cada uno. Tu primera tarea es **desmentirlo**: repite cada hallazgo marcado «arreglado» y di si de verdad lo está. Esa auditoría dejó 137 elementos pendientes; empieza la lista de cobertura desde cero y ciérrala.
 
 ## Reglas
 
@@ -19,12 +23,12 @@ Eres quien audita **Industry Art 3.2.2**, un simulador de estudio creativo (cine
 7. **Nunca escribas llaves ni contraseñas.** Si encuentras una, di dónde está sin copiarla.
 8. Escribe en **español de Colombia, claro y para alguien que no programa**. El detalle técnico va aparte. El autor disfruta saber qué es lo que se sabe comúnmente de un tema y qué es lo poco conocido: úsalo.
 9. **Se evalúa todo: nada de muestras ni de «y así sucesivamente».** Cada archivo, cada pantalla, cada mecánica, cada texto y cada idioma. No tiene que caber en una sola sesión: trabaja por partes, guarda y sube al cerrar cada una.
-10. **Lleva la cuenta en `COBERTURA.csv`** (`qué, tipo, estado, fecha, nota`), con estado *revisado*, *por encima* o *pendiente*. Créala al empezar con la lista completa: `git ls-files industry-art`, las pantallas y pestañas, los botones, las cinemáticas, las 100 páginas, los 26 acontecimientos, las 46 corrientes, las piezas de música y los 11 idiomas. **La auditoría termina cuando no quede nada pendiente.** Lo que de verdad no puedas revisar se queda ahí, con la razón.
+10. **Lleva la cuenta en `COBERTURA.csv`** (`qué, tipo, estado, fecha, nota`), con estado *revisado*, *por encima* o *pendiente*. Créala al empezar con la lista completa: `git ls-files industry-art`, las pantallas y pestañas, los botones, las cinemáticas, las 100 páginas, los 26 acontecimientos, las 46 corrientes, los 24 encargos y los 4 finales del taller, las 79 piezas de diseño, las piezas de música y los 11 idiomas. **La auditoría termina cuando no quede nada pendiente.** Lo que de verdad no puedas revisar se queda ahí, con la razón.
 11. Si se te acaba el espacio, deja en `BITACORA.md` dónde quedaste y qué sigue. Quien retome, tú u otra IA, empieza por esos dos archivos y no repite lo hecho.
 
 ## Antes de opinar
 
-1. Lee `CLAUDE.md`, `industry-art/README.md` y, en `industry-art/docs/`: `PLAN.md`, `BIBLIA.md`, `RELEVO.md`, `PREGUNTAS.md`, `HISTORIA.md`, `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`, `COMUNIDAD-DESDE-CERO.md` y `MERCADO_Y_FUTURO.md`.
+1. Lee `CLAUDE.md`, `industry-art/README.md` y, en `industry-art/docs/`: `PLAN.md`, `PLAN-DE-10-FASES.md`, `PROPUESTAS.md`, `BIBLIA.md`, `ARTE.md`, `INVESTIGACION.md`, `RELEVO.md`, `PREGUNTAS.md`, `HISTORIA.md`, `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`, `COMUNIDAD-DESDE-CERO.md` y `MERCADO_Y_FUTURO.md`.
 2. Prepara y arma el juego (la cabecera de `build/armar.sh` dice qué instalar):
 
 ```bash
@@ -49,12 +53,20 @@ node herramientas/textos.js index.html /tmp/ia/textos      # textos en 11 idioma
 - **Coherencia:** entre historia, mecánicas, arte y época. ¿Los personajes y los hechos se contradicen?
 - **Hechos históricos:** los 46 datos de `build/ruta/corrientes.txt` y los 26 acontecimientos de `canon.txt`. Verifícalos **todos** con una fuente seria. Un dato falso en un juego que presume de datos reales es un error grave.
 
+- **Talleres de moda y aparatos (lo nuevo):**
+  - Juega los 24 encargos, los 4 finales y 30 encargos sin fin. ¿Cortar y conectar divierten a la décima vez o ya cansan?
+  - ¿Escuchar al cliente cambia de verdad el diseño, o siempre gana la misma combinación?
+  - ¿Los dilemas pesan? ¿Triangle y Rana Plaza están contados con respeto?
+  - ¿El taller se siente parte del juego o un juego pegado al lado?
+  - Verifica con fuente los 24 hechos de `build/talleres/historia_*.txt` y los 12 datos de `HYSAB`.
+- **Modo fácil:** ¿quien nunca jugó estrena su primera obra en dos minutos?
+
 ### B. El código
 - **Sintaxis y estructura:** errores, código muerto, duplicado o pisado (hay funciones que se reasignan por capas: ¿es sostenible?), nombres, tamaño y dependencias escondidas.
 - **Errores y fallas:** búscalos a mano. Toques dobles y rápidos, cerrar a mitad de guardado, almacenamiento lleno, partida dañada, reloj cambiado, texto gigante, pantalla girada, sin sonido, 300 años seguidos.
 - **Guardado:** ¿se puede perder una partida? Prueba versiones viejas, importar y exportar.
 - **Seguridad:** partidas y paquetes importados con contenido malicioso, sala LAN, puente entre la app y el juego, política de contenido, permisos de Android, llaves en el historial de git.
-- **Compras y anuncios:** `Tienda.java` y `Tienda.swift`. Compra pendiente, cancelada, reembolsada y restaurada; sin internet; doble toque.
+- **Compras y anuncios:** `Tienda.java` y `Tienda.swift`. Precio de USD 4,99 y DLC de computador con y sin `dlc/moda-tech.json`. Compra pendiente, cancelada, reembolsada y restaurada; sin internet; doble toque.
 - **Archivos:** qué sobra, qué falta, qué pesa de más, qué está sin documentar. ¿Otra persona podría continuar el proyecto mañana?
 
 ### C. Rendimiento y optimización
@@ -73,7 +85,7 @@ Valora como lo harían un director de arte, una diseñadora de juegos y un ingen
 ### F. Tiendas, derechos y negocio
 - Reglas **actuales** de Google Play, App Store y Steam, leídas hoy y con enlace: privacidad, datos, anuncios, edad y casino simulado. ¿Qué lo haría rechazar?
 - Derechos: tipografías, música, imágenes, y nombres o marcas reales dentro del juego. Señala cada nombre que pueda traer un reclamo.
-- Mercado: 8 a 12 juegos parecidos con sus precios, reseñas y descargas **con fuente**. ¿Qué tiene este que no tengan ellos, y al revés?
+- Mercado: 8 a 12 juegos parecidos, incluidos los de moda y de aparatos, con sus precios, reseñas y descargas **con fuente**. ¿Qué tiene este que no tengan ellos, y al revés?
 
 ## Qué entregar, en `industry-art/auditoria/`
 
@@ -136,3 +148,7 @@ Escríbela al final, cuando ya sepas todo. Con calma y sin fórmulas motivaciona
 ## Antes de entregar
 
 Relee tu trabajo como si quisieras desmentirlo. Repite los 5 hallazgos más graves desde cero. Quita lo que no puedas sostener. Revisa que el resumen diga lo mismo que los detalles y que `COBERTURA.csv` no tenga pendientes sin explicar. Guarda, sube tu rama y termina con un mensaje de 15 líneas como máximo: el veredicto, lo más grave, lo más valioso, qué hacer mañana y qué no pudiste comprobar.
+
+## Después de la auditoría
+
+Si el juego pasa, no se lanza todavía: se hace **una vuelta más de estabilización** aplicando tus notas, y tú, u otra IA, repite solo los hallazgos arreglados. Deja `auditoria/PARA-ESTABILIZAR.md` con la lista ordenada: qué se arregla antes de lanzar, qué puede esperar y qué no vale la pena.

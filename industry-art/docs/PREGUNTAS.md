@@ -17,3 +17,8 @@ Cada una trae lo que se decidió mientras tanto. Todo se puede deshacer.
 | 11 | El repositorio viejo `INDUSTRY-ART` (V16 a V36) también es público y muestra código | No se tocó | El autor lo pone privado |
 | 12 | Enlace del grupo de la comunidad y del formulario de opiniones | Los botones no aparecen hasta que haya enlace | `build/enlaces.json`, campos `comunidad` y `opinion` |
 | 13 | ¿Dominio propio? | La privacidad vive en la dirección de GitHub; cambia si el juego se muda de repositorio | Un dominio, y poner ahí `app-ads.txt` |
+| 14 | ¿Hindi y otros idiomas ahora? | No: son unas 20.000 líneas y en automático salen errores como los que halló la auditoría. Primero se revisan los siete en beta | Un archivo por idioma en `build/idiomas/` y otro en `build/talleres/idiomas/` |
+| 15 | ¿Cuánto cuesta el DLC «Moda & Tech»? | Se propone USD 1,99 en computador; gratis en móvil y web | En cada tienda y en `herramientas/simulacion.py` |
+| 16 | ¿El casino vuelve a la versión Normal? | No: puede subir la edad a 18 años en varias tiendas. Queda en la Completa | `build/seguro/facil_4_0.js` |
+| 17 | ¿Las partidas viejas también cambian de economía? | No, para no dañar lo que ya jugaste | `build/seguro/economia_4_0.js` |
+| 18 | ¿Se publican las descargas de computador en la página? | No todavía: pediste que lo único público fuera el juego. La página dice «pronto» | `build/enlaces.json`, campos `win`, `mac`, `linux` y `apk` |

@@ -1,0 +1,32 @@
+// Todo el proyecto en un solo HTML: documentos, código y el juego adentro. Uso: node recopilar.js <index.html> <salida.html>   (necesita pandoc)
+// Solo entra lo que está en git, así que ninguna llave puede colarse. Aun así, el resultado es privado: trae el código completo.
+const fs = require("fs"), path = require("path"), zlib = require("zlib"), { execFileSync: x } = require("child_process");
+const [ix, sal] = process.argv.slice(2), R = path.join(__dirname, "../.."), gz = (b) => zlib.gzipSync(b, { level: 9 }).toString("base64");
+const E = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const L = x("git", ["-C", R, "ls-files", "-z"], { maxBuffer: 1e8 }).toString().split("\0").filter(Boolean);
+if (L.some((f) => /\.(jks|keystore|p12|pem)$|keystore\.properties$|publicidad\.properties$/.test(f))) throw Error("hay una llave en git");
+const D = L.filter((f) => /^industry-art\/(docs|auditoria)\/.*\.md$|^industry-art\/README\.md$|^(CLAUDE|README)\.md$|^\.claude\/skills\/industry-art\/SKILL\.md$/.test(f));
+const O = ["README", "PLAN", "PLAN-DE-10-FASES", "PROPUESTAS", "PREGUNTAS", "BIBLIA", "HISTORIA", "ARTE", "INVESTIGACION", "NEGOCIO-LANZAMIENTO-COMUNIDAD", "COMUNIDAD-DESDE-CERO", "TEXTOS-LISTOS", "MERCADO_Y_FUTURO", "PATENTES", "DERECHOS_DE_AUTOR", "RECLAMO_DE_DERECHOS", "RELEVO"], pos = (f) => { const i = O.indexOf(path.basename(f, ".md")); return (f.includes("/docs/") ? 0 : 100) + (i < 0 ? 50 : i); };
+D.sort((a, b) => pos(a) - pos(b));
+// Texto propio de hasta 700 KB. Lo que sale del armado ya va dentro del juego
+const C = L.filter((f) => !D.includes(f) && !/^industry-art\/(index\.html|web\/|definitiva-1\.0\/|base\/)|\.(png|jpe?g|webp|woff2?|ttf|otf|zip|aab|apk|ipa|jar|ico|icns)$/.test(f)).map((f) => [f, fs.readFileSync(path.join(R, f))]).filter(([, b]) => b.length < 7e5 && !b.includes(0));
+const fuera = L.filter((f) => !D.includes(f) && !C.some((c) => c[0] == f)), id = (f) => "f" + f.replace(/\W/g, "_");
+const ver = (fs.readFileSync(path.join(R, "industry-art/android/proyecto/app/build.gradle"), "utf8").match(/versionName\s*=?\s*["']([^"']+)/) || [])[1];
+const doc = (f) => x("pandoc", ["-f", "gfm", "-t", "html", path.join(R, f)], { maxBuffer: 1e8 }).toString().replace(/ id="[^"]*"/g, "").replace(/href="(?!https?:)[^"]*"/g, "");
+const datos = JSON.stringify(Object.fromEntries(C.map(([f, b]) => [f, gz(b)])));
+const h = `<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Industry Art ${ver} · Todo el proyecto</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 Georgia,serif;color:#1c1715;background:#f6f0df}main{max-width:900px;margin:auto;padding:24px 18px 80px}h1,h2,h3,b,button,summary,nav{font-family:system-ui,sans-serif}h1{font-size:2rem;line-height:1.1}a{color:#8f1d17}
+table{border-collapse:collapse;display:block;overflow:auto;font-size:.92rem}td,th{border-bottom:1px solid #b9ae95;padding:6px 10px;text-align:left;vertical-align:top}pre{overflow:auto;background:#fffdf6;border:1px solid #b9ae95;padding:12px;font:13px/1.45 ui-monospace,monospace;max-height:75vh}code{font:13px ui-monospace,monospace;overflow-wrap:anywhere}blockquote{border-left:3px solid #8f1d17;margin-left:0;padding-left:14px}
+details{border-bottom:1px solid #b9ae95}summary{cursor:pointer;padding:12px 2px;min-height:44px;font-weight:600;overflow-wrap:anywhere}summary small{font-weight:400;color:#5d524b}button,input{min-height:44px;font:600 1rem system-ui;padding:0 16px;border:2px solid #1c1715;background:#fffdf6;border-radius:4px;max-width:100%}button{cursor:pointer}button.a{background:#8f1d17;color:#fff}input{width:100%;font-weight:400;margin:8px 0}:focus-visible{outline:3px solid #0a5fd8;outline-offset:2px}</style>
+<main><h1>Industry Art ${ver} · Todo el proyecto</h1><p>Documentos, código y el juego, en un solo archivo que abre sin internet. <b>Es privado:</b> trae el código completo. No contiene llaves ni contraseñas. Armado el ${new Date().toISOString().slice(0, 10)}.</p>
+<p><button class="a" id="jugar">Abrir el juego</button> <button id="bajar">Guardar el juego aparte</button></p><p><small>Para conservar tus partidas, guárdalo aparte y ábrelo desde ahí.</small></p>
+<h2>Documentos (${D.length})</h2>${D.map((f) => `<details><summary>${E(path.basename(f, ".md"))} <small>${E(f)}</small></summary>${doc(f)}</details>`).join("\n")}
+<h2>Código (${C.length} archivos)</h2><label>Buscar por nombre o por contenido<input id="q" type="search" placeholder="hyFigura, tienda, .java…"></label><p id="n" aria-live="polite"></p>${C.map(([f, b]) => `<details class="c" data-f="${E(f)}"><summary>${E(f)} <small>${(b.length / 1024).toFixed(1)} KB</small></summary><pre></pre></details>`).join("\n")}
+<h2>Lo que no va aquí</h2><p>${fuera.length} archivos: imágenes, letras, la base 1.6.6, la 1.0 definitiva y lo que produce el armado. Están en el repositorio y en el archivo privado.</p><details><summary>Ver la lista</summary><pre>${E(fuera.join("\n"))}</pre></details></main>
+<script type="application/json" id="cod">${datos}</script><script type="application/octet-stream" id="jue">${gz(fs.readFileSync(ix))}</script>
+<script>const abre=async t=>new Response(new Blob([Uint8Array.from(atob(t),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream("gzip"))).text(),C=JSON.parse(document.getElementById("cod").textContent),$=i=>document.getElementById(i),T={},lee=async f=>T[f]??(T[f]=await abre(C[f]));
+document.querySelectorAll(".c").forEach(d=>d.addEventListener("toggle",async()=>{const p=d.querySelector("pre");if(d.open&&!p.textContent)p.textContent=await lee(d.dataset.f)}));
+const juego=async()=>URL.createObjectURL(new Blob([await abre($("jue").textContent)],{type:"text/html"}));$("jugar").onclick=async()=>{const v=window.open("","_blank");const u=await juego();v?v.location=u:location=u};$("bajar").onclick=async()=>{const a=document.createElement("a");a.href=await juego();a.download="industry-art-${ver}.html";a.click()};
+let z;$("q").oninput=()=>{clearTimeout(z);z=setTimeout(async()=>{const q=$("q").value.toLowerCase();let n=0;for(const d of document.querySelectorAll(".c")){const f=d.dataset.f,s=!q||f.toLowerCase().includes(q)||q.length>2&&(await lee(f)).toLowerCase().includes(q);d.hidden=!s;n+=s}$("n").textContent=q?n+" archivos":""},300)}</script></html>`;
+fs.writeFileSync(sal, h);
+console.log(sal, (h.length / 1e6).toFixed(1) + " MB", D.length + " documentos", C.length + " archivos de código", fuera.length + " fuera");

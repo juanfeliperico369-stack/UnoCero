@@ -1,10 +1,10 @@
-# INDUSTRY ART 1.0 — Biblia del proyecto
+# INDUSTRY ART 4.0 — Biblia del proyecto
 
 Creado por OneZero · Infinite Tree.
 
 Este documento describe qué es el juego, cómo funciona y con qué reglas se diseña. Es la referencia para decidir si algo nuevo encaja. Cómo trabajar con el código está en `RELEVO.md`, y los cambios de cada versión, en el `README.md` de `industry-art/`.
 
-> **Versión de referencia:** la 1.0 definitiva, en `industry-art/index.html` de la rama `ccr-01f9f92a-e2haoe` del repositorio `UnoCero`. Esta biblia nació en otra sesión, sobre una rama alterna (`claude/industry-art-v40-final-mrx6ve`) que se publicó por error. Se corrigió para la 1.0 definitiva. Lo que solo existe en la rama alterna está marcado, y lo propio de la 1.0 definitiva está en la sección 12.
+> **Versión de referencia:** la 4.0.0, en `industry-art/index.html`. Las secciones 1 a 12 describen el juego base, que sigue adentro; la 13 y la 14, lo que se sumó encima. Si se contradicen, manda la de número más alto.
 
 ---
 
@@ -31,7 +31,7 @@ Este documento describe qué es el juego, cómo funciona y con qué reglas se di
 3. **Cada decisión pesa y se explica.** Tipos de obra, géneros, clasificación, especies, públicos y equipo cambian costo, crítica, público, semanas y ventas. Cada opción tiene su ayuda «i».
 4. **La obra tiene vida propia.** Franquicia, canon, cronología interna, biblioteca de personajes, documento por etapa y vida comercial después del estreno.
 5. **Un mundo que sigue sin ti.** Los rivales estrenan, compran, venden y archivan. Los talentos envejecen, se retiran y tienen carrera propia. Cualquier obra rival se puede abrir con ficha completa.
-6. **En el bolsillo y sin conexión.** Diseñado para teléfono, en cuatro idiomas, sin servidores, sin cuentas, sin anuncios.
+6. **En el bolsillo y sin conexión.** Diseñado para teléfono, en once idiomas (siete en beta), sin servidores y sin cuentas. La Normal muestra un anuncio por nivel; la Completa, ninguno.
 
 ---
 
@@ -172,7 +172,7 @@ Panel en la ficha de cada obra propia con lo que la industria real hace antes y 
 - **Tono:** elegante, cálido y con humor ligero. Celebra el oficio y no se burla de ningún medio. Las noticias, cartas de fans y crónicas cuentan lo que pasa con nombres propios.
 - **Contenido adulto siempre sugerido.** La clasificación limita lo que una obra muestra y el juego exige mayoría de edad a los personajes de obras con sexo explícito.
 - **Futuro especulativo optimista:** la tecnología abre escenarios (colonias, estaciones espaciales) sin dejar de ser una industria con costos y públicos.
-- **Arte visual:** logo con un ensō pintado de un trazo (el arte) y un triángulo exacto en el centro (la industria). Retratos generados, portadas diseñadas por el jugador y la oficina en píxeles.
+- **Arte visual:** logo «IA» con un destello sobre una claqueta: el arte y la industria en dos letras. Retratos generados, portadas diseñadas por el jugador y la oficina en píxeles.
 - **Música de fondo:** cuatro piezas tranquilas generadas por el propio juego (Salón, Vals de gala, Nocturno, Horizonte).
 
 ---
@@ -181,9 +181,9 @@ Panel en la ficha de cada obra propia con lo que la industria real hace antes y 
 
 1. **Primero el teléfono.** Se diseña y prueba a 420 px de ancho. Barra superior con caja, fecha y ritmo; barra inferior con seis pestañas (Estudio, Obras, Talento, Mundo, Negocio, Salón) y sub-pestañas. Las ventanas son hojas que suben desde abajo. Respeta las zonas seguras y el tamaño de letra del sistema.
 2. **Nada se encima ni se corta.** Filas que bajan sus botones si no caben, listas con «Ver N más» en lugar de cajas con desplazamiento propio.
-3. **Cuatro idiomas:** español (base), inglés, francés y portugués, con días, meses y fechas propios. Los nombres inventados no se traducen. Toda traducción debe ser estable: traducir dos veces da lo mismo que una.
-4. **Sin conexión, un solo archivo.** `industry-art/index.html` trae código, fuentes, sonido e imágenes. El juego no se conecta a ningún servidor. En la web, un service worker lo guarda para jugar sin internet. Las partidas se guardan en el dispositivo y se exportan como `.iasave`.
-5. **Apps propias:** el mismo HTML dentro de un WebView en Android (`com.onezero.industryart`) y de un WKWebView en iPhone y iPad, sin anuncios, sin compras y sin rastreadores. Exportar partidas, imágenes o PDF abre el menú de compartir del sistema.
+3. **Once idiomas:** español (base), inglés, francés y portugués escritos a mano; alemán, italiano, ruso, chino, japonés, coreano y turco en beta. Los cuatro primeros, con días, meses y fechas propios. Los nombres inventados no se traducen. Toda traducción debe ser estable: traducir dos veces da lo mismo que una.
+4. **Sin conexión, un solo archivo.** `industry-art/index.html` trae código, fuentes, sonido e imágenes. El juego no necesita conexión. En las apps Normales, los anuncios y las compras sí usan la red de la tienda; la web y la Completa no se conectan a nada. En la web, un service worker lo guarda para jugar sin internet. Las partidas se guardan en el dispositivo y se exportan como `.iasave`.
+5. **Apps propias:** el mismo HTML dentro de un WebView en Android (`com.onezero.industryart`) y de un WKWebView en iPhone y iPad. La Normal trae anuncios de AdMob y compras de la tienda; la Completa no trae ninguno de los dos. Exportar partidas, imágenes o PDF abre el menú de compartir del sistema.
 6. **Todo se explica:** ayuda «i» en cada opción, con un dato curioso real; predicción antes de estrenar; avisos breves que se cierran al tocarlos.
 7. **Accesible y a gusto:** temas Revista (predeterminado), Minimalista, Época, Papel, Alto contraste y temas especiales, con modo claro u oscuro; modo para daltonismo, tamaño de texto, animaciones y sonido.
 8. **Selectores con buscador** que ignoran tildes, en orden alfabético y agrupados.
@@ -389,3 +389,42 @@ El pedido del autor: que nada parezca hecho por una IA, detallando y sin rehacer
 - **El diario de hoy:** un dato real y un sello por día. Son 14 y los que faltan no se pierden: premia volver, no castiga faltar.
 - **Tu opinión:** arma un texto que el jugador comparte a mano. El juego no envía nada solo.
 - **Dónde está:** `build/pantalla/`, `build/ruta/diario_3_2.js`, `MainActivity.java`. Pruebas: `build/pruebas/pantallas.js` y `aplicacion.js`.
+
+## 14. Lo propio de la 4.0: «El hilo y la chispa»
+
+### 14.1 La idea
+Al fondo del cuarto prestado hay otra puerta. Ahí viven **Hebra**, un hilo que recuerda todas las manos que lo tocaron, y **Chispa**, una luz que solo sabe preguntar «¿y si…?». El Blanco no borra cosas: borra los nombres de quienes las hicieron. El vestido queda en el museo; la costurera, no. Cada encargo es una oportunidad de anotar un nombre.
+
+**La pregunta del modo:** ¿quién hizo lo que llevas puesto y lo que tienes en la mano?
+
+### 14.2 Un encargo, en cinco pasos
+
+| Paso | Moda | Tecnología |
+|---|---|---|
+| Escuchar | El cliente dice dos o tres deseos y esconde otro. Alcanza el tiempo para una pregunta de tres | Igual |
+| Diseñar | 39 piezas, vuelo, largo, ajuste y un patrón propio de 12 × 12 | 40 piezas |
+| Cortar o conectar | Acomodar moldes gastando poca tela | Girar cables hasta que la energía llegue a todo |
+| Hacer | Tus manos, taller del barrio, máquina propia o fábrica lejana. Se decide si la etiqueta lleva nombres | Igual |
+| Mostrar | Pasarela con poses y foto | Tres pruebas (tumbarlo de la mesa, dejarlo prendido toda la noche, dárselo a alguien sin explicar) y una presentación donde exagerar tiene costo |
+
+El corte y la conexión se pueden dejar al taller: queda bien, pero no tan bien como a mano.
+
+### 14.3 Historia, mundo libre y sin fin
+- **24 encargos** de 1726 a 2300, con un hecho real y un dilema sin respuesta perfecta.
+- **Cuatro finales** según dos medidas que el juego no muestra: cuánto cuidaste a la gente y cuánto cuidaste el oficio.
+- **Encargos sin fin:** se elige la época y llega alguien nuevo. Algunos clientes vuelven y recuerdan lo que les hiciste.
+- **Dibujar por gusto:** sin cliente, sin reloj y con todas las piezas.
+- **Like Book:** los personajes de tus libros entran a pedir algo.
+
+### 14.4 Reglas
+1. Su azar y su dinero son aparte: el taller nunca daña la partida del estudio (`ia40.taller`).
+2. La deuda tiene fondo: se empeña una pieza o se cierra una temporada. Nadie pierde el taller.
+3. Cada pieza tiene años de vida. No hay poliéster en 1800.
+4. Los temas duros (Triangle, Rana Plaza) se cuentan con respeto, sin imágenes de la tragedia y desde quien trabajaba ahí.
+5. Las 12 piezas de la mesa de trabajo se ganan en La Ruta, y no dan ventaja.
+
+### 14.5 Lo demás de la 4.0
+- **Modo fácil:** una obra nueva en tres decisiones. Es el modo de quien ha estrenado menos de ocho obras; se cambia cuando se quiera.
+- **Dinero por época:** el cine cuesta lo de su década, en partidas nuevas. Ser muy grande cuesta mantenimiento.
+- **Casino:** solo en la Completa.
+- **Dónde está:** `build/talleres/`, `build/seguro/` y `build/idiomas/arreglos.txt`.

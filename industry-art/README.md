@@ -1,11 +1,11 @@
-# Industry Art · 3.2
+# Industry Art · 4.0
 
 Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y sin librerías. La base es la 1.0 definitiva del autor (`definitiva-1.0/`).
 
 | | Normal | De Pago (Completo) |
 |---|---|---|
-| Precio | Gratis: un anuncio por nivel y compras opcionales | USD 3, sin anuncios y con todo abierto |
-| Dónde | Google Play, App Store y página oficial | Steam, Epic, Microsoft y Amazon; dentro de la Normal, como compra |
+| Precio | Gratis: un anuncio por nivel y compras opcionales | USD 4,99, sin anuncios y con todo abierto |
+| Dónde | Google Play, App Store y página oficial | Steam, Epic, GOG y Microsoft; dentro de la Normal, como compra |
 | App | `com.onezero.industryart` | `com.onezero.industryart.completo` |
 | Armar | `build/armar.sh` (arma las dos) | `build/armar.sh` |
 
@@ -15,7 +15,11 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 - **Página oficial:** `herramientas/pagina.js`. **Libro de la historia:** `herramientas/libro.js`. **Simulación:** `herramientas/simulacion.py`.
 - **Documentos:** `docs/README.md`. Las versiones anteriores están en el archivo privado del autor y en la historia de esta rama.
 
+- **Todo en un solo HTML:** `node herramientas/recopilar.js index.html <salida.html>`.
+
 ## Historial
+
+**4.0.0 (28‑dic‑2026) «El hilo y la chispa»:** talleres de moda y de aparatos (24 encargos con un hecho real, cuatro finales, encargos sin fin y Like Book), modo fácil de tres decisiones, cine con costos de su década, partidas largas más livianas, idiomas corregidos y los hallazgos de la auditoría. Precio USD 4,99. APK `versionCode 46`.
 
 **3.2.2 (26‑dic‑2026):** arreglado un error que impedía guardar las compras restauradas y retirar un reembolso (`build/pruebas/compras.js`). La política de privacidad dice lo correcto en iPhone, «Tu opinión» abre el menú de compartir y la app gira. El armado y las pruebas corren con un comando (`build/armar.sh`, `build/comprobar.sh`). El juego se abrió y se jugó en Windows, Mac, Linux y el simulador de iPhone (`.github/workflows/`). APK `versionCode 45`.
 

@@ -6,6 +6,14 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 
 | Fecha | Pedido | Qué se hace | Estado |
 |---|---|---|---|
+| 28‑dic | Dos modos nuevos, moda y tecnología, con taller, historia, mundo libre y contenido sin fin | 4.0.0 «El hilo y la chispa»: `build/talleres/` (BIBLIA 14) | Completado. No completado: probarlo con personas |
+| 28‑dic | DLC en las tiendas pagas y actualización gratis en apps y web | El computador abre los talleres si está el archivo del DLC; móvil y web los traen siempre | Completado. No completado: crear el DLC en cada tienda (autor) |
+| 28‑dic | Juego completo por unos 5 dólares | USD 4,99 en juego, apps, documentos y simulación | Completado en código. No completado: poner el precio en las tiendas (autor) |
+| 28‑dic | Plan de 10 fases que cambia | `PLAN-DE-10-FASES.md` | En proceso: fases 1 a 7 cerradas |
+| 28‑dic | Usar lo que dejó la auditoría | `../auditoria/RESPUESTA-4.0.md`: 31 hallazgos con su estado | En proceso: 4 parciales y 2 del autor |
+| 28‑dic | Más idiomas, con el hindi | Siete en beta corregidos y talleres traducidos | No completado el hindi (`PREGUNTAS.md` 14) |
+| 28‑dic | GOG y Amazon Games | GOG entra al plan y a la página. Para Amazon en computador no se halló una vía pública | En proceso |
+| 28‑dic | Todo el proyecto en un solo HTML, documento de arte y de investigación | `herramientas/recopilar.js`, `ARTE.md`, `INVESTIGACION.md`, `PROPUESTAS.md` | Completado |
 | 17‑dic | Oficina central con ambones, cuatro puertas a los departamentos, edificio, personalización | Motor de oficina, cuartos isométricos, edificio, Personalizar | Completado |
 | 19‑dic | Oficina con perspectiva tipo mazmorra en píxeles (referencia: un roguelike de acción y un simulador de estudio), híbrida y original; los cuartos quedan fuera de la oficina | Bastión: cámara cercana, muros gruesos, contorno, sombras, gente en racha con llamas y +puntos | Completado (1.0.1) |
 | 17‑dic | Seguridad sin fugas | CSP en el HTML, app Android endurecida, llaves fuera del repositorio | Completado (1.0.1) |
@@ -45,9 +53,4 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 
 ## Fases
 
-1. **Estabilizar (1.0.1)** — Completado: una sola línea de trabajo (`claude/eager-cerf-k4d4w0`, desde `ccr-01f9f92a-e2haoe`), armado con `build/pulido_1_0.py`, dos ediciones con su APK/AAB en `dist/`.
-2. **Industrias vivas** — Completado lo base (vida comercial 1.0.2 y servicio en vivo 1.0.3). Siguiente: regalías por reproducción visibles por obra y acceso anticipado con comunidad que vota, sin duplicar lo del motor: videojuegos (desarrollo por hitos, acceso anticipado, parches y contenido descargable, plataformas y tiendas, comunidad y streamers), música (sencillos, streaming por reproducciones, listas, giras, catálogo y regalías), y luego cine, series, teatro y libros; traer la vida comercial de la rama alterna.
-3. **Oficina y edificio** — En proceso: mando y teclado Completado (1.0.4, `build/oficina/ofi_mando.js`); faltan pisos del edificio que se recorren y más decoración por época.
-4. **La 3.0 a la 3.2.2** — Completado en código: La Ruta, tienda, diseño vivo, cinemáticas, música, idiomas, Android, computador y el oficio de la 3.1.
-5. **Probar con personas** — No completado: tres teléfonos reales, 25 probadores inscritos para que terminen 12 y corrección de idiomas.
-6. **Publicar** — No completado: por fases, según `NEGOCIO-LANZAMIENTO-COMUNIDAD.md`.
+El plan vigente es [`PLAN-DE-10-FASES.md`](PLAN-DE-10-FASES.md). Las fases anteriores (1.0.1 a 3.2.2) terminaron en código; lo que pedía personas y cuentas pasó al plan nuevo.

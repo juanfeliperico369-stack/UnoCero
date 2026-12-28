@@ -45,6 +45,7 @@ La ley de propiedad industrial también excluye los programas de computación y 
 | Fichas completas de obras rivales y documento según la etapa (mecanismos 1 y 2) | 31 de octubre de 2026 |
 | Modelo de inflación (mecanismo 4) | 27 de octubre de 2026 (ya venía en el motor base) |
 | Oficina en píxeles y vida comercial | 16 de diciembre de 2026 |
+| Talleres de moda y aparatos | 28 de diciembre de 2026 |
 
 - Si el repositorio es público desde su creación, el plazo de gracia andino y estadounidense de los mecanismos 1 a 4 vence hacia **finales de octubre de 2027**. Confirma desde qué día es público el repositorio y si alguna versión anterior del juego (la V40 o la app 1.0 previa) se publicó o se compartió antes: la fecha que cuenta es la primera divulgación.
 - Además, `industry-art/index.html` es legible por cualquiera que lo abra: distribuir el juego ya divulga el código.
@@ -102,6 +103,7 @@ La ley de propiedad industrial también excluye los programas de computación y 
 ### 3.5 Otros elementos revisados
 
 - **Oficina en píxeles:** salas isométricas dibujadas por código, sin imágenes, con objetos de cada época, caminos entre muebles y estaciones que abren pantallas. Arte previo muy alto en juegos de gestión con oficinas y edificios por pisos. Patentabilidad baja como invención. Si se quiere proteger la **apariencia**, existe el registro de diseño de interfaces gráficas en la Unión Europea y la patente de diseño en Estados Unidos, ambos con un plazo de gracia de 12 meses para la divulgación del propio diseñador (verifica las condiciones y si la oficina colombiana acepta interfaces como diseño industrial).
+- **Talleres de la 4.0 (28‑dic‑2026):** acomodar moldes en la tela gastando poco es un problema clásico de corte con décadas de métodos publicados; girar piezas hasta cerrar un circuito también es un juego conocido. No hay nada que patentar. Lo propio son los textos, los dibujos y el código, y eso ya lo cubre el derecho de autor.
 - **Vida comercial, embudo de verosimilitud, clasificación por contenido, crossovers y demás sistemas del juego:** son reglas de juego. Excluidos. Se protegen sus textos y su código con derecho de autor.
 
 ---
