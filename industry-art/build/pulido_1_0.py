@@ -212,6 +212,7 @@ aplicarCfg();
 idiomaIni();
 if (!/[?&]bot=/.test(location.search)) mn();''', 1, 'temas')
 
+h = rep(h, 'const frList = () =>', 'let frList = () =>', 1, 'franquicias: lista')
 # ------------------------------------------------------------------ bloque nuevo al final del script del juego
 a = h.index('<script id="juego">')
 b = h.index('</script>', a)
@@ -235,7 +236,7 @@ sys.path.insert(0, os.path.join(AQUI, 'idiomas'))
 ENP = [l.split('\t') for l in lee(AQUI, 'idiomas', 'ingles_4_0.txt').strip().split('\n')]
 assert all(len(x) == 2 for x in ENP)
 INGLES = lee(AQUI, 'idiomas', 'ingles_4_0.js').replace('/*ENP*/', json.dumps(ENP, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), 1)
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + lee(AQUI, 'seguro', 'economia_4_0.js') + '\n' + armar_talleres.js() + '\n' + INGLES + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + lee(AQUI, 'seguro', 'economia_4_0.js') + '\n' + lee(AQUI, 'seguro', 'facil_4_0.js') + '\n' + lee(AQUI, 'seguro', 'ligereza_4_0.js') + '\n' + armar_talleres.js() + '\n' + INGLES + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -475,6 +476,24 @@ for viejo, nuevo in [('toca: d\\u00F3lares de hoy', 'ver en d\\u00F3lares de hoy
     print('rótulo:', viejo, h.count(viejo))
     h = h.replace(viejo, nuevo)
 
+# Casino simulado: solo en la edición Completa; en las tiendas de teléfonos sube la edad del juego (H-018)
+h = rep(h, 'const SUBORD = { 4: [0, 1, 2, 3, 7, 4, 8, 9, 10, 11, 12, 5, 6] };', 'const CASOK = window.IA_PLAN == "completo";\nconst SUBORD = { 4: [0, 1, 2, 3, 7, 4, 8, 9, 10, 11, 12, 5, 6].filter((i) => i != 11 || CASOK) };', 1, 'casino: menú')
+h = rep(h, '  ["¡Premio mayor!", "Saca tres iguales en el tragamonedas", () => !!(S.casino && S.casino.jack)],', '  ...(CASOK ? [["¡Premio mayor!", "Saca tres iguales en el tragamonedas", () => !!(S.casino && S.casino.jack)]] : []),', 1, 'casino: logro')
+for viejo, nuevo in [('porque incluye un casino simulado, sin dinero real.', 'por sus temas: deudas, guerras y crisis.'), ('because it includes a simulated casino, with no real money.', 'because of its themes: debt, war and crises.'),
+                     ("car il comprend un casino simulé, sans argent réel.", "à cause de ses thèmes : dettes, guerres et crises."), ('porque inclui um cassino simulado, sem dinheiro real.', 'pelos seus temas: dívidas, guerras e crises.')]:
+    print('edad:', h.count(viejo))
+    h = h.replace(viejo, '" + (CASOK ? ' + json.dumps(viejo, ensure_ascii=False) + ' : ' + json.dumps(nuevo, ensure_ascii=False) + ') + "')
+
+h = rep(h, 'W.tab != null && W.md != "r" && nx', 'W.tab != null && W.md == "d" && nx', 1, 'avanzar solo en detallado')
+h = rep(h, 'const elg = (P) =>', '// Las obras del año pasado, una sola vez por semana (los premios las recorren decenas de veces)\nlet ELGM = { t: -1, n: -1, S: null, L: [] };\nconst elgL = () => {\n  if (ELGM.S !== S || ELGM.t !== S.t || ELGM.n !== S.pj.length) ELGM = { S, t: S.t, n: S.pj.length, L: S.pj.filter((p) => p.st == 1 || p.st == 2 || elg(p)) };\n  return ELGM.L;\n};\nconst elg = (P) =>', 1, 'premios: lista')
+h = rep(h, 'const ps = S.pj.filter(\n        (p) =>\n          (elg(p) ||', 'const ps = elgL().filter(\n        (p) =>\n          (elg(p) ||', 1, 'premios: usa la lista')
+h = rep(h, '''  let p = S.t;
+  S.pj.forEach((P) => {
+    if (P.st >= 3 && !P.rvo && P.id >= 0) p += 8 + Math.max(0, ((P.c || 0) + (P.a || 0)) / 2 - 30) * 0.45;
+  });''', '  const p = S.t + lzPts();', 1, 'puntos una vez')
+h = rep(h, 'typeof frList == "function" ? frList().length : 0', 'typeof lzFr == "function" ? lzFr().length : 0', 1, 'franquicias: cuenta')
+h = rep(h, 'g *= 1 + Math.min(1, frList().length * 0.08);', 'g *= 1 + Math.min(1, lzFr().length * 0.08);', 1, 'franquicias: cuenta 2')
+h = rep(h, 'if (P.st < 3 || P.sold || (P.m != 4 && P.m != 5 && P.st < 4)) return;\n    const L = platDe(P.m, y).slice();', 'if (P.st < 3 || P.sold || (P.m != 4 && P.m != 5 && P.st < 4) || (y - (P.y || y) > 60 && !P.cult)) return;\n    const L = platDe(P.m, y).slice();', 1, 'plataformas: lo muy viejo')
 h = rep(h, 'P.F * P.k * balF(m, y);', 'P.F * P.k * balF(m, y) * (m == 0 && ecoOn() ? ecoCine(y) : 1);', 1, 'cine por época')
 h = rep(h, 'const mcxK = () => (S ? S.esc : 1) + "|"', 'const mcxK = () => (ecoOn() ? "e" : "") + (S ? S.esc : 1) + "|"', 1, 'cine por época: memoria')
 

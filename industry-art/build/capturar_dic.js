@@ -12,7 +12,8 @@ const path = require('path');
   p.on('pageerror', (e) => errs.push(e.message));
   await p.goto('file://' + path.resolve(file));
   await p.waitForLoadState('load');
-  await p.waitForTimeout(2000);
+  await p.waitForFunction(() => { try { return !!DIC_FR && !!document.querySelector('.inicio'); } catch (e) { return false; } }, null, { timeout: 60000 }).catch(() => {});
+  await p.waitForTimeout(1500);
   const r = await p.evaluate(() => [JSON.stringify(DIC_FR), JSON.stringify(DIC_PT)]);
   await b.close();
   if (errs.length) {
