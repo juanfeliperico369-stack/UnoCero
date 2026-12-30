@@ -10,6 +10,7 @@ Creado por OneZero · Infinite Tree.
 | [RECLAMO_DE_DERECHOS.md](RECLAMO_DE_DERECHOS.md) | Qué hacer si alguien copia el juego: evidencia, carta de cese, avisos DMCA (GitHub, Google Play, itch.io, Steam), queja en Google Play y contranotificación, en español e inglés. | El titular. |
 | [PATENTES.md](PATENTES.md) | Análisis honesto de lo que se podría patentar, por qué es difícil, plazos de novedad, estrategia y costos. | El titular. |
 | [MERCADO_Y_FUTURO.md](MERCADO_Y_FUTURO.md) | Estudio de mercado y lanzamiento. | El titular y quien prepare el lanzamiento. |
+| [ENTREGA_DE_APOYO.md](ENTREGA_DE_APOYO.md) | Cierre del asistente de apoyo: qué hizo, qué se verificó y qué no, llaves (sin secretos), pendientes y sus memorias de trabajo. | La IA central del proyecto. |
 
 En la raíz del repositorio:
 - [`README.md`](../README.md): descargas y comandos.
