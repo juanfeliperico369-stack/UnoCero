@@ -1,8 +1,10 @@
-# Documentación de Industry Art 4.0.1
+# Documentación de Industry Art 4.1.0
 
 | Documento | Para qué |
 |---|---|
-| [REPORTE-DE-ACTUALIDAD.md](REPORTE-DE-ACTUALIDAD.md) | En qué va el proyecto hoy |
+| [REPORTE-COMPLETO.md](REPORTE-COMPLETO.md) | Reporte completo del videojuego y en qué va hoy (4.1) |
+| [CONTROLES.md](CONTROLES.md) | Diseño de controles: rueda, teclado, toque, mando, barra y notificaciones |
+| [REPORTE-DE-ACTUALIDAD.md](REPORTE-DE-ACTUALIDAD.md) | En qué iba el 28‑dic (historia) |
 | [PLAN.md](PLAN.md) | Pedidos y fases, con su estado |
 | [PLAN-DE-10-FASES.md](PLAN-DE-10-FASES.md) | El plan vigente, fase por fase |
 | [PROPUESTAS.md](PROPUESTAS.md) | Todas las ideas: hechas, por decidir y descartadas |

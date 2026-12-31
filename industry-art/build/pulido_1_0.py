@@ -63,7 +63,7 @@ def rep(s, old, new, count=1, label=''):
 
 
 # ------------------------------------------------------------------ 1. versión
-h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "4.0.1";', 1, 'version')
+h = rep(h, 'const VERN = "1.6.6";', 'const VERN = "4.1.0";', 1, 'version')
 
 # ------------------------------------------------------------------ 2. franquicias
 h = rep(h, '''const frPs = (f) => S.pj.filter((p) => p.fid == f || (p.xf && p.xf.includes(+f)));
@@ -237,7 +237,7 @@ sys.path.insert(0, os.path.join(AQUI, 'idiomas'))
 ENP = [l.split('\t') for l in lee(AQUI, 'idiomas', 'ingles_4_0.txt').strip().split('\n')]
 assert all(len(x) == 2 for x in ENP)
 INGLES = lee(AQUI, 'idiomas', 'ingles_4_0.js').replace('/*ENP*/', json.dumps(ENP, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'), 1)
-h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + lee(AQUI, 'seguro', 'economia_4_0.js') + '\n' + lee(AQUI, 'seguro', 'facil_4_0.js') + '\n' + lee(AQUI, 'seguro', 'ligereza_4_0.js') + '\n' + armar_talleres.js() + '\n' + INGLES + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
+h = h[:b] + '\n' + oficina + '\n' + bloque + '\n' + armar_ruta.js() + '\n' + lee(AQUI, 'seguro', 'seguro_4_0.js') + '\n' + lee(AQUI, 'seguro', 'economia_4_0.js') + '\n' + lee(AQUI, 'seguro', 'facil_4_0.js') + '\n' + lee(AQUI, 'seguro', 'ligereza_4_0.js') + '\n' + armar_talleres.js() + '\n' + lee(AQUI, 'barra', 'barra_4_1.js') + '\n' + INGLES + '\n' + lee(AQUI, 'idiomas', 'idiomas_3_0.js') + '\n' + h[b:]
 # 14. Seguridad: política de contenido (CSP). Solo código y recursos propios, data: y blob: (Worker del guardado,
 #     service worker y manifiesto de la web). Sin conexiones, marcos, formularios ni scripts externos.
 CSP = ("default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; "
@@ -465,7 +465,8 @@ h = rep(h, '${RF.map((x, i) => `<option value="${i}"${i == PL.rf', '${RF.map((x,
 h = rep(h, 'RG.norte, "", 10, 1850]', 'RG.norte, "", 10, 1950]', 1, 'pop days')
 h = rep(h, 'cargarS(x);\n      autoSv();\n      toast("Partida importada");', 'cargarS(sgPartida(x));\n      autoSv();\n      toast("Partida importada");', 1, 'partida ajena')
 h = rep(h, 'const o = JSON.parse(String(r.result));\n      if (!o || o.tipo', 'const o = sgLimpia(JSON.parse(String(r.result)));\n      if (!o || o.tipo', 1, 'taller ajeno')
-h = rep(h, 'const toast = (t) => {', 'const toast = (t) => {\n  if (typeof sgDi == "function") sgDi(t);', 1, 'aviso con voz')
+h = rep(h, 'const toast = (t) => {', 'const toast = (t) => {\n  if (typeof sgDi == "function") sgDi(t);\n  if (typeof br4Toast == "function") br4Toast(t);', 1, 'aviso con voz')
+h = rep(h, '${q("pz", "", "menu", "Men\\u00FA")}</div>', '${q("br4", "", "barra", tx4("Modo barra (B)", "Bar mode (B)", "Mode barre (B)", "Modo barra (B)"))}${q("pz", "", "menu", "Men\\u00FA")}</div>', 1, 'botón modo barra')
 h = rep(h, 'lim.connect(MUX.master);', 'const tope = c.createWaveShaper(), cv = new Float32Array(2049);\n  // Tope suave: transparente hasta 0,8 y nunca pasa de 0,97 (siete piezas recortaban)\n  for (let i = 0; i < 2049; i++) { const x = (i - 1024) / 512, a = Math.abs(x); cv[i] = Math.sign(x) * (a < 0.8 ? a : 0.8 + 0.17 * Math.tanh((a - 0.8) / 0.17)); }\n  tope.curve = cv;\n  const mitad = c.createGain();\n  mitad.gain.value = 0.5;\n  lim.connect(mitad);\n  mitad.connect(tope);\n  tope.connect(MUX.master);', 1, 'tope de la música')
 h = rep(h, 'OXS.raf = requestAnimationFrame(oxLoop);\n  const dt', 'OXS.raf = requestAnimationFrame(oxLoop);\n  // Si nadie toca nada, la oficina baja a 15 cuadros por segundo: menos batería y menos calor\n  if (performance.now() - OXQ > 6000 && (OXQN = (OXQN + 1) % 4)) return;\n  const dt', 1, 'oficina en reposo')
 h = rep(h, 'function oxLoop(t) {', 'let OXQ = 0, OXQN = 0;\n["pointerdown", "pointermove", "keydown", "wheel"].forEach((e) => addEventListener(e, () => (OXQ = performance.now()), { passive: true, capture: true }));\nfunction oxLoop(t) {', 1, 'oficina toque')
@@ -523,7 +524,7 @@ if WEB:
     }
     open(os.path.join(WEB, 'manifest.webmanifest'), 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=2) + '\n')
     huella = hashlib.sha256(h.encode('utf-8')).hexdigest()[:10]
-    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'4.0.1-{huella}')
+    sw = open(os.path.join(AQUI, 'sw.js'), encoding='utf-8').read().replace('__CACHE__', f'4.1.0-{huella}')
     open(os.path.join(WEB, 'sw.js'), 'w', encoding='utf-8').write(sw)
     print('carpeta web:', WEB, sorted(os.listdir(WEB)))
 shutil.rmtree(ICON, ignore_errors=True)

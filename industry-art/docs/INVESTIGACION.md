@@ -52,3 +52,16 @@ La auditoría vio que el cine de 1925 costaba como el de hoy. Se puso una curva 
 ## 5. Sin confirmar
 
 Estos datos son conocidos y de bajo riesgo, pero no se volvieron a buscar en esta ronda: vestidos de seda de paracaídas, reparto de cremalleras en la guerra, absorción de la lana, bolsillos, denim, micelio, QWERTY, baquelita, aluminio y celda solar de 1954. Donde la tabla no trae enlace, la fuente se nombra de memoria de la consulta y conviene abrirla antes de citarla en público.
+
+## 6. Referencias jugadas (4.1, 31‑dic‑2026)
+
+El autor pidió ver cómo se juegan de verdad las referencias, no los tráileres. **Límite honesto:** esta IA no puede ver video. Se leyeron las fichas de las tiendas, cuyas capturas son del juego, y reseñas de gente que las jugó.
+
+| Juego | Cómo se juega de verdad | Qué se adaptó, sin copiar |
+|---|---|---|
+| TBH: Task Bar Hero (Steam, mayo de 2026) | Un juego de rol que se juega solo sobre la barra de tareas de Windows: el héroe pelea y recoge botín sin clics. 76 % positivo de 15.456 reseñas en inglés, pero las recientes son «mixtas»: bots inflaron el mercado de objetos y hubo caídas ([Steam](https://store.steampowered.com/app/3678970/TBH_Task_Bar_Hero/), [PCGH](https://www.pcgameshardware.de/Indie-Games-Thema-239276/News/Task-Bar-Hero-wird-zum-Steam-Erfolg-1544258/)) | El modo barra. Aquí no hay mercado ni servidor, así que no hay bots. Además los chispazos piden un toque de vez en cuando, para que no sea solo mirar |
+| Rusty's Retirement (2024) | Una granja que vive en la franja de abajo de la pantalla mientras trabajas; más de 100.000 copias. Las críticas: es repetitiva y gasta muchos recursos ([Wikipedia](https://en.wikipedia.org/wiki/Rusty%27s_Retirement), [GameGrin](https://www.gamegrin.com/reviews/rustys-retirement-review)) | Tira baja y siempre encima. Contra la repetición, la tira muestra tus obras reales. Contra el gasto, el dibujo va a 10 cuadros por segundo en un lienzo de 240×72 |
+| Game Dev Story | La gente diminuta que corre por el estudio es lo que más se recuerda. El menú se siente torpe y el final se vuelve fácil ([TouchArcade](https://toucharcade.com/2010/10/12/game-dev-story-review-create-your-own-game-company/), [Pocket Gamer](https://www.pocketgamer.com/game-dev-story/review/)) | El equipo en miniatura de la tira camina, se sienta y teclea con su llamita en los turnos de enfoque. La rueda evita los menús para el tiempo |
+| Soul Knight | Palanca abajo a la izquierda que se mueve donde tocas; tres botones a la derecha; puntería automática; la carga de la habilidad se ve en el botón ([AppAdvice](https://appadvice.com/review/soul-knight)) | Ya estaba en la oficina (palanca donde pones el dedo). Ahora la zona de toque del chispazo es generosa, como esa puntería automática, y el turno de enfoque se ve en el botón con su cuenta regresiva |
+
+**Lo que no se hizo:** tomar capturas de videos de YouTube. Para hacerlo, el autor puede pasar enlaces y momentos (minuto y segundo) y se describen con fotos tomadas por él.

@@ -1,10 +1,10 @@
 # Industry Art · Relevo
 
-Para quien siga, persona o IA. Al 28 de diciembre de 2026, versión 4.0.1. La historia de los relevos anteriores está en el historial de este archivo.
+Para quien siga, persona o IA. Al 31 de diciembre de 2026, versión 4.1.0 «Barra». La historia de los relevos anteriores está en el historial de este archivo.
 
 ## 1. Prompt maestro de relevo
 
-> Asume **Industry Art 4.0.1** en `juanfeliperico369-stack/UnoCero`, rama `claude/eager-cerf-k4d4w0` (o el repositorio privado, si ya existe). Lee completos, en este orden: `CLAUDE.md`, `industry-art/docs/PLAN.md`, `PLAN-DE-10-FASES.md`, `RELEVO.md`, `PREGUNTAS.md`, `BIBLIA.md` (la sección 14 es lo último) y `ARTE.md`.
+> Asume **Industry Art 4.1.0** en `juanfeliperico369-stack/UnoCero`, rama `ccr-01f9f92a-e2haoe` (la 4.0.1 sigue en `claude/eager-cerf-k4d4w0`, ya contenida) (o el repositorio privado, si ya existe). Lee completos, en este orden: `CLAUDE.md`, `industry-art/docs/PLAN.md`, `PLAN-DE-10-FASES.md`, `RELEVO.md`, `PREGUNTAS.md`, `BIBLIA.md` (la sección 15 es lo último), `ARTE.md`, `CONTROLES.md` y `REPORTE-COMPLETO.md`.
 >
 > El objetivo es un juego terminado y con voz propia: creativo, profundo y, sobre todo, divertido, sin copiar a nadie. Trabaja el código a fondo, rápido y con precisión. Verifica con sintaxis y con la conexión entre archivos; las pruebas largas se corren una sola vez, al final. Habla poco y claro, en español de Colombia; al autor le gusta saber lo que se conoce comúnmente y lo poco conocido.
 >
@@ -30,6 +30,7 @@ build/comprobar.sh /tmp/pru    # todas las pruebas, en paralelo (unos 3 min)
 
 | Ruta | Qué es |
 |---|---|
+| `build/barra/` | 4.1: modo barra, chispazos, turnos de enfoque, rueda de mando, hoja de controles y avisos en segundo plano. El puente nativo: `escritorio/preload.js` y `android/…/Aviso.java` |
 | `build/talleres/` | Moda y aparatos: datos, dibujos, motor, historia y siete idiomas |
 | `build/seguro/` | Economía por época, modo fácil, partidas largas y limpieza de lo que entra |
 | `build/ruta/` | La Ruta, viñetas, diseño vivo, cinemáticas y El diario de hoy |
@@ -39,13 +40,13 @@ build/comprobar.sh /tmp/pru    # todas las pruebas, en paralelo (unos 3 min)
 | `android/proyecto/`, `ios/`, `escritorio/` | Apps |
 | `herramientas/` | Libro, página, kit, privacidad, simulación, Word y recopilación en un solo HTML |
 
-**Guardados aparte de la partida:** `ia30.ruta`, `ia30.museo`, `ia30.intro` e `ia40.taller`. Las partidas de la 1.0 en adelante abren.
+**Guardados aparte de la partida:** `ia30.ruta`, `ia30.museo`, `ia30.intro`, `ia40.taller` e `ia41.barra`. Las partidas de la 1.0 en adelante abren.
 
 ## 4. Paquetes
 
 | Paquete | Cómo |
 |---|---|
-| Android | `android/paquetes.sh <html> <html completo> <carpeta de llaves> <salida>`. Copia el código del repositorio antes de compilar y comprueba que quedó adentro; no armes desde una copia vieja (así falló la 4.0.0). Necesita `keystore.properties`, que **solo tiene el autor**. `versionCode` actual: 47; el siguiente, 48 o más |
+| Android | `android/paquetes.sh <html> <html completo> <carpeta de llaves> <salida>`. Copia el código del repositorio antes de compilar y comprueba que quedó adentro; no armes desde una copia vieja (así falló la 4.0.0). Necesita `keystore.properties`, que **solo tiene el autor**. `versionCode` actual: 48 (4.1.0, sin compilar aún); el siguiente, 49 o más |
 | Computador | `escritorio/armar.py`. La Completa busca `dlc/moda-tech.json`; sin él abre con los talleres cerrados. El mismo guion saca el ZIP del DLC |
 | iPhone | GitHub Actions compila y prueba en un simulador (`.github/workflows/ios.yml`) y deja la `.ipa` sin firmar |
 | Web | Copiar `web/` a la rama `gh-pages` y comprobar que el archivo publicado es idéntico |
@@ -55,6 +56,7 @@ build/comprobar.sh /tmp/pru    # todas las pruebas, en paralelo (unos 3 min)
 ## 5. Lo que no está probado
 
 - Teléfonos reales, compras reales y anuncios reales.
+- Las notificaciones con botones (Android) y los botones de la miniatura de Windows (4.1).
 - Los siete idiomas en beta, por alguien que los hable.
 - Una partida seguida de 1700 a 2300.
 - La música, oída completa por una persona.

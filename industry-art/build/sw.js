@@ -44,3 +44,19 @@ self.addEventListener("fetch", (e) => {
     })(),
   );
 });
+
+// 4.1 · El estudio en la barra de notificaciones: los botones del aviso llegan a la pestaña abierta (o la abren)
+self.addEventListener("notificationclick", (e) => {
+  const a = /^[a-z]{2,8}$/.test(e.action || "") ? e.action : "abrir";
+  e.notification.close();
+  e.waitUntil(
+    (async () => {
+      const vs = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+      const v = vs.find((x) => x.url.startsWith(self.registration.scope));
+      if (v) {
+        v.postMessage({ iaBarra: a });
+        if (a == "abrir" && v.focus) return v.focus().catch(() => {});
+      } else if (self.clients.openWindow) return self.clients.openWindow("./?aviso=" + a);
+    })(),
+  );
+});

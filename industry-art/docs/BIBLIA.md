@@ -4,7 +4,7 @@ Creado por OneZero · Infinite Tree.
 
 Este documento describe qué es el juego, cómo funciona y con qué reglas se diseña. Es la referencia para decidir si algo nuevo encaja. Cómo trabajar con el código está en `RELEVO.md`, y los cambios de cada versión, en el `README.md` de `industry-art/`.
 
-> **Versión de referencia:** la 4.0.1, en `industry-art/index.html`. Las secciones 1 a 12 describen el juego base, que sigue adentro; la 13 y la 14, lo que se sumó encima. Si se contradicen, manda la de número más alto.
+> **Versión de referencia:** la 4.1.0, en `industry-art/index.html`. Las secciones 1 a 12 describen el juego base, que sigue adentro; la 13 y la 14, lo que se sumó encima. Si se contradicen, manda la de número más alto.
 
 ---
 
@@ -428,3 +428,20 @@ El corte y la conexión se pueden dejar al taller: queda bien, pero no tan bien 
 - **Dinero por época:** el cine cuesta lo de su década, en partidas nuevas. Ser muy grande cuesta mantenimiento.
 - **Casino:** solo en la Completa.
 - **Dónde está:** `build/talleres/`, `build/seguro/` y `build/idiomas/arreglos.txt`.
+
+
+## 15. Lo propio de la 4.1: «Barra»
+
+### 15.1 La idea
+El estudio no se detiene cuando miras para otro lado. La 4.1 deja jugar mientras trabajas: una tira en la barra de tareas, una ventana flotante o una notificación con botones.
+
+### 15.2 Mecánicas
+- **Chispazos:** una estrella dorada sobre alguien del equipo, 14 segundos para atraparla. Da fans y prestigio y a veces adelanta la obra en curso una semana. La racha llega hasta ×5.
+- **Turnos de enfoque:** 25 minutos reales con una semana cada 15 segundos. Para si hay una decisión. Premia con fans, prestigio, una semana menos en cada obra y días seguidos.
+- **Rueda de mando y hoja de controles:** ver `CONTROLES.md`.
+
+### 15.3 Reglas
+1. Nada se compra: los premios son fans y prestigio, que también se ganan jugando.
+2. La partida no cambia de formato; lo propio va en `ia41.barra`.
+3. La tira nunca toma decisiones por el jugador: si hay una, avisa y espera.
+4. Sin servidor: los avisos son locales y los botones solo pasan el tiempo o atrapan chispazos.

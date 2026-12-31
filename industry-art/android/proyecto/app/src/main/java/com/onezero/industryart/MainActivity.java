@@ -68,6 +68,8 @@ public class MainActivity extends ComponentActivity {
     @Override
     protected void onCreate(Bundle estado) {
         super.onCreate(estado);
+        Aviso.viva = this;
+        avisoPendiente = getIntent() != null ? getIntent().getStringExtra("aviso") : null;
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
 
         SharedPreferences prefs = getSharedPreferences("industryart", MODE_PRIVATE);
@@ -137,6 +139,11 @@ public class MainActivity extends ComponentActivity {
             @Override
             public void onPageFinished(WebView vista, String url) {
                 avisarBordes();
+                if (avisoPendiente != null) {
+                    String a = avisoPendiente;
+                    avisoPendiente = null;
+                    vista.postDelayed(() -> accionAviso(a), 2500);
+                }
             }
 
             // Si el sistema cierra el motor web por falta de memoria, el juego se vuelve a abrir en el último guardado
@@ -265,10 +272,26 @@ public class MainActivity extends ComponentActivity {
 
     @Override
     protected void onDestroy() {
+        if (Aviso.viva == this) Aviso.viva = null;
         red.destruir();
         tienda.destruir();
         web.destroy();
         super.onDestroy();
+    }
+
+    // El estudio en segundo plano (4.1): las acciones de la notificación llegan al juego aunque no esté a la vista
+    private String avisoPendiente;
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        String a = intent.getStringExtra("aviso");
+        if (a != null) accionAviso(a);
+    }
+
+    void accionAviso(String a) {
+        if (!a.matches("[a-z]{2,8}")) return;
+        runOnUiThread(() -> web.evaluateJavascript("window.iaBarraAccion && window.iaBarraAccion('" + a + "')", null));
     }
 
     private void abrirFuera(Uri destino) {
@@ -367,6 +390,24 @@ public class MainActivity extends ComponentActivity {
         }
 
         /** Abre el menú de compartir del teléfono con el texto que escribió el jugador. */
+        @JavascriptInterface
+        public void aviso(String titulo, String texto, String acciones, String rotulos) {
+            Aviso.mostrar(MainActivity.this, titulo, texto, acciones.split("\\|"), rotulos.split("\\|"));
+        }
+
+        @JavascriptInterface
+        public void avisoQuitar() {
+            Aviso.quitar(MainActivity.this);
+        }
+
+        @JavascriptInterface
+        public boolean avisoPermiso() {
+            if (Build.VERSION.SDK_INT < 33) return true;
+            if (checkSelfPermission("android.permission.POST_NOTIFICATIONS") == android.content.pm.PackageManager.PERMISSION_GRANTED) return true;
+            runOnUiThread(() -> requestPermissions(new String[] {"android.permission.POST_NOTIFICATIONS"}, 41));
+            return false;
+        }
+
         @JavascriptInterface
         public void compartir(String texto) {
             Intent intent = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, texto);

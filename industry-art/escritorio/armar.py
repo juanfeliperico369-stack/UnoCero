@@ -4,10 +4,10 @@ import glob, json, os, re, shutil, stat, sys, zipfile
 AQ = os.path.dirname(os.path.abspath(__file__))
 zips, html, ico, sal = sys.argv[1:5]
 ed = sys.argv[5] if len(sys.argv) > 5 else ''
-V = '4.0.1'
+V = '4.1.0'
 os.makedirs(sal, exist_ok=True)
 APP = {'package.json': json.dumps({'name': 'industry-art' + ('-completo' if ed else ''), 'productName': 'Industry Art', 'version': V, 'main': 'main.js', 'dlc': bool(ed), 'author': 'Industry Art'}).encode(),
-       'main.js': open(os.path.join(AQ, 'main.js'), 'rb').read(), 'index.html': open(html, 'rb').read(), 'icono.png': open(ico, 'rb').read()}
+       'main.js': open(os.path.join(AQ, 'main.js'), 'rb').read(), 'preload.js': open(os.path.join(AQ, 'preload.js'), 'rb').read(), 'index.html': open(html, 'rb').read(), 'icono.png': open(ico, 'rb').read()}
 # Idiomas del navegador interno que hacen falta; los demás solo pesan
 LOC = re.compile(r'locales/(es|es-419|en-US|fr|pt-BR|de|it|ru|zh-CN|ja|ko|tr)\.pak$')
 for z in sorted(glob.glob(os.path.join(zips, 'electron-v*.zip'))):

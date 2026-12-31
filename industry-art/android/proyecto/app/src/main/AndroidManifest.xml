@@ -4,6 +4,8 @@
     <!-- LAN mode only: rooms on the same Wi-Fi, no servers -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- 4.1: the studio in the notification bar (only if the player turns it on) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:allowBackup="true"
@@ -26,6 +28,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <receiver android:name=".Aviso" android:exported="false" />
     </application>
 
 </manifest>

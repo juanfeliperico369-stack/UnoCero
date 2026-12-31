@@ -1,4 +1,4 @@
-# Industry Art · 4.0
+# Industry Art · 4.1
 
 Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y sin librerías. La base es la 1.0 definitiva del autor (`definitiva-1.0/`).
 
@@ -18,6 +18,8 @@ Simulador de estudio creativo, de 1700 a 2300. Un solo archivo HTML, sin red y s
 - **Todo en un solo HTML:** `node herramientas/recopilar.js index.html <salida.html>`.
 
 ## Historial
+
+**4.1.0 (31‑dic‑2026) «Barra»:** juega mientras trabajas. Modo barra sobre la barra de tareas, con botones en la miniatura del ícono en Windows; ventana flotante en el navegador; estudio en la barra de notificaciones en Android y en la web. Chispazos, turnos de enfoque de 25 minutos, rueda de mando y hoja de controles (`docs/CONTROLES.md`). APK `versionCode 48`.
 
 **4.0.1 (28‑dic‑2026):** guardar ya no interrumpe cada mes en equipos lentos, ser muy grande cuesta más y las obras viejas pesan menos. Corrige los APK de la 4.0.0, que salieron sin los últimos arreglos nativos (enlaces, red local y tamaño de letra): ahora se arman con `android/paquetes.sh`, que lo comprueba. APK `versionCode 47`.
 

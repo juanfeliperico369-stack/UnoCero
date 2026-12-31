@@ -6,6 +6,11 @@ Plan flexible: se vuelve a pulir lo que quede atrás y se suman ideas nuevas. Es
 
 | Fecha | Pedido | Qué se hace | Estado |
 |---|---|---|---|
+| 31‑dic | Jugar desde la barra de tareas del PC (como Task Bar Hero) y, en móviles, en segundo plano desde la barra de notificaciones | 4.1 «Barra»: modo barra sobre la barra de tareas con botones en la miniatura (Windows), ventana flotante en el navegador y estudio en notificaciones en Android y web (`build/barra/`, `escritorio/`, `Aviso.java`) | Completado en código. No completado: probarlo en un teléfono y en Windows reales |
+| 31‑dic | Mecánicas nuevas y divertidas | Chispazos con racha y turnos de enfoque de 25 minutos con días seguidos | Completado |
+| 31‑dic | Diseño de controles más detallado, original e intuitivo | Rueda de mando (Q, clic derecho, mantener «+1 sem», LB) y hoja de controles (?, F1, Select); `CONTROLES.md` | Completado |
+| 31‑dic | Volver a las referencias y ver gameplays reales | Fichas de tienda y reseñas de quienes jugaron (`INVESTIGACION.md` 6). Esta IA no puede ver video: las capturas de YouTube quedan para cuando el autor pase enlaces con minuto | En proceso |
+| 31‑dic | Reporte completo y entregar todo | `REPORTE-COMPLETO.md`, web 4.1.0, HTML y código de las apps | Completado. No completado: APK firmado (la llave es del autor) |
 | 28‑dic | Dos modos nuevos, moda y tecnología, con taller, historia, mundo libre y contenido sin fin | 4.0.0 «El hilo y la chispa»: `build/talleres/` (BIBLIA 14) | Completado. No completado: probarlo con personas |
 | 28‑dic | DLC en las tiendas pagas y actualización gratis en apps y web | El computador abre los talleres si está el archivo del DLC; móvil y web los traen siempre | Completado. No completado: crear el DLC en cada tienda (autor) |
 | 28‑dic | Juego completo por unos 5 dólares | USD 4,99 en juego, apps, documentos y simulación | Completado en código. No completado: poner el precio en las tiendas (autor) |

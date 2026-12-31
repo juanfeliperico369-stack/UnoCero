@@ -2,7 +2,7 @@
 // Con conexión muestra siempre la versión publicada (red primero); sin conexión, o si la red tarda más de
 // 6 segundos, abre la copia guardada. Cada edición (carpeta) usa su propia copia y no toca la de la otra.
 const EDICION = "ia2:" + new URL(self.registration.scope).pathname + ":";
-const CACHE = EDICION + "4.0.1-39444c4df7";
+const CACHE = EDICION + "4.1.0-678d6d85c4";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icono-192.png", "icono-512.png", "icono-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
@@ -41,6 +41,22 @@ self.addEventListener("fetch", (e) => {
       if (!guardado) return red;
       e.waitUntil(red.catch(() => null));
       return Promise.race([red.catch(() => guardado), new Promise((ok) => setTimeout(() => ok(guardado), 6000))]);
+    })(),
+  );
+});
+
+// 4.1 · El estudio en la barra de notificaciones: los botones del aviso llegan a la pestaña abierta (o la abren)
+self.addEventListener("notificationclick", (e) => {
+  const a = /^[a-z]{2,8}$/.test(e.action || "") ? e.action : "abrir";
+  e.notification.close();
+  e.waitUntil(
+    (async () => {
+      const vs = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+      const v = vs.find((x) => x.url.startsWith(self.registration.scope));
+      if (v) {
+        v.postMessage({ iaBarra: a });
+        if (a == "abrir" && v.focus) return v.focus().catch(() => {});
+      } else if (self.clients.openWindow) return self.clients.openWindow("./?aviso=" + a);
     })(),
   );
 });

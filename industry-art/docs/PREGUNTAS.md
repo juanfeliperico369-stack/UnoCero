@@ -22,3 +22,5 @@ Cada una trae lo que se decidió mientras tanto. Todo se puede deshacer.
 | 16 | ¿El casino vuelve a la versión Normal? | No: puede subir la edad a 18 años en varias tiendas. Queda en la Completa | `build/seguro/facil_4_0.js` |
 | 17 | ¿Las partidas viejas también cambian de economía? | No, para no dañar lo que ya jugaste | `build/seguro/economia_4_0.js` |
 | 18 | ¿Se publican las descargas de computador en la página? | No todavía: pediste que lo único público fuera el juego. La página dice «pronto» | `build/enlaces.json`, campos `win`, `mac`, `linux` y `apk` |
+| 19 | ¿Estudio en notificaciones también en iPhone? | No: iOS no deja botones de juego en avisos locales sin servidor, y iPhone está en pausa | `ios/` cuando vuelva |
+| 20 | ¿El turno de enfoque dura 25 minutos para todos? | Sí, por ahora. Si los probadores lo piden, se puede elegir 15, 25 o 50 | `build/barra/barra_4_1.js`, `br4Foco` |

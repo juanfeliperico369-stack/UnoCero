@@ -1,5 +1,5 @@
 // Industry Art para escritorio: una ventana con el juego, sin red y con el guardado en la carpeta del usuario.
-const { app, BrowserWindow, Menu, session, shell, dialog } = require("electron");
+const { app, BrowserWindow, Menu, session, shell, dialog, ipcMain, screen, nativeImage } = require("electron");
 const path = require("path"), fs = require("fs");
 // La edición Completa busca el contenido «Moda y aparatos»: lo pone la tienda (o el zip del DLC) en una de estas carpetas
 const PIDE = !!require("./package.json").dlc;
@@ -27,7 +27,7 @@ app.whenReady().then(() => {
     title: "Industry Art",
     icon: path.join(__dirname, "icono.png"),
     show: false,
-    webPreferences: { nodeIntegration: false, contextIsolation: true, sandbox: true, webviewTag: false, devTools: false },
+    webPreferences: { nodeIntegration: false, contextIsolation: true, sandbox: true, webviewTag: false, devTools: false, preload: path.join(__dirname, "preload.js"), backgroundThrottling: false },
   });
   v.once("ready-to-show", () => v.show());
   // Prueba automática (solo con --prueba=<carpeta>; la usa la integración continua)
@@ -52,6 +52,7 @@ app.whenReady().then(() => {
     dialog.showErrorBox("Industry Art", "El juego se cerró por un error. Tu partida guardada sigue ahí.\nThe game closed because of an error. Your saved game is still there.");
     app.quit();
   });
+  barraPC(v);
   v.loadFile(path.join(__dirname, "index.html"), tieneDlc() ? {} : { query: { dlc: "0" } });
 });
 app.on("window-all-closed", () => app.quit());
@@ -74,4 +75,56 @@ async function prueba(v, d) {
   }
   fs.writeFileSync(path.join(d, "resultado.json"), JSON.stringify(r, null, 1));
   app.exit(r.partida && r.recarga && r.talleres === tieneDlc() && (!r.talleres || r.taller) && !r.errores.length ? 0 : 1);
+}
+
+// Modo barra de tareas (4.1): la ventana se vuelve una tira encima de la barra del sistema, siempre a la vista y sin
+// robar el foco; en Windows, la miniatura del ícono trae botones para jugar sin abrir la ventana (+1 semana, +1 mes,
+// chispazo, barra) y el ícono muestra el avance de la obra en curso.
+const ICO = {"sem": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAh0lEQVR4nO3WMQ6AQAhE0cF4/ytjRUK1wsKEht+aOC/YCGzbFkhVlfXuJ4NgQMIADxkFGKILcgXwkFGAISqQMqAKaQN4yCjAEFEIBeAhowBDnCAvGyAicnpOvcDfOEC6QGTYar9AZhxovEB2uA1wO2yVPkF1HLi8QMewlb5A53g45j/hto33AewHSA3vFu/lAAAAAElFTkSuQmCC", "mes": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAiUlEQVR4nO2WQQpAIQhE9dP9r+xfCSFFTaltfOth5iEtIiqKwiAiEpm3fK8lhgKZElMBLUWK0fxSoC9GSpH8lkCkxLZAlAQkECEBC2ip1+M8EuiLb/NXAidYiXQBZmY3AVt2km+vhhX4Ap7jsID3OCQQMb4tEDVOtHiEkcPK9AIZ40Oy/4RF8Zwf8KdsAzkTF+AAAAAASUVORK5CYII=", "chi": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAjklEQVR4nO2XSw6AMAgFi8fpkTxgj+R16koXTaAtD4OknaWfMDxQY0obkHqdFbn/sBJxEXi6R1KIncDaAu3ctXsQN4G1Bbh5a/bAPQEauQh501EuYg32JPqRGZV5D3xRsAflQv9JQMJlByQkoV7BFvfHUCXAdTnbvVrAki2gFmjnrZk/JGDFFoAJ/2vmzg27mDTpkBS5VwAAAABJRU5ErkJggg==", "bar": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAT0lEQVR4nO2WMQ4AIAgDi/H/X8bJxBgcpcvdBksvHQgSgJk4h8zMtuCIkKTRFfhiVstt94O7ZXsDCCCAgF2gPESdJ9neANjhH0AAAQTAzgIBUhApDmBw3QAAAABJRU5ErkJggg=="};
+function barraPC(v) {
+  let antes = null, est = { p: 0, chispa: false, auto: false, t: "" };
+  const img = (k) => nativeImage.createFromDataURL("data:image/png;base64," + ICO[k]);
+  const manda = (a) => !v.isDestroyed() && v.webContents.send("ia-accion", a);
+  const botones = () => {
+    if (process.platform != "win32" || v.isDestroyed()) return;
+    v.setThumbarButtons([
+      { tooltip: "+1 semana", icon: img("sem"), click: () => manda("sem") },
+      { tooltip: "+1 mes", icon: img("mes"), click: () => manda("mes") },
+      { tooltip: est.chispa ? "¡Atrapa el chispazo!" : "Sin chispazo por ahora", icon: img("chi"), flags: est.chispa ? [] : ["disabled"], click: () => manda("chispa") },
+      { tooltip: antes ? "Volver a la ventana" : "Modo barra de tareas", icon: img("bar"), click: () => manda("barra") },
+    ]);
+  };
+  ipcMain.on("ia-estado", (e, o) => {
+    if (e.sender !== v.webContents) return;
+    const cambia = o.chispa != est.chispa;
+    est = o;
+    v.setProgressBar(o.p > 0 && o.p < 1 ? o.p : -1, { mode: o.auto ? "normal" : "paused" });
+    if (o.t && antes) v.setTitle(o.t);
+    if (cambia) botones();
+    if (o.chispa && antes && !v.isFocused()) v.flashFrame(true);
+  });
+  ipcMain.on("ia-barra", (e, on) => {
+    if (e.sender !== v.webContents) return;
+    if (on && !antes) {
+      antes = { b: v.getBounds(), max: v.isMaximized(), full: v.isFullScreen() };
+      if (antes.full) v.setFullScreen(false);
+      if (antes.max) v.unmaximize();
+      const wa = screen.getDisplayMatching(v.getBounds()).workArea, alto = 132;
+      v.setMinimumSize(320, 90);
+      v.setAlwaysOnTop(true, "floating");
+      v.setBounds({ x: wa.x, y: wa.y + wa.height - alto, width: wa.width, height: alto });
+      v.setFocusable(true);
+    } else if (!on && antes) {
+      v.setAlwaysOnTop(false);
+      v.setMinimumSize(380, 560);
+      v.setBounds(antes.b);
+      if (antes.max) v.maximize();
+      if (antes.full) v.setFullScreen(true);
+      v.setTitle("Industry Art");
+      antes = null;
+    }
+    botones();
+  });
+  v.once("ready-to-show", botones);
+  v.on("focus", () => v.flashFrame(false));
 }
