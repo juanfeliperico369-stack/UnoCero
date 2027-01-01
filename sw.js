@@ -2,7 +2,7 @@
 // Con conexión muestra siempre la versión publicada (red primero); sin conexión, o si la red tarda más de
 // 6 segundos, abre la copia guardada. Cada edición (carpeta) usa su propia copia y no toca la de la otra.
 const EDICION = "ia2:" + new URL(self.registration.scope).pathname + ":";
-const CACHE = EDICION + "4.1.0-678d6d85c4";
+const CACHE = EDICION + "4.1.0-f4597ef968";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icono-192.png", "icono-512.png", "icono-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
