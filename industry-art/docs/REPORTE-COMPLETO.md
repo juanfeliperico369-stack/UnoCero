@@ -52,7 +52,7 @@ Dirige un estudio de arte durante seis siglos, de 1700 a 2300. Cine, series, vid
 | Español, inglés, francés y portugués | Completado. Los textos nuevos de la 4.1 traen los cuatro |
 | Siete idiomas en beta | En proceso (nadie nativo los ha leído) |
 | Web | Publicada en la versión 4.1.0 |
-| Android | Código listo, `versionCode 48`. No completado: compilar y firmar (la llave la tiene solo el autor) |
+| Android | APK y AAB 4.1.0 (`versionCode 48`) compilados y firmados con la llave del 17‑dic (4B:BB…), por decisión del autor. Para Google Play falta firmar con la original (FC:F2…) |
 | Windows, Mac y Linux | Código listo. Se arman con `escritorio/armar.py` o la integración continua |
 | iPhone | En pausa por pedido del autor |
 | Probadores, tiendas y cuentas | No completado (autor) |

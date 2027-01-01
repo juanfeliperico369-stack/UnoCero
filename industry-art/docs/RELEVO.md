@@ -51,7 +51,7 @@ build/comprobar.sh /tmp/pru    # todas las pruebas, en paralelo (unos 3 min)
 | iPhone | GitHub Actions compila y prueba en un simulador (`.github/workflows/ios.yml`) y deja la `.ipa` sin firmar |
 | Web | Copiar `web/` a la rama `gh-pages` y comprobar que el archivo publicado es idéntico |
 
-**Firma de Android:** certificado `FC:F2:B8:2F…`, el original del 3 de noviembre. Compruébalo siempre con `apksigner verify --print-certs`. Otra huella que aparezca en documentos viejos (`4B:BB:E3:83…`) es de una llave que ya no se usa.
+**Firma de Android:** certificado `FC:F2:B8:2F…`, el original del 3 de noviembre. Compruébalo siempre con `apksigner verify --print-certs`. **Excepción del 1‑ene‑2027:** por decisión del autor, los APK y AAB 4.1.0 (`versionCode 48`) se firmaron con la llave del 17‑dic (`4B:BB:E3:83…`), que el autor tiene. No actualizan una app firmada con `FC:F2…`: hay que exportar la partida, desinstalar e instalar. Para Google Play se vuelve a firmar con la original.
 
 ## 5. Lo que no está probado
 
