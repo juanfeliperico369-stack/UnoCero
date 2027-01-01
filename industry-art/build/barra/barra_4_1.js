@@ -45,7 +45,8 @@ box-shadow:0 -6px 18px #0008;user-select:none;-webkit-user-select:none;touch-act
 @media (max-width:760px){#br4 .br4-in{display:none}#br4 .br4-cv{width:120px}}
 @media (max-width:520px){#br4 .br4-ob{display:none}}
 @media (prefers-reduced-motion:reduce){#br4 button.br4-chi{animation:none}}
-body.br4-solo #app{display:none}
+body.br4-solo>*:not(#br4){display:none!important}
+body.br4-solo #br4{top:0;height:auto;border-top:0}
 body.br4-solo{background:#15121d}
 #rd4{position:fixed;inset:0;z-index:9500;background:#0009;display:flex;align-items:center;justify-content:center;font:14px system-ui,sans-serif}
 #rd4 .rd4-c{position:relative;width:min(84vw,360px);height:min(84vw,360px);border-radius:50%;background:radial-gradient(circle,#2b2338 0 34%,#1b1624 35% 100%);border:2px solid #f2b84b;box-shadow:0 10px 40px #000a}

@@ -68,7 +68,9 @@ Prueba propia del modo barra en Chromium: entra con `B`; el chispazo aparece y s
 
 Compilado: `Aviso.java` contra Android 35. `main.js` y `preload.js` de escritorio con `node --check`.
 
-**No probado:** teléfono real (notificaciones), Electron abierto en Windows (botones de la miniatura) y ventana flotante en un Chrome con pantalla.
+App de Linux empaquetada, abierta de verdad: el modo barra acopla la ventana abajo (1600 × 132, siempre encima), un botón externo pasa la semana y al salir vuelve a su tamaño, sin errores. Windows, Mac y Linux abren y juegan en la integración continua.
+
+**No probado:** teléfono real (notificaciones), botones de la miniatura en un Windows real y ventana flotante en un Chrome con pantalla.
 
 ## 7. Fortalezas y riesgos
 
